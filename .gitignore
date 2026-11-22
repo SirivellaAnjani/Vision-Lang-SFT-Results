@@ -1,0 +1,16 @@
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.parquet
+wandb/
+.env
+*.env
+secrets/
+*.key
+*.pem
+id_ed25519*
+id_rsa*
+__pycache__/
