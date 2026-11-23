@@ -1,0 +1,32 @@
+{
+  "n": 3193,
+  "limit": 159.65,
+  "passed": true,
+  "largest": [
+    {
+      "group_id": 56,
+      "size": 49,
+      "normal_share": 1.0
+    },
+    {
+      "group_id": 39,
+      "size": 48,
+      "normal_share": 1.0
+    },
+    {
+      "group_id": 136,
+      "size": 45,
+      "normal_share": 1.0
+    },
+    {
+      "group_id": 36,
+      "size": 43,
+      "normal_share": 0.9767441860465116
+    },
+    {
+      "group_id": 110,
+      "size": 35,
+      "normal_share": 0.6
+    }
+  ]
+}

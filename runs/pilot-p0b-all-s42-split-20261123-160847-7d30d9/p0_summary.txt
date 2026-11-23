@@ -1,0 +1,5 @@
+=== P-check summary ===
+P0b-split all PASS | seed 42, 1 draw(s); sklearn 1.9.1; T20 640, T10 322, V 320, R 1911
+P0b-leaks all PASS | no group or image hash in two slices
+P0b-monitor all PASS | 64 V cases
+run: pilot-p0b-all-s42-split-20261123-160847-7d30d9

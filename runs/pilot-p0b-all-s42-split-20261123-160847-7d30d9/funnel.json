@@ -1,0 +1,21 @@
+{
+  "funnel": {
+    "rows": 3851,
+    "both_texts": 3331,
+    "with_frontal": 3193,
+    "decodable": 3193,
+    "with_lateral": 2937
+  },
+  "excluded": [],
+  "lateral_failures": [],
+  "findings_changed_by_whitespace": 2,
+  "mesh_values_normal_or_indexing": {
+    "normal": 1379,
+    "No Indexing": 92,
+    "Opacity/lung/base/right/focal/abnormal": 1,
+    "Technical Quality of Image Unsatisfactory ;Lung/hypoinflation;Kyphosis;Opacity/lung/base/bilateral;Pulmonary Atelectasis/base/bilateral;Lung/interstitial/abnormal;Calcinosis/lung/hilum/right;Nodule/lung/right;Density/lung/right;Surgical Instruments/heart": 1,
+    "Cicatrix/lung/base/bilateral/chronic;Pleura/base/bilateral/abnormal/chronic;Stents": 1,
+    "Cardiomegaly/moderate;Pleural Effusion/bilateral/small;Opacity/lung/multiple/abnormal;Pulmonary Edema;Costophrenic Angle/bilateral/blunted/mild;Thickening/pleura;Opacity/lung/middle lobe/bilateral/interstitial/multiple;Opacity/lung/base/bilateral/interstitial/multiple;Pulmonary Congestion;Nodule/lung/lower lobe/right;Density/lung/lower lobe/right;Calcinosis/lung/hilum/right": 1,
+    "Cardiomegaly;Pleural Effusion/bilateral/small;Opacity/lung/multiple/abnormal;Opacity/lung/middle lobe/bilateral/interstitial;Opacity/lung/middle lobe/pulmonary alveoli/bilateral;Opacity/lung/base/bilateral/interstitial;Opacity/lung/base/pulmonary alveoli/bilateral;Pulmonary Edema;Cardiac Shadow/enlarged/severe;Sulcus/bilateral/posterior/blunted/mild;Pulmonary Congestion": 1
+  }
+}

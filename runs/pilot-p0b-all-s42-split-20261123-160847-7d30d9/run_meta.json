@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "7d30d938cf7effdfcd7952cfd5fd4711a0e8545e899b8fc7d6b310428fb65701",
+  "checkpoint": null,
+  "determinism": "cpu; seeded draws only (seeds.json)",
+  "parent_run": "pilot-p0a-all-s42-cohort-20261123-070542-7d30d9",
+  "pilot": true,
+  "run_id": "pilot-p0b-all-s42-split-20261123-160847-7d30d9",
+  "started": "2026-11-23T16:08:47+00:00",
+  "timestamp_zone": "UTC"
+}

@@ -1,0 +1,10 @@
+{
+  "threshold": 0.98,
+  "n_images": 3193,
+  "n_candidates": 0,
+  "n_listed": 20,
+  "flagged_share": 0.0,
+  "alarm_share": 0.05,
+  "alarm": false,
+  "phash_le_max": 114
+}
