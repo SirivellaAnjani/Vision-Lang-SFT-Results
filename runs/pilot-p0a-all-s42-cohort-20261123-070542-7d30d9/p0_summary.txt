@@ -1,0 +1,11 @@
+=== P-check summary ===
+P0a-source all PASS | shard hashes; row count; distinct uids
+P0a-counts all PASS | pairs 3331 (exp 3331); frontal 3193 (exp 3193); decodable 3193; whitespace-changed findings 2 (D-104: 2)
+P0a-mesh-values (report) all PASS | {"normal": 1379, "No Indexing": 92, "Opacity/lung/base/right/focal/abnormal": 1, "Technical Quality of Image Unsatisfactory ;Lung/hypoinflation;Kyphosis;Opacity/lung/base/bilateral;Pulmonary Atelectasis/base/bilateral;Lung/interstitial/abnormal;Calcinosis/lung/hilum/right;Nodule/lung/right;Density/lung/right;Surgical Instruments/heart": 1, "Cicatrix/lung/base/bilateral/chronic;Pleura/base/bilateral/abnormal/chronic;Stents": 1, "Cardiomegaly/moderate;Pleural Effusion/bilateral/small;Opacity/lung/multiple/abnormal;Pulmonary Edema;Costophrenic Angle/bilateral/blunted/mild;Thickening/pleura;Opacity/lung/middle lobe/bilateral/interstitial/multiple;Opacity/lung/base/bilateral/interstitial/multiple;Pulmonary Congestion;Nodule/lung/lower lobe/right;Density/lung/lower lobe/right;Calcinosis/lung/hilum/right": 1, "Cardiomegaly;Pleural Effusion/bilateral/small;Opacity/lung/multiple/abnormal;Opacity/lung/middle lobe/bilateral/interstitial;Opacity/lung/middle lobe/pulmonary alveoli/bilateral;Opacity/lung/base/bilateral/interstitial;Opacity/lung/base/pulmonary alveoli/bilateral;Pulmonary Edema;Cardiac Shadow/enlarged/severe;Sulcus/bilateral/posterior/blunted/mild;Pulmonary Congestion": 1}
+P0a-rows all PASS | 3193 rows built; prompt-rule breaks 0 []; impression inside its findings 14; impression header in findings 0
+P0a-stop-check all PASS | no component > 5% of N
+P0a-near-dup (report) all PASS | 0 pairs at rho >= 0.98; flagged 0.00%; pHash <= 4: 114; alarm no
+P0a-calibration (report) all PASS | n 3259; novel bigrams 87.7 (Trienes 86.8); unigrams 61.7 (59.8)
+P0a-spacy-tokenizer (report) all PASS | 0 of 7157 texts differ; spaCy 3.8.18, model 3.8.0
+P0a-verdict-file (report) all PASS | its first line: # pairs_sha256=7a32ba8ee38b6cefb0b6550ecdf58e07c9b0069e40887c53c577d2e3a5e77d5b
+run: pilot-p0a-all-s42-cohort-20261123-070542-7d30d9
