@@ -1,0 +1,8 @@
+pilot-prep-all-s42-medoid-rank-20261123-195858-afdec5 (rank)
+n_tier1: 136
+n_tier2: 184
+n_skipped: 0
+modal_grid_R: [1, 40, 48]
+alarm: False
+n_R: 1911
+n_V: 320

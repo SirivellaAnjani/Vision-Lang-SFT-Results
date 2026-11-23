@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "afdec5cfcb7571321188d9397a083127f8944a0c00361c2b8c1f023eb786d77a",
+  "checkpoint": null,
+  "determinism": "cpu; no seed (D-185)",
+  "parent_run": null,
+  "pilot": true,
+  "run_id": "pilot-prep-all-s42-medoid-rank-20261123-195858-afdec5",
+  "started": "2026-11-23T19:58:59+00:00",
+  "timestamp_zone": "UTC"
+}

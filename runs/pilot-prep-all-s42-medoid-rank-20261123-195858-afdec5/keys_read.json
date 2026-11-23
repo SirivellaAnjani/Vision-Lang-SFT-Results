@@ -1,0 +1,9 @@
+[
+  "data.source.local_dir",
+  "data.source.shard_sha256",
+  "frozen.split",
+  "paths.server_root",
+  "processor.max_pixels",
+  "processor.min_pixels",
+  "seeds.split"
+]
