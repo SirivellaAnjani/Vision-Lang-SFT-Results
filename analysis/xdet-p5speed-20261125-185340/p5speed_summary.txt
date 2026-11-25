@@ -1,0 +1,54 @@
+P5 determinism speed, one-shot run (D-190) — xdet-p5speed-20261125-185340
+code: 82466e1 One-shot P5 determinism-speed run: python -m vlsft.p5speed
+started (UTC): 2026-11-25 18:53:40
+ended (UTC): 2026-11-25 21:01:28
+
+== Free numbers: Bt's finished P5 (hf, 4 workers) and P6 (set_seed only)
+  pilot-p5-Bt-s9000-check-20261125-080451-43bd43: s/step median-after-3 47.105, wall 36.306
+  pilot-p6-Bt-s9000-check-20261125-115604-f3e231: s/step median-after-3 1.382, wall 1.844
+
+== Steps (in order per GPU)
+GPU 1 | A1 P5 timing, lean (8 steps) | exit 0 | 5.5 min
+    xdet-p5-A1-s9000-detlean-t8-20261125-185724-5ac871 [done] s/step median-after-3 8.291, wall 11.237
+GPU 1 | A1 same-seed-twice, lean (gate) | exit 0 | 25.5 min
+    pilot-ssd-A1-s9000-detlean-20261125-190244-146f43 [done] s/step median-after-3 8.518, wall 10.607
+    pilot-ssd-A1-s9000-detlean-r2-20261125-191527-146f43 [done] s/step median-after-3 8.576, wall 10.661
+    pilot-ssdjudge-A1-s9000-judge-20261125-192437-146f43 [done] ssdjudge_result.json: overall PASS
+GPU 1 | A1 P4 | exit 0 | 23.4 min
+    pilot-p4-A1-s9000-step0-20261125-192813-146f43 [done] p4_result.json: overall PASS
+GPU 1 | A1 P5, lean | exit 0 | 56.3 min
+    pilot-gen-A1-s9000-img-c300-20261125-204255-5ac871 [done] 
+    pilot-p5-A1-s9000-detlean-20261125-195138-5ac871 [done] s/step median-after-3 8.238, wall 10.178
+    pilot-p5judge-A1-s9000-judge-20261125-204246-5ac871 [done] p5judge_result.json: overall PASS
+GPU 1 | A1 P6 | exit 0 | 17.1 min
+    pilot-gen-A1-s9000-img-c50-20261125-210051-146f43 [done] 
+    pilot-p6-A1-s9000-check-20261125-204754-146f43 [done] s/step median-after-3 7.596, wall 14.455
+    pilot-p6judge-A1-s9000-judge-20261125-210010-146f43 [done] p6judge_result.json: overall PASS
+GPU 0 | Bt P5 timing, lean (8 steps) | exit 0 | 4.3 min
+    xdet-p5-Bt-s9000-detlean-t8-20261125-185724-f680cf [done] s/step median-after-3 1.656, wall 2.267
+GPU 0 | Bt same-seed-twice, lean (gate) | exit 0 | 10.6 min
+    pilot-ssd-Bt-s9000-detlean-20261125-190136-3846d1 [done] s/step median-after-3 1.58, wall 1.711
+    pilot-ssd-Bt-s9000-detlean-r2-20261125-190652-3846d1 [done] s/step median-after-3 1.539, wall 1.66
+    pilot-ssdjudge-Bt-s9000-judge-20261125-190830-3846d1 [done] ssdjudge_result.json: overall PASS
+GPU 0 | A1 P5 timing, hf (8 steps) | exit 0 | 26.6 min
+    xdet-p5-A1-s9000-dethf-t8-20261125-191205-5ac871 [done] s/step median-after-3 175.824, wall 170.592
+
+== hf vs lean, step by step (loss is rounded by the Trainer; grad norm is not)
+Bt: pilot-p5-Bt-s9000-check-20261125-080451-43bd43 (hf) vs xdet-p5-Bt-s9000-detlean-t8-20261125-185724-f680cf (lean)
+  step 1: hf (2.495, 2.486112594604492)  lean (2.495, 2.483928918838501)  differ
+  step 2: hf (2.3255, 2.342564105987549)  lean (2.3286, 2.336430549621582)  differ
+  step 3: hf (2.0021, 1.8372081518173218)  lean (2.0027, 1.8513551950454712)  differ
+  step 4: hf (1.7944, 1.12013578414917)  lean (1.7951, 1.1176949739456177)  differ
+  step 5: hf (1.6603, 1.1493301391601562)  lean (1.6574, 1.1427788734436035)  differ
+  step 6: hf (1.4998, 1.0235720872879028)  lean (1.5032, 1.0247992277145386)  differ
+  step 7: hf (1.3625, 0.8266674876213074)  lean (1.3605, 0.8287854194641113)  differ
+  step 8: hf (1.2573, 0.8169397711753845)  lean (1.2571, 0.8136090040206909)  differ
+A1: xdet-p5-A1-s9000-dethf-t8-20261125-191205-5ac871 (hf) vs xdet-p5-A1-s9000-detlean-t8-20261125-185724-5ac871 (lean)
+  step 1: hf (2.4028, 2.655601739883423)  lean (2.4028, 2.6551411151885986)  differ
+  step 2: hf (2.2317, 2.5621535778045654)  lean (2.2321, 2.5600035190582275)  differ
+  step 3: hf (1.907, 1.7320630550384521)  lean (1.9055, 1.7327991724014282)  differ
+  step 4: hf (1.7288, 1.0916571617126465)  lean (1.7299, 1.0941503047943115)  differ
+  step 5: hf (1.5768, 1.019378900527954)  lean (1.5763, 1.018553614616394)  differ
+  step 6: hf (1.4301, 0.8885044455528259)  lean (1.4291, 0.8833200931549072)  differ
+  step 7: hf (1.3128, 0.7977586984634399)  lean (1.3111, 0.7998537421226501)  differ
+  step 8: hf (1.2152, 0.8908594846725464)  lean (1.2111, 0.8937573432922363)  differ
