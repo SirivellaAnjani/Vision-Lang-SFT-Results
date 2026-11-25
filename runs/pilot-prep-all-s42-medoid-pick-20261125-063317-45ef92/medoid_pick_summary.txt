@@ -1,0 +1,9 @@
+pilot-prep-all-s42-medoid-pick-20261125-063317-45ef92 (pick)
+medoid_uid: 3347
+tier: 1
+rank_eligible: 1
+pct_among_R: 99.372
+pct_among_R_wording: within the best-case expectation
+group_size: 1
+label_normal: True
+modal_grid_R: [1, 40, 48]

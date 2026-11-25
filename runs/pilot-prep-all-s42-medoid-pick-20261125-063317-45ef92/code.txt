@@ -1,0 +1,3 @@
+commit: c7a58147e21100eb7ef389f90d63bed60dcd7668
+--- git status --porcelain ---
+--- git diff ---
