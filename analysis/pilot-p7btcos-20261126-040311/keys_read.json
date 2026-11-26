@@ -1,0 +1,22 @@
+[
+  "frozen.split",
+  "lrcheck.compare_ci_level",
+  "lrcheck.compare_resamples",
+  "lrcheck.default_lr",
+  "lrcheck.edge_values",
+  "lrcheck.flags.clip_share",
+  "lrcheck.flags.ma_rise_run",
+  "lrcheck.flags.ma_rise_strict",
+  "lrcheck.flags.ma_window",
+  "lrcheck.flags.ma_window_after_warmup",
+  "lrcheck.flags.spike_sd",
+  "lrcheck.flags.spike_window",
+  "lrcheck.grid",
+  "lrcheck.no_learning_epoch",
+  "lrcheck.resample_unit",
+  "lrcheck.step_down_flag",
+  "lrcheck.step_down_max",
+  "paths.server_root",
+  "seeds.bootstrap",
+  "seeds.pilot"
+]
