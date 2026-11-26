@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "146f434be6bea2887c6c947dae178dce695def1c40e6c389328049d57f79d04f",
+  "checkpoint": null,
+  "determinism": "set_seed only (D-071)",
+  "parent_run": null,
+  "pilot": true,
+  "run_id": "pilot-p6-A1-s9000-check-20261125-204754-146f43",
+  "started": "2026-11-25T20:47:54+00:00",
+  "timestamp_zone": "UTC"
+}
