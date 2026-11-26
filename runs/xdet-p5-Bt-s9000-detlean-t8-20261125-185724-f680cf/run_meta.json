@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "f680cff3dbcb201c485243de5851d4e79ffdeae66a39fd3d4b012781d21c42e6",
+  "checkpoint": null,
+  "determinism": "enable_full_determinism (D-071, mode lean per D-190: CUDA_LAUNCH_BLOCKING unset, CUBLAS_WORKSPACE_CONFIG=:4096:8, fill_uninitialized_memory on), warn_only=False",
+  "parent_run": null,
+  "pilot": true,
+  "run_id": "xdet-p5-Bt-s9000-detlean-t8-20261125-185724-f680cf",
+  "started": "2026-11-25T18:57:24+00:00",
+  "timestamp_zone": "UTC"
+}
