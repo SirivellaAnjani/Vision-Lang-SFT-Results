@@ -1,0 +1,36 @@
+{
+  "run_id": "xdet-p5-A1-s9000-dethf-t8-20261125-191205-5ac871",
+  "arm": "A1",
+  "steps_per_epoch": 1,
+  "save_steps": 8,
+  "max_steps": 8,
+  "trainable": 66642176,
+  "expected_trainable": 66642176,
+  "n_merger_wrappers": 1,
+  "merger_dtype": "float32",
+  "loss_first": 2.4028,
+  "loss_last": 1.2152,
+  "loss_finite": true,
+  "eval_loss": {},
+  "grad_norm_p90": 2.5621535778045654,
+  "clipped_share": 0.625,
+  "first_epoch_loss_sum_nats": 970.7312000000001,
+  "first_epoch_target_tokens": 404,
+  "sec_per_step_median_after_3": 175.824,
+  "sec_per_step_wall": 170.592,
+  "first_step_grads": {
+    "lora_grad_not_none": 504,
+    "lora_grad_nonzero": 252,
+    "lora_total": 504,
+    "merger_with_grad": 5,
+    "merger_total": 5,
+    "vision_with_grad": 0
+  },
+  "checkpoints": [
+    "checkpoint-8"
+  ],
+  "merger_max_change": 8.0818310379982e-05,
+  "merger_frac_changed": 0.999992099945604,
+  "peak_allocated_gib": 28.89,
+  "peak_reserved_gib": 40.67
+}
