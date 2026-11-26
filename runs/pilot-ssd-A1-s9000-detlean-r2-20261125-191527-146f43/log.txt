@@ -1,0 +1,2 @@
+2026-11-25 14:15:37,893 INFO train: W&B mode: offline (live view: wandb leet /data/DLproject/runs/pilot-ssd-A1-s9000-detlean-r2-20261125-191527-146f43/wandb)
+2026-11-25 14:15:41,622 INFO train: [A1] trainable 66,642,176 (formula 66,642,176); {'steps_per_epoch': 120, 'save_steps': 50, 'max_steps': 50}
