@@ -1,0 +1,24 @@
+{
+  "check": "p1",
+  "arm": "A1",
+  "criteria": {
+    "system message present": {
+      "verdict": "PASS",
+      "detail": "SYSTEM_TEXT in the render"
+    },
+    "5/5 non-empty English": {
+      "verdict": "PASS",
+      "detail": [
+        "The chest X-ray shows diffuse bilateral interstitial and alveolar opacities consistent with chronic obstructive lung disease and bullous emphysema. There are irregular opacities in the left lung apex, possibly representing a cavitary lesion. Streaky opacities in the right upper lobe suggest scarring. The cardiothoracic silhouette is normal in size and contour, with no signs of pneumothorax or large pleural effusion.",
+        "The chest X-ray shows clear lungs bilaterally, normal cardiac and mediastinal structures, and normal pulmonary vasculature. There is no evidence of pneumothorax, pleural effusion, or acute bony abnormalities.",
+        "The chest X-ray shows a normal heart size, no focal alveolar consolidation, no definite pleural effusion, and no signs of pulmonary edema or pneumothorax.",
+        "The chest X-ray shows clear lungs without focal consolidation, effusion, or pneumothorax. The heart size is normal, and there is no evidence of pneumoperitoneum. The bony thorax and soft tissues appear grossly unremarkable.",
+        "The chest X-ray shows clear lung fields with no signs of pleural effusion or parenchymal consolidation. The heart and mediastinum appear normal. The lumbosacral spine, disc spaces, and alignment are within normal limits. The sacrum and sacroiliac joints are also normal."
+      ]
+    }
+  },
+  "info": {
+    "gen_run": "pilot-gen-A1-s9000-base-p1-20261125-080515-cab9d3"
+  },
+  "overall": "PASS"
+}
