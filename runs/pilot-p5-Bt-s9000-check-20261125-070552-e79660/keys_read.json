@@ -1,0 +1,21 @@
+[
+  "data.source.local_dir",
+  "data.source.shard_sha256",
+  "frozen.split",
+  "lora.r",
+  "lora.target_regex",
+  "merger.lr",
+  "merger.train",
+  "optim.lr",
+  "paths.server_root",
+  "processor.max_pixels",
+  "processor.min_pixels",
+  "run.stage",
+  "sched.type",
+  "seeds.pilot",
+  "tracking.naming",
+  "tracking.report_to",
+  "tracking.wandb_log_model",
+  "tracking.wandb_project",
+  "train.per_device_batch"
+]

@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "e79660c03d2d2ccb50041a6c4f85784f534a46580a9b9d3563b0c2af4de07b20",
+  "checkpoint": null,
+  "determinism": "enable_full_determinism (D-071), warn_only=False",
+  "parent_run": null,
+  "pilot": true,
+  "run_id": "pilot-p5-Bt-s9000-check-20261125-070552-e79660",
+  "started": "2026-11-25T07:05:52+00:00",
+  "timestamp_zone": "UTC"
+}

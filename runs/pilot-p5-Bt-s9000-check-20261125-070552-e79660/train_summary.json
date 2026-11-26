@@ -1,0 +1,7 @@
+{
+  "run_id": "pilot-p5-Bt-s9000-check-20261125-070552-e79660",
+  "arm": "Bt",
+  "steps_per_epoch": 1,
+  "save_steps": 300,
+  "max_steps": 300
+}
