@@ -1,0 +1,47 @@
+{
+  "check": "ssdjudge",
+  "arm": "A1",
+  "criteria": {
+    "same logged steps": {
+      "verdict": "PASS",
+      "detail": {
+        "n": [
+          50,
+          50
+        ]
+      }
+    },
+    "identical per-step loss": {
+      "verdict": "PASS",
+      "detail": "all equal"
+    },
+    "identical per-step grad_norm": {
+      "verdict": "PASS",
+      "detail": "all equal"
+    },
+    "identical per-step learning_rate": {
+      "verdict": "PASS",
+      "detail": "all equal"
+    },
+    "identical per-step target_tokens": {
+      "verdict": "PASS",
+      "detail": "all equal"
+    },
+    "no NaN or inf in the loss": {
+      "verdict": "PASS",
+      "detail": 1.7916
+    },
+    "identical final adapter file (sha256)": {
+      "verdict": "PASS",
+      "detail": {
+        "a": "bab7b30bef8acdd5",
+        "b": "bab7b30bef8acdd5"
+      }
+    }
+  },
+  "info": {
+    "run_a": "pilot-ssd-A1-s9000-detlean-20261125-190244-146f43",
+    "run_b": "pilot-ssd-A1-s9000-detlean-r2-20261125-191527-146f43"
+  },
+  "overall": "PASS"
+}
