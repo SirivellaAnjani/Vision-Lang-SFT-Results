@@ -1,0 +1,24 @@
+{
+  "check": "p1",
+  "arm": "Bt",
+  "criteria": {
+    "system message present": {
+      "verdict": "PASS",
+      "detail": "SYSTEM_TEXT in the render"
+    },
+    "5/5 non-empty English": {
+      "verdict": "PASS",
+      "detail": [
+        "Chronic obstructive lung disease with bullous emphysema, left lung apex cavitary lesion, right upper lobe streaky opacities, and normal cardiothoracic silhouette.",
+        "The radiology report indicates clear lung fields bilaterally, normal cardiac and mediastinal structures, and normal pulmonary vasculature. There are no signs of pneumothorax, pleural effusion, or acute bony abnormalities.",
+        "The radiology report indicates that the heart size is within normal limits, there are no signs of focal alveolar consolidation, no definite pleural effusion, no typical findings of pulmonary edema, and no pneumothorax.",
+        "The lungs appear clear with no focal consolidation, effusion, or pneumothorax. The heart size is normal, and there is no evidence of pneumoperitoneum. The bony thorax and soft tissues are grossly unremarkable.",
+        "The chest X-ray shows clear lungs with no pleural effusions or consolidations. The heart and mediastinum appear normal. The lumbosacral spine, disc spaces, and alignment are all within normal limits. The sacrum and sacroiliac joints are also normal."
+      ]
+    }
+  },
+  "info": {
+    "gen_run": "pilot-gen-Bt-s9000-base-p1-20261125-065108-b307b3"
+  },
+  "overall": "PASS"
+}
