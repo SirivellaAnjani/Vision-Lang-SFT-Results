@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "3846d16fd6b7c49218c91dc7162bcf433bc1eb1b537b213c47f7bbffb74249b8",
+  "checkpoint": null,
+  "determinism": "compares two runs; no randomness",
+  "parent_run": "pilot-ssd-Bt-s9000-detlean-20261125-190136-3846d1",
+  "pilot": true,
+  "run_id": "pilot-ssdjudge-Bt-s9000-judge-20261125-190830-3846d1",
+  "started": "2026-11-25T19:08:30+00:00",
+  "timestamp_zone": "UTC"
+}

@@ -1,0 +1,47 @@
+{
+  "check": "ssdjudge",
+  "arm": "Bt",
+  "criteria": {
+    "same logged steps": {
+      "verdict": "PASS",
+      "detail": {
+        "n": [
+          50,
+          50
+        ]
+      }
+    },
+    "identical per-step loss": {
+      "verdict": "PASS",
+      "detail": "all equal"
+    },
+    "identical per-step grad_norm": {
+      "verdict": "PASS",
+      "detail": "all equal"
+    },
+    "identical per-step learning_rate": {
+      "verdict": "PASS",
+      "detail": "all equal"
+    },
+    "identical per-step target_tokens": {
+      "verdict": "PASS",
+      "detail": "all equal"
+    },
+    "no NaN or inf in the loss": {
+      "verdict": "PASS",
+      "detail": 1.801
+    },
+    "identical final adapter file (sha256)": {
+      "verdict": "PASS",
+      "detail": {
+        "a": "d789414f71f6aacd",
+        "b": "d789414f71f6aacd"
+      }
+    }
+  },
+  "info": {
+    "run_a": "pilot-ssd-Bt-s9000-detlean-20261125-190136-3846d1",
+    "run_b": "pilot-ssd-Bt-s9000-detlean-r2-20261125-190652-3846d1"
+  },
+  "overall": "PASS"
+}

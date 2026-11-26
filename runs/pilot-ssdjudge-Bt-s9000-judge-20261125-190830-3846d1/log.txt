@@ -1,0 +1,7 @@
+2026-11-25 14:08:32,262 INFO pchecks: [ssdjudge] PASS same logged steps: {'n': [50, 50]}
+2026-11-25 14:08:32,262 INFO pchecks: [ssdjudge] PASS identical per-step loss: all equal
+2026-11-25 14:08:32,262 INFO pchecks: [ssdjudge] PASS identical per-step grad_norm: all equal
+2026-11-25 14:08:32,262 INFO pchecks: [ssdjudge] PASS identical per-step learning_rate: all equal
+2026-11-25 14:08:32,263 INFO pchecks: [ssdjudge] PASS identical per-step target_tokens: all equal
+2026-11-25 14:08:32,263 INFO pchecks: [ssdjudge] PASS no NaN or inf in the loss: 1.801
+2026-11-25 14:08:32,263 INFO pchecks: [ssdjudge] PASS identical final adapter file (sha256): {'a': 'd789414f71f6aacd', 'b': 'd789414f71f6aacd'}
