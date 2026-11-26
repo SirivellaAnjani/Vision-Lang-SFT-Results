@@ -1,0 +1,2 @@
+2026-11-25 13:57:34,668 INFO train: W&B mode: offline (live view: wandb leet /data/DLproject/runs/xdet-p5-A1-s9000-detlean-t8-20261125-185724-5ac871/wandb)
+2026-11-25 13:57:38,456 INFO train: [A1] trainable 66,642,176 (formula 66,642,176); {'steps_per_epoch': 1, 'save_steps': 8, 'max_steps': 8}
