@@ -1,0 +1,5 @@
+2026-11-25 16:01:26,373 INFO pchecks: [p6judge] PASS 20/20 identical greedy outputs after reload (batch 1): 20/20
+2026-11-25 16:01:26,373 INFO pchecks: [p6judge] PASS trained tensors equal after reload (bitwise, dtype): []
+2026-11-25 16:01:26,373 INFO pchecks: [p6judge] PASS no NaN (train loss finite): 1.792
+2026-11-25 16:01:26,373 INFO pchecks: [p6judge] PASS LoRA gets gradients; vision tower none: {'lora_grad_not_none': 504, 'lora_grad_nonzero': 252, 'lora_total': 504, 'merger_with_grad': 5, 'merger_total': 5, 'vision_with_grad': 0}
+2026-11-25 16:01:26,374 INFO pchecks: [p6judge] PASS A1 merger copy has gradients and moved (fp32): {'merger_max_change': 0.00022612512111663818, 'merger_frac_changed': 0.9999897571708521}
