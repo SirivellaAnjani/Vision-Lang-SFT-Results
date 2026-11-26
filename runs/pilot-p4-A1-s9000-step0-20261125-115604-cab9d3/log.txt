@@ -1,0 +1,5 @@
+2026-11-25 07:11:14,418 INFO pchecks: [p4] PASS P4a trainable == formula: 66,642,176 vs 66,642,176
+2026-11-25 07:11:14,418 INFO pchecks: [p4] PASS P4a trainable == 66,642,176 (3B): 66,642,176
+2026-11-25 07:11:14,418 INFO pchecks: [p4] PASS bias none, no vision-tower trainable, merger wrapper per arm: {'wrappers': 1, 'merger_dtype': 'float32'}
+2026-11-25 07:13:34,767 INFO pchecks: [p4] PASS P4b |step-0 val loss - reference| < 1e-3 (all of V): {'with_adapter': 2.4630121454910388, 'reference': 2.4630121454910388, 'gap': 0.0, 'largest_per_case_gap': 0.0}
+2026-11-25 07:13:34,768 INFO pchecks: [p4] OK   P4c step-0 val loss below 5.0 nats: 2.4630121454910388

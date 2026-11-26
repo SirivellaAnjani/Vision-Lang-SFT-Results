@@ -1,0 +1,43 @@
+{
+  "check": "p4",
+  "arm": "A1",
+  "criteria": {
+    "P4a trainable == formula": {
+      "verdict": "PASS",
+      "detail": "66,642,176 vs 66,642,176"
+    },
+    "P4a trainable == 66,642,176 (3B)": {
+      "verdict": "PASS",
+      "detail": "66,642,176"
+    },
+    "bias none, no vision-tower trainable, merger wrapper per arm": {
+      "verdict": "PASS",
+      "detail": {
+        "wrappers": 1,
+        "merger_dtype": "float32"
+      }
+    },
+    "P4b |step-0 val loss - reference| < 1e-3 (all of V)": {
+      "verdict": "PASS",
+      "detail": {
+        "with_adapter": 2.4630121454910388,
+        "reference": 2.4630121454910388,
+        "gap": 0.0,
+        "largest_per_case_gap": 0.0
+      }
+    },
+    "P4c step-0 val loss below 5.0 nats": {
+      "verdict": "OK",
+      "detail": 2.4630121454910388
+    }
+  },
+  "info": {
+    "d044_base_train_sum": {
+      "nats": 74913.18826198578,
+      "bits": 108076.88520274819,
+      "target_tokens": 30791,
+      "n_cases": 1911
+    }
+  },
+  "overall": "ERROR: RuntimeError: DataLoader worker (pid(s) 153708) exited unexpectedly"
+}
