@@ -1,0 +1,1 @@
+2026-11-25 06:52:19,595 INFO pchecks: [p5judge] PASS >= 15/16 exact greedy outputs (whitespace-normalised, D-104): 16/16
