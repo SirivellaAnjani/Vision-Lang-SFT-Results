@@ -1,0 +1,6 @@
+2026-11-25 14:43:34,946 INFO pchecks: [p4] PASS P4a trainable == formula: 66,642,176 vs 66,642,176
+2026-11-25 14:43:34,947 INFO pchecks: [p4] PASS P4a trainable == 66,642,176 (3B): 66,642,176
+2026-11-25 14:43:34,947 INFO pchecks: [p4] PASS bias none, no vision-tower trainable, merger wrapper per arm: {'wrappers': 1, 'merger_dtype': 'float32'}
+2026-11-25 14:46:03,489 INFO pchecks: [p4] PASS P4b |step-0 val loss - reference| < 1e-3 (all of V): {'with_adapter': 2.4630121454910388, 'reference': 2.4630121454910388, 'gap': 0.0, 'largest_per_case_gap': 0.0}
+2026-11-25 14:46:03,489 INFO pchecks: [p4] OK   P4c step-0 val loss below 5.0 nats: 2.4630121454910388
+2026-11-25 14:48:01,512 INFO pchecks: [p4] OK   hook vs Trainer eval_loss (same batch-mean form): {'trainer_eval_loss': 2.444648265838623, 'hook_batch_mean': 2.444714486819218, 'hook_token_avg': 2.4630121454910388}
