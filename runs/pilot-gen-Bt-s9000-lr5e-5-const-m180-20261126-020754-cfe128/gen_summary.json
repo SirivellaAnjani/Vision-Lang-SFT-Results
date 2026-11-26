@@ -1,0 +1,9 @@
+{
+  "n": 64,
+  "cap_hits": 0,
+  "empty": 0,
+  "autocast_bf16": true,
+  "merger_fix": null,
+  "monitor": "D-113",
+  "train_variant": "lr5e-5-const"
+}
