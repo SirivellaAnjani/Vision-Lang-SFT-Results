@@ -1,0 +1,13 @@
+[
+  "data.source.local_dir",
+  "data.source.shard_sha256",
+  "frozen.split",
+  "generation.autocast_bf16",
+  "generation.batch_size",
+  "generation.max_new_tokens",
+  "generation.repetition_penalty",
+  "paths.server_root",
+  "processor.max_pixels",
+  "processor.min_pixels",
+  "seeds.pilot"
+]
