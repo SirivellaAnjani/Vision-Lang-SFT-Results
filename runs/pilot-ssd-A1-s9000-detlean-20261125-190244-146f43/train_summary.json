@@ -1,0 +1,36 @@
+{
+  "run_id": "pilot-ssd-A1-s9000-detlean-20261125-190244-146f43",
+  "arm": "A1",
+  "steps_per_epoch": 120,
+  "save_steps": 50,
+  "max_steps": 50,
+  "trainable": 66642176,
+  "expected_trainable": 66642176,
+  "n_merger_wrappers": 1,
+  "merger_dtype": "float32",
+  "loss_first": 2.6279,
+  "loss_last": 1.7916,
+  "loss_finite": true,
+  "eval_loss": {},
+  "grad_norm_p90": 3.5807952880859375,
+  "clipped_share": 0.96,
+  "first_epoch_loss_sum_nats": 19677.574000000008,
+  "first_epoch_target_tokens": 12725,
+  "sec_per_step_median_after_3": 8.518,
+  "sec_per_step_wall": 10.607,
+  "first_step_grads": {
+    "lora_grad_not_none": 504,
+    "lora_grad_nonzero": 252,
+    "lora_total": 504,
+    "merger_with_grad": 5,
+    "merger_total": 5,
+    "vision_with_grad": 0
+  },
+  "checkpoints": [
+    "checkpoint-50"
+  ],
+  "merger_max_change": 0.0002273954451084137,
+  "merger_frac_changed": 0.9999898388955528,
+  "peak_allocated_gib": 32.0,
+  "peak_reserved_gib": 71.84
+}

@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "146f434be6bea2887c6c947dae178dce695def1c40e6c389328049d57f79d04f",
+  "checkpoint": null,
+  "determinism": "enable_full_determinism (D-071, mode lean per D-190: CUDA_LAUNCH_BLOCKING unset, CUBLAS_WORKSPACE_CONFIG=:4096:8, fill_uninitialized_memory on), warn_only=False",
+  "parent_run": null,
+  "pilot": true,
+  "run_id": "pilot-ssd-A1-s9000-detlean-20261125-190244-146f43",
+  "started": "2026-11-25T19:02:45+00:00",
+  "timestamp_zone": "UTC"
+}
