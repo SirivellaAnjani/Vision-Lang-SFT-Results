@@ -1,0 +1,2 @@
+2026-11-25 14:01:45,994 INFO train: W&B mode: offline (live view: wandb leet /data/DLproject/runs/pilot-ssd-Bt-s9000-detlean-20261125-190136-3846d1/wandb)
+2026-11-25 14:01:49,729 INFO train: [Bt] trainable 29,933,568 (formula 29,933,568); {'steps_per_epoch': 120, 'save_steps': 50, 'max_steps': 50}
