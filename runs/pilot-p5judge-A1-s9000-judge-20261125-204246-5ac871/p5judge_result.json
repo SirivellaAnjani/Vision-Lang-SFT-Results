@@ -1,0 +1,75 @@
+{
+  "check": "p5judge",
+  "arm": "A1",
+  "criteria": {
+    ">= 15/16 exact greedy outputs (whitespace-normalised, D-104)": {
+      "verdict": "PASS",
+      "detail": "16/16"
+    }
+  },
+  "info": {
+    "train_run": "pilot-p5-A1-s9000-detlean-20261125-195138-5ac871",
+    "train_summary": {
+      "run_id": "pilot-p5-A1-s9000-detlean-20261125-195138-5ac871",
+      "arm": "A1",
+      "steps_per_epoch": 1,
+      "save_steps": 300,
+      "max_steps": 300,
+      "trainable": 66642176,
+      "expected_trainable": 66642176,
+      "n_merger_wrappers": 1,
+      "merger_dtype": "float32",
+      "loss_first": 2.4028,
+      "loss_last": 0.0,
+      "loss_finite": true,
+      "eval_loss": {},
+      "grad_norm_p90": 0.026259388774633408,
+      "clipped_share": 0.03666666666666667,
+      "first_epoch_loss_sum_nats": 970.7312000000001,
+      "first_epoch_target_tokens": 404,
+      "sec_per_step_median_after_3": 8.238,
+      "sec_per_step_wall": 10.178,
+      "first_step_grads": {
+        "lora_grad_not_none": 504,
+        "lora_grad_nonzero": 252,
+        "lora_total": 504,
+        "merger_with_grad": 5,
+        "merger_total": 5,
+        "vision_with_grad": 0
+      },
+      "checkpoints": [
+        "checkpoint-300"
+      ],
+      "merger_max_change": 0.0003326284931972623,
+      "merger_frac_changed": 0.9999957230739994,
+      "peak_allocated_gib": 28.95,
+      "peak_reserved_gib": 40.67
+    },
+    "gen_run": "pilot-gen-A1-s9000-img-c300-20261125-204255-5ac871",
+    "merger_restore": {
+      "merger_fix": "fix1"
+    },
+    "loss_first": 2.4028,
+    "loss_last": 0.0,
+    "case_ids": [
+      2,
+      5,
+      6,
+      9,
+      10,
+      14,
+      20,
+      25,
+      27,
+      28,
+      32,
+      33,
+      36,
+      41,
+      45,
+      48
+    ],
+    "misses": []
+  },
+  "overall": "PASS"
+}
