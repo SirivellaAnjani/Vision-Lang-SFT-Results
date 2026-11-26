@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "5e5a7c02dd735bb7793f665fb0fa18f08653dd93828c599d4c7ab78f4d33f364",
+  "checkpoint": null,
+  "determinism": "set_seed only (D-071)",
+  "parent_run": null,
+  "pilot": true,
+  "run_id": "pilot-train-Bt-s9000-lr5e-5-const-20261126-013338-5e5a7c",
+  "started": "2026-11-26T01:33:38+00:00",
+  "timestamp_zone": "UTC"
+}
