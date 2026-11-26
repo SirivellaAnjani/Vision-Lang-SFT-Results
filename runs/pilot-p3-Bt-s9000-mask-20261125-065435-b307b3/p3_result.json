@@ -1,0 +1,24 @@
+{
+  "check": "p3",
+  "arm": "Bt",
+  "criteria": {
+    "supervised tokens == <impression><|im_end|>\\n in every row": {
+      "verdict": "PASS",
+      "detail": "2231/2231 rows; first bad: []"
+    },
+    "0 truncated (every row ends <|im_end|>\\n; max_length None)": {
+      "verdict": "PASS",
+      "detail": "0"
+    },
+    "image tokens per arm (A1: pads = grid/4; Bt: none)": {
+      "verdict": "PASS",
+      "detail": "bad []"
+    }
+  },
+  "info": {
+    "longest_tokens": 365,
+    "longest_case": 206,
+    "n_rows": 2231
+  },
+  "overall": "PASS"
+}
