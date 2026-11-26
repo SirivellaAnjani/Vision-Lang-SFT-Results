@@ -1,0 +1,51 @@
+{
+  "check": "p4",
+  "arm": "Bt",
+  "criteria": {
+    "P4a trainable == formula": {
+      "verdict": "PASS",
+      "detail": "29,933,568 vs 29,933,568"
+    },
+    "P4a trainable == 29,933,568 (3B)": {
+      "verdict": "PASS",
+      "detail": "29,933,568"
+    },
+    "bias none, no vision-tower trainable, merger wrapper per arm": {
+      "verdict": "PASS",
+      "detail": {
+        "wrappers": 0,
+        "merger_dtype": null
+      }
+    },
+    "P4b |step-0 val loss - reference| < 1e-3 (all of V)": {
+      "verdict": "PASS",
+      "detail": {
+        "with_adapter": 2.566459904845763,
+        "reference": 2.566459904845763,
+        "gap": 0.0,
+        "largest_per_case_gap": 0.0
+      }
+    },
+    "P4c step-0 val loss below 5.0 nats": {
+      "verdict": "OK",
+      "detail": 2.566459904845763
+    },
+    "hook vs Trainer eval_loss (same batch-mean form)": {
+      "verdict": "FLAG",
+      "detail": {
+        "trainer_eval_loss": 2.55767822265625,
+        "hook_batch_mean": 2.553670530070983,
+        "hook_token_avg": 2.566459904845763
+      }
+    }
+  },
+  "info": {
+    "d044_base_train_sum": {
+      "nats": 77921.64576721191,
+      "bits": 112417.17192626311,
+      "target_tokens": 30791,
+      "n_cases": 1911
+    }
+  },
+  "overall": "PASS"
+}
