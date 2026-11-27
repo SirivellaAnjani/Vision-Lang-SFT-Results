@@ -1,0 +1,2 @@
+2026-11-26 22:07:04,117 INFO train: W&B mode: offline (live view: wandb leet /data/DLproject/runs/pilot-train-Bt-s9000-lr4e-4-const-20261127-030655-e81c9f/wandb)
+2026-11-26 22:07:07,675 INFO train: [Bt] trainable 29,933,568 (formula 29,933,568); {'steps_per_epoch': 120, 'save_steps': 60, 'max_steps': 600}
