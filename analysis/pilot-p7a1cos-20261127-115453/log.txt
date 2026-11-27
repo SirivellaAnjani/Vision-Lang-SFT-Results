@@ -1,0 +1,11 @@
+2026-11-27 06:54:55,187 INFO p7: +---------------------------------------------------------------------------------------+
+| P7 A1 cosine seed 9000: decided                                                       |
+|   lr 5e-05: step0 2.4630, best 0.9465125660659557 at epoch 3.0, flags ['clip_gt_50']  |
+|   lr 0.0001: step0 2.4630, best 0.9336461658000109 at epoch 2.0, flags ['clip_gt_50'] |
+|   lr 0.0002: step0 2.4630, best 0.9054497551595196 at epoch 2.0, flags ['clip_gt_50'] |
+|   seed leg: none, gap None                                                            |
+|   CHOSEN LR 0.0002 (rule6_winner)                                                     |
+|   EDGE RULE HELD (D-208): 0.0004 waits for a FINAL result                             |
+|   note: no seed gap: 'clearly better' rests on case noise only (guide §4 item 5)      |
+|   NOT FINAL: no seed leg (re-run with --with-seed-gap once seed 8000 has run; D-208)  |
++---------------------------------------------------------------------------------------+
