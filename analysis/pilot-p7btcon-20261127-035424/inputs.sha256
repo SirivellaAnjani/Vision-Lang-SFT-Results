@@ -1,0 +1,11 @@
+635ddd43ac724077558dba8e701e590395ef40771fe6a1eeb3a38b9fd048c2ed  pilot-nll-Bt-s8000-V-lr2e-4-const-20261127-021654-cfe128/nll.csv
+e6c3371702fbc44adcf0db43387ddc9eb0f5900e7773b368840b1c28c98facb0  pilot-nll-Bt-s9000-V-lr1e-4-const-20261126-024344-cfe128/nll.csv
+f388f3199bbbc0be2cfe55e1bc1c8823db2834d0c9f7ce0e31f9167b737b2af7  pilot-nll-Bt-s9000-V-lr2e-4-const-20261126-033548-cfe128/nll.csv
+5a319461701b0b4c6116a2d3a6ac02866d2c183a237b15ee7b4d93f25ee7c174  pilot-nll-Bt-s9000-V-lr4e-4-const-20261127-032722-e656a8/nll.csv
+6ee48462ef3fa0c45577af50152dfb7db2def670287eeea0e24c3fa520a71ebe  pilot-nll-Bt-s9000-V-lr5e-5-const-20261126-015347-cfe128/nll.csv
+46434fdcef86bc86cc9bac9abc57f0f1bf8f86a9cc00a53aebf6979cd6c01acb  pilot-train-Bt-s8000-lr2e-4-const-20261127-015653-23ce5d/metrics.jsonl
+d49bab163a26e76f502cf53212aa6be6687d930f2ebeb6bf0adc8cbd90c3022b  pilot-train-Bt-s9000-lr1e-4-const-20261126-022335-8cc6af/metrics.jsonl
+1d569d379d7e1128e5c06475dcf43bfe9743bf01a569a9db4cc57b517f75f124  pilot-train-Bt-s9000-lr2e-4-const-20261126-031552-23ce5d/metrics.jsonl
+e863fc9a1176e8565ee00c505af791cb4a81de6c75bba711848885afc6ec1301  pilot-train-Bt-s9000-lr4e-4-const-20261127-030655-e81c9f/metrics.jsonl
+3029aa2b19528790a456dbedf644d7f4658390b89afebcbcd2c45992bccec0fe  pilot-train-Bt-s9000-lr5e-5-const-20261126-013338-5e5a7c/metrics.jsonl
+b2c7d8d26f43f53b303e2b3703ce043d7c538f47f4c37ea967b2999911459afd  split/SHA256SUMS

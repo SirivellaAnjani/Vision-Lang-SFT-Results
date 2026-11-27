@@ -1,0 +1,11 @@
+2026-11-26 22:54:26,359 INFO p7: +--------------------------------------------------------------------------------------------------------+
+| P7 Bt constant seed 9000: decided                                                                      |
+|   lr 5e-05: step0 2.5665, best 0.9428346369725651 at epoch 3.0, flags ['clip_gt_50']                   |
+|   lr 0.0001: step0 2.5665, best 0.9359647074518137 at epoch 2.0, flags ['clip_gt_50']                  |
+|   lr 0.0002: step0 2.5665, best 0.9108937345990685 at epoch 2.0, flags ['clip_gt_50']                  |
+|   lr 0.0004: step0 2.5665, best 0.9395132936948281 at epoch 2.0, flags ['clip_gt_50']                  |
+|   seed leg: gap, gap 0.005802858527469534                                                              |
+|   CHOSEN LR 0.0002 (rule6_winner)                                                                      |
+|   note: edge extension lost; 0.0002 stays clearly best (D-166)                                         |
+|   seed-leg note: only the lowest-val-loss LR got a second seed (D-087); the seed gap rests on one pair |
++--------------------------------------------------------------------------------------------------------+
