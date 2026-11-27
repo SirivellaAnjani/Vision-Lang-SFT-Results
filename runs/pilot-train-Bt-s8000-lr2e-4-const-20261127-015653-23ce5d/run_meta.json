@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "23ce5d837a4bd304d9a43007689c349e1e19b0e135487829dacad5977fa98506",
+  "checkpoint": null,
+  "determinism": "set_seed only (D-071)",
+  "parent_run": null,
+  "pilot": true,
+  "run_id": "pilot-train-Bt-s8000-lr2e-4-const-20261127-015653-23ce5d",
+  "started": "2026-11-27T01:56:53+00:00",
+  "timestamp_zone": "UTC"
+}
