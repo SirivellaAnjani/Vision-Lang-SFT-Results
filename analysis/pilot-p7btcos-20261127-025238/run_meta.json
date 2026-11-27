@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "e656a8c86918d29ae95ae0d3dba5231709d3a1643711a55552cafdddb4faaef7",
+  "checkpoint": null,
+  "determinism": "bootstrap stream bootstrap/lr_check (D-158)",
+  "parent_run": null,
+  "pilot": true,
+  "run_id": "pilot-p7btcos-20261127-025238",
+  "started": "2026-11-27T02:52:39+00:00",
+  "timestamp_zone": "UTC"
+}
