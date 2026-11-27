@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "f0f6e99d0e2bd6c6d668329f58876472fd37844f002d2d2c61616dfee8b368f4",
+  "checkpoint": null,
+  "determinism": "set_seed only (D-071)",
+  "parent_run": null,
+  "pilot": true,
+  "run_id": "pilot-train-A1-s9000-lr5e-5-20261127-061018-f0f6e9",
+  "started": "2026-11-27T06:10:18+00:00",
+  "timestamp_zone": "UTC"
+}
