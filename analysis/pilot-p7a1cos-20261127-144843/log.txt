@@ -1,0 +1,10 @@
+2026-11-27 09:48:45,218 INFO p7: +---------------------------------------------------------------------------------------------------------------------------------------+
+| P7 A1 cosine seed 9000: decided                                                                                                       |
+|   lr 5e-05: step0 2.4630, best 0.9465125660659557 at epoch 3.0, flags ['clip_gt_50']                                                  |
+|   lr 0.0001: step0 2.4630, best 0.9336461658000109 at epoch 2.0, flags ['clip_gt_50']                                                 |
+|   lr 0.0002: step0 2.4630, best 0.9054497551595196 at epoch 2.0, flags ['clip_gt_50']                                                 |
+|   seed leg: gap, gap 0.004947828777216667                                                                                             |
+|   CHOSEN LR 0.0002 (rule6_winner)                                                                                                     |
+|   EDGE RULE: run 0.0004 in every arm's check; in Bt under both schedules, or under the chosen schedule only once it is chosen (D-208) |
+|   seed-leg note: only the lowest-val-loss LR got a second seed (D-087); the seed gap rests on one pair                                |
++---------------------------------------------------------------------------------------------------------------------------------------+
