@@ -1,0 +1,13 @@
+2026-11-28 08:36:51,940 INFO p7: +-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| P7 A1 cosine seed 9000: decided                                                                                                                                                                             |
+|   lr 5e-05: step0 2.4630, best 0.9465125660659557 at epoch 3.0, flags ['clip_gt_50']                                                                                                                        |
+|     burst readout (D-226, report-only): max post-warm-up grad norm 9.1 at step 600 (3.2x median 2.85) [max by group: lora 9.04, merger 1.04]; val-loss peaks: e2.5 (0.9843)                                 |
+|   lr 0.0001: step0 2.4630, best 0.9336461658000109 at epoch 2.0, flags ['clip_gt_50']                                                                                                                       |
+|     burst readout (D-226, report-only): max post-warm-up grad norm 6.69 at step 600 (2.7x median 2.49) [max by group: lora 6.53, merger 1.42]; val-loss peaks: e2.5 (0.9629), e4.5 (1.1451)                 |
+|   lr 0.0002: step0 2.4630, best 0.9054497551595196 at epoch 2.0, flags ['clip_gt_50']                                                                                                                       |
+|     burst readout (D-226, report-only): max post-warm-up grad norm 4.52 at step 446 (2.9x median 1.57) [max by group: lora 4.46, merger 0.726]; val-loss peaks: e2.5 (0.9692), e3.5 (1.1106), e4.5 (1.2664) |
+|   seed leg: gap, gap 0.004947828777216667                                                                                                                                                                   |
+|   CHOSEN LR 0.0002 (rule6_winner)                                                                                                                                                                           |
+|   EDGE RULE: run 0.0004 in every arm's check; in Bt under both schedules, or under the chosen schedule only once it is chosen (D-208)                                                                       |
+|   seed-leg note: only the lowest-val-loss LR got a second seed (D-087); the seed gap rests on one pair                                                                                                      |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
