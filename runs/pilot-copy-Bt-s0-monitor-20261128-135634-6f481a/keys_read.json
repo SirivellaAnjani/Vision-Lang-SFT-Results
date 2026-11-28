@@ -1,0 +1,9 @@
+[
+  "copy.punkt_dir",
+  "data.source.local_dir",
+  "data.source.shard_sha256",
+  "paths.server_root",
+  "scoring.references.name",
+  "scoring.references.sha256",
+  "scoring.references.version"
+]
