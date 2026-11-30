@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "6f481aed4565aff46a3690b634be93682c46f2316e32ee90d2f4be941a352daf",
+  "checkpoint": null,
+  "determinism": "ROUGE-L F1 (RadEval rouge, rouge-score 0.1.2): deterministic, no model, no card",
+  "parent_run": "pilot-train-Bt-s8000-lr2e-4-20261127-015653-cdd618,pilot-train-Bt-s8000-lr2e-4-const-20261127-015653-23ce5d,pilot-train-Bt-s9000-lr1e-4-20261126-022334-5e3424,pilot-train-Bt-s9000-lr1e-4-const-20261126-022335-8cc6af,pilot-train-Bt-s9000-lr2e-4-20261126-031354-cdd618,pilot-train-Bt-s9000-lr2e-4-const-20261126-031552-23ce5d,pilot-train-Bt-s9000-lr4e-4-20261127-030654-b02575,pilot-train-Bt-s9000-lr4e-4-const-20261127-030655-e81c9f,pilot-train-Bt-s9000-lr5e-5-20261126-013337-ea2b5a,pilot-train-Bt-s9000-lr5e-5-const-20261126-013338-5e5a7c",
+  "pilot": true,
+  "run_id": "pilot-score-Bt-s0-monitor-20261130-211506-6f481a",
+  "started": "2026-11-30T21:15:06+00:00",
+  "timestamp_zone": "UTC"
+}

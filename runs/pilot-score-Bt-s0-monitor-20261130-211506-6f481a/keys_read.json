@@ -1,0 +1,8 @@
+[
+  "paths.server_root",
+  "scoring.forms",
+  "scoring.radeval.commit",
+  "scoring.references.name",
+  "scoring.references.sha256",
+  "scoring.references.version"
+]
