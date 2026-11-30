@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "6f481aed4565aff46a3690b634be93682c46f2316e32ee90d2f4be941a352daf",
+  "checkpoint": null,
+  "determinism": "bootstrap streams bootstrap/shadow_check and bootstrap/p7_monitor (D-158)",
+  "parent_run": null,
+  "pilot": true,
+  "run_id": "pilot-p7monitor-20261130-211509",
+  "started": "2026-11-30T21:15:09+00:00",
+  "timestamp_zone": "UTC"
+}

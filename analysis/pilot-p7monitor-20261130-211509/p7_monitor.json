@@ -1,0 +1,5711 @@
+{
+  "check": "p7_monitor_readouts",
+  "analysis_id": "pilot-p7monitor-20261130-211509",
+  "score_run": "pilot-score-Bt-s0-monitor-20261130-211506-6f481a",
+  "copy_run": "pilot-copy-Bt-s0-monitor-20261128-135634-6f481a",
+  "definitions": "research/monitor_rates_and_readouts_choice.md v2",
+  "code": "e413cda794eae8e462096a8395e6fed58271ac79",
+  "radeval": "d412dc2da7df92f72d0b7128aee57b0237ec1b9a",
+  "n_runs": 10,
+  "n_checkpoints": 10,
+  "n_monitor_cases": 64,
+  "groups": {
+    "monitor": 53,
+    "normal_cases": 42,
+    "abnormal_cases": 22,
+    "normal_groups": 32,
+    "abnormal_groups": 22,
+    "mixed_label_groups": 1,
+    "label_raw_vs_normalised_disagreements": 0,
+    "val_cases": 320,
+    "val_groups": 248
+  },
+  "reference": {
+    "template": {
+      "all": 0.65625,
+      "normal": 1.0,
+      "abnormal": 0.0
+    },
+    "copy": {
+      "coverage_mean": 0.3892657625240449,
+      "density_mean": 0.7288124799838918
+    }
+  },
+  "shadow_settings": {
+    "patience": [
+      1,
+      2,
+      4
+    ],
+    "threshold": 0.0,
+    "metrics": [
+      "rougeL_f1",
+      "copy_rate",
+      "template_rate"
+    ],
+    "monitor_resamples": 10000,
+    "loss_gap_resamples": 2000,
+    "ci_level": 0.95,
+    "monitor_unit": "duplicate_group",
+    "loss_gap_unit": "duplicate_group"
+  },
+  "runs": [
+    {
+      "train_run": "pilot-train-Bt-s8000-lr2e-4-20261127-015653-cdd618",
+      "label": "Bt cosine s8000 lr=2e-04",
+      "epochs": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0
+      ],
+      "val_loss": [
+        1.1105487206993754,
+        1.013597346954384,
+        0.9553675217555841,
+        0.9096437025669525,
+        0.9555979002446474,
+        0.9455955893548584,
+        1.1083598892466953,
+        1.1041238168379668,
+        1.2660510937519813,
+        1.268980143985215
+      ],
+      "rougeL_mean": {
+        "stripped": [
+          0.5562966511751886,
+          0.5837157965194518,
+          0.6571773060726425,
+          0.5882357843526982,
+          0.6082981672335876,
+          0.6838629321420862,
+          0.6525935661406975,
+          0.66675327806161,
+          0.6608902998786093,
+          0.654277591886247
+        ],
+        "raw": [
+          0.5559629968213549,
+          0.5828468132600569,
+          0.6561753979908094,
+          0.5884093744621344,
+          0.6073059101704413,
+          0.6824484074247399,
+          0.6529422324734326,
+          0.6668530502601844,
+          0.6599934409710202,
+          0.6536923426652677
+        ]
+      },
+      "guide_2_6": {
+        "loss_pick_epoch": 2.0,
+        "rouge_pick_epoch": 3.0,
+        "rouge_pick_epoch_by_form": {
+          "stripped": 3.0,
+          "raw": 3.0
+        },
+        "differ": true,
+        "at_loss_pick": {
+          "val_loss": 0.9096437025669525,
+          "rougeL": 0.5882357843526982
+        },
+        "at_rouge_pick": {
+          "val_loss": 0.9455955893548584,
+          "rougeL": 0.6838629321420862
+        },
+        "pick_stability": {
+          "0.5": 0.0,
+          "1": 0.0,
+          "1.5": 0.0174,
+          "2": 0.0003,
+          "2.5": 0.0021,
+          "3": 0.7643,
+          "3.5": 0.1036,
+          "4": 0.0412,
+          "4.5": 0.0565,
+          "5": 0.0146
+        },
+        "rule": "report both and keep the loss rule (guide \u00a72.6 l.275)"
+      },
+      "d031_shadow": {
+        "metrics": [
+          "rougeL_f1",
+          "copy_rate",
+          "template_rate"
+        ],
+        "rule_pick_epoch": 2.0,
+        "replays": {
+          "1": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 2.5,
+            "differs": false
+          },
+          "2": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 3.0,
+            "differs": false
+          },
+          "4": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 4.0,
+            "differs": false
+          }
+        },
+        "comparisons": {}
+      },
+      "cells": {
+        "template_rate": {
+          "all": [
+            0.8125,
+            0.84375,
+            0.8125,
+            0.78125,
+            0.78125,
+            0.796875,
+            0.796875,
+            0.78125,
+            0.8125,
+            0.8125
+          ],
+          "normal": [
+            0.9761904761904762,
+            0.9523809523809523,
+            0.9761904761904762,
+            0.9523809523809523,
+            0.9523809523809523,
+            0.9761904761904762,
+            0.9761904761904762,
+            0.9761904761904762,
+            0.9761904761904762,
+            0.9761904761904762
+          ],
+          "abnormal": [
+            0.5,
+            0.6363636363636364,
+            0.5,
+            0.45454545454545453,
+            0.45454545454545453,
+            0.45454545454545453,
+            0.45454545454545453,
+            0.4090909090909091,
+            0.5,
+            0.5
+          ]
+        },
+        "rougeL_f1": {
+          "all": [
+            0.5562966511751886,
+            0.5837157965194518,
+            0.6571773060726425,
+            0.5882357843526982,
+            0.6082981672335876,
+            0.6838629321420862,
+            0.6525935661406975,
+            0.66675327806161,
+            0.6608902998786093,
+            0.654277591886247
+          ],
+          "normal": [
+            0.7209387173672888,
+            0.753298421155564,
+            0.8569949891378463,
+            0.7305099001527573,
+            0.7632668918383203,
+            0.8900431579003006,
+            0.8437468616040045,
+            0.8762315726601441,
+            0.8596582766750835,
+            0.8537058957227026
+          ],
+          "abnormal": [
+            0.2419799793539066,
+            0.2599671494868741,
+            0.2757071838572532,
+            0.31662156327985796,
+            0.31244878389727976,
+            0.2902461375127674,
+            0.2876645475289297,
+            0.2668401701916814,
+            0.2814241623580676,
+            0.2735508300166502
+          ]
+        },
+        "coverage": {
+          "all": [
+            0.3726260625554356,
+            0.34840448243245714,
+            0.3972100869846587,
+            0.40963945368357135,
+            0.38629941193674744,
+            0.40849183085935803,
+            0.3884214599058349,
+            0.39753200381489856,
+            0.37315301120448174,
+            0.37689598408807967
+          ],
+          "normal": [
+            0.30408163265306126,
+            0.3165445665445666,
+            0.36129148629148633,
+            0.34901738473167043,
+            0.36311069882498453,
+            0.3553571428571428,
+            0.345436507936508,
+            0.34841269841269845,
+            0.33584656084656084,
+            0.3406084656084656
+          ],
+          "abnormal": [
+            0.5034836105508776,
+            0.40922795821843005,
+            0.4657819610352606,
+            0.5253724944099276,
+            0.43056877333193116,
+            0.5099307806817688,
+            0.47048364093818634,
+            0.49130522321909886,
+            0.44437441643324005,
+            0.44617215573097924
+          ]
+        },
+        "density": {
+          "all": [
+            1.159149957047596,
+            0.7956348855775324,
+            0.7257729651222006,
+            1.0742804601444307,
+            0.9260321184663289,
+            1.0080203009550837,
+            0.8467620776214526,
+            0.770047221145083,
+            0.7571811868686869,
+            0.762751210016835
+          ],
+          "normal": [
+            0.41258503401360547,
+            0.3998778998778999,
+            0.4745189995189995,
+            0.45105820105820105,
+            0.5250446643303786,
+            0.4757275132275132,
+            0.46580687830687834,
+            0.4330687830687831,
+            0.4257936507936508,
+            0.4591269841269841
+          ],
+          "abnormal": [
+            2.5844102646579428,
+            1.551170949185922,
+            1.2054396267283114,
+            2.264068409309051,
+            1.6915536218167795,
+            2.0242156229804453,
+            1.5740401854038217,
+            1.413369693836201,
+            1.389830119375574,
+            1.3423974594429142
+          ]
+        },
+        "fixed_string_rate": [
+          0.65625,
+          0.578125,
+          0.375,
+          0.21875,
+          0.1875,
+          0.203125,
+          0.171875,
+          0.1875,
+          0.140625,
+          0.125
+        ],
+        "top1_share": [
+          0.65625,
+          0.578125,
+          0.375,
+          0.265625,
+          0.1875,
+          0.203125,
+          0.171875,
+          0.1875,
+          0.140625,
+          0.15625
+        ]
+      },
+      "extras_exploratory": {
+        "all": {
+          "e5_minus_loss_pick": {
+            "point": 0.06604180753354882,
+            "low": -0.004512236436615745,
+            "high": 0.1359901630108229
+          },
+          "late_minus_loss_pick": {
+            "point": 0.07039289963909277,
+            "low": 0.0076821111028287335,
+            "high": 0.1294420169900064
+          },
+          "n_cases": 64,
+          "n_groups": 53,
+          "few_groups": false
+        },
+        "normal": {
+          "e5_minus_loss_pick": {
+            "point": 0.12319599556994516,
+            "low": 0.01840011727782628,
+            "high": 0.237214248055687
+          },
+          "late_minus_loss_pick": {
+            "point": 0.1278257515127263,
+            "low": 0.03699853384114589,
+            "high": 0.21674494202054537
+          },
+          "n_cases": 42,
+          "n_groups": 32,
+          "few_groups": false
+        },
+        "abnormal": {
+          "e5_minus_loss_pick": {
+            "point": -0.04307073326320779,
+            "low": -0.12627456171578316,
+            "high": 0.026292884311148186
+          },
+          "late_minus_loss_pick": {
+            "point": -0.03925163575602576,
+            "low": -0.09550008050586892,
+            "high": 0.014982297974184832
+          },
+          "n_cases": 22,
+          "n_groups": 22,
+          "few_groups": false
+        }
+      },
+      "empties": {
+        "raw_empty": 0,
+        "empty_after_normalize": 0,
+        "zero_copy_tokens": 0
+      },
+      "top_outputs": {
+        "0.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            42
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            4
+          ],
+          [
+            "1 diffuse bilateral interstitial and alveolar opacities consistent with chronic obstructive lung disease and bullous emphysema 2 irregular opacities in the left lung apex that could represent a cavitary lesion in the left lung apex",
+            1
+          ],
+          [
+            "1 bilateral basilar atelectasis 2 no acute cardiopulmonary disease",
+            1
+          ],
+          [
+            "no acute cardiopulmonary process",
+            1
+          ]
+        ],
+        "1": [
+          [
+            "no acute cardiopulmonary abnormality",
+            37
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            4
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality 2 chronic obstructive lung disease and bullous emphysema 3 irregular opacities in the left lung apex that could represent a cavitary lesion in the left lung apex",
+            1
+          ],
+          [
+            "no active disease",
+            1
+          ]
+        ],
+        "1.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            24
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "no acute disease",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "2": [
+          [
+            "no acute cardiopulmonary process",
+            17
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            14
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "no acute disease",
+            4
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "2.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            12
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            11
+          ],
+          [
+            "no acute cardiopulmonary process",
+            5
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            4
+          ],
+          [
+            "no acute disease",
+            3
+          ]
+        ],
+        "3": [
+          [
+            "no acute cardiopulmonary abnormality",
+            13
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            7
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "no acute disease",
+            4
+          ],
+          [
+            "normal chest",
+            3
+          ]
+        ],
+        "3.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            11
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            9
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "no acute cardiopulmonary process",
+            4
+          ],
+          [
+            "no acute disease",
+            4
+          ]
+        ],
+        "4": [
+          [
+            "no acute cardiopulmonary abnormality",
+            12
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            9
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "no acute disease",
+            3
+          ]
+        ],
+        "4.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            9
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            9
+          ],
+          [
+            "no acute cardiopulmonary process",
+            5
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "no acute disease",
+            4
+          ]
+        ],
+        "5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            10
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            9
+          ],
+          [
+            "no acute cardiopulmonary process",
+            5
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            4
+          ],
+          [
+            "no acute disease",
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "train_run": "pilot-train-Bt-s8000-lr2e-4-const-20261127-015653-23ce5d",
+      "label": "Bt constant s8000 lr=2e-04",
+      "epochs": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0
+      ],
+      "val_loss": [
+        1.1101558513603096,
+        1.0155012030957815,
+        0.9525961260319713,
+        0.9166965931265381,
+        0.9870626324139453,
+        0.9719008818657372,
+        1.177723712789842,
+        1.1015916680522944,
+        1.234164790270725,
+        1.2711816525379143
+      ],
+      "rougeL_mean": {
+        "stripped": [
+          0.5559494289529664,
+          0.5760519500112251,
+          0.6311828770158184,
+          0.6192998475640554,
+          0.5352850482472956,
+          0.6720306974159591,
+          0.6148224596217176,
+          0.6632536332543715,
+          0.6515405246926822,
+          0.6623089235206044
+        ],
+        "raw": [
+          0.5556157745991328,
+          0.5751829667518301,
+          0.630209457309708,
+          0.6187692635034566,
+          0.5355497777195789,
+          0.6714761029278619,
+          0.6121203153820074,
+          0.6627323046370491,
+          0.6497513078205543,
+          0.6601890788836864
+        ]
+      },
+      "guide_2_6": {
+        "loss_pick_epoch": 2.0,
+        "rouge_pick_epoch": 3.0,
+        "rouge_pick_epoch_by_form": {
+          "stripped": 3.0,
+          "raw": 3.0
+        },
+        "differ": true,
+        "at_loss_pick": {
+          "val_loss": 0.9166965931265381,
+          "rougeL": 0.6192998475640554
+        },
+        "at_rouge_pick": {
+          "val_loss": 0.9719008818657372,
+          "rougeL": 0.6720306974159591
+        },
+        "pick_stability": {
+          "0.5": 0.0,
+          "1": 0.0,
+          "1.5": 0.0013,
+          "2": 0.0026,
+          "2.5": 0.0003,
+          "3": 0.4223,
+          "3.5": 0.003,
+          "4": 0.1094,
+          "4.5": 0.1653,
+          "5": 0.2958
+        },
+        "rule": "report both and keep the loss rule (guide \u00a72.6 l.275)"
+      },
+      "d031_shadow": {
+        "metrics": [
+          "rougeL_f1",
+          "copy_rate",
+          "template_rate"
+        ],
+        "rule_pick_epoch": 2.0,
+        "replays": {
+          "1": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 2.5,
+            "differs": false
+          },
+          "2": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 3.0,
+            "differs": false
+          },
+          "4": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 4.0,
+            "differs": false
+          }
+        },
+        "comparisons": {}
+      },
+      "cells": {
+        "template_rate": {
+          "all": [
+            0.828125,
+            0.875,
+            0.8125,
+            0.78125,
+            0.71875,
+            0.78125,
+            0.71875,
+            0.8125,
+            0.75,
+            0.703125
+          ],
+          "normal": [
+            0.9761904761904762,
+            0.9761904761904762,
+            0.9523809523809523,
+            0.9523809523809523,
+            0.8095238095238095,
+            0.9523809523809523,
+            0.9285714285714286,
+            0.9761904761904762,
+            0.9523809523809523,
+            0.9285714285714286
+          ],
+          "abnormal": [
+            0.5454545454545454,
+            0.6818181818181818,
+            0.5454545454545454,
+            0.45454545454545453,
+            0.5454545454545454,
+            0.45454545454545453,
+            0.3181818181818182,
+            0.5,
+            0.36363636363636365,
+            0.2727272727272727
+          ]
+        },
+        "rougeL_f1": {
+          "all": [
+            0.5559494289529664,
+            0.5760519500112251,
+            0.6311828770158184,
+            0.6192998475640554,
+            0.5352850482472956,
+            0.6720306974159591,
+            0.6148224596217176,
+            0.6632536332543715,
+            0.6515405246926822,
+            0.6623089235206044
+          ],
+          "normal": [
+            0.7209387173672888,
+            0.7387481566052995,
+            0.828698285841143,
+            0.7831277849134992,
+            0.6490644937073509,
+            0.8694932712789856,
+            0.8020046091474662,
+            0.863402602688317,
+            0.8256716828145398,
+            0.8415214415214416
+          ],
+          "abnormal": [
+            0.24096987834380562,
+            0.26545010105890127,
+            0.25410800562201685,
+            0.30653742171511716,
+            0.3180697432780992,
+            0.2950566927683633,
+            0.2574747196180154,
+            0.2811510552441117,
+            0.3191083137327718,
+            0.32017593460991556
+          ]
+        },
+        "coverage": {
+          "all": [
+            0.3671573125554356,
+            0.342703457479483,
+            0.39339816228179714,
+            0.404755752315495,
+            0.4269716997977867,
+            0.4061608414733415,
+            0.44122258595566655,
+            0.3827057979606533,
+            0.41346450985697314,
+            0.39204124746214414
+          ],
+          "normal": [
+            0.30408163265306126,
+            0.30886243386243384,
+            0.36679035250463826,
+            0.3499098124098124,
+            0.4346749811035525,
+            0.37441421012849585,
+            0.382948785574836,
+            0.37176527176527174,
+            0.34141767818238405,
+            0.3280371744657459
+          ],
+          "abnormal": [
+            0.4875745196417867,
+            0.4073090480211223,
+            0.44419489003819146,
+            0.5094616375899799,
+            0.4122654354867794,
+            0.4667680467680468,
+            0.5524725685008884,
+            0.40359225706092716,
+            0.551008461235734,
+            0.5142308413643589
+          ]
+        },
+        "density": {
+          "all": [
+            1.1469103737142627,
+            1.0107411221067375,
+            0.8464861926724591,
+            1.011312048347894,
+            0.8469768418477657,
+            1.0394641585266586,
+            0.9171253153553133,
+            0.7308667775616505,
+            1.1241963688884646,
+            0.8683740483858876
+          ],
+          "normal": [
+            0.41258503401360547,
+            0.39219576719576715,
+            0.5269566412423555,
+            0.4970959595959596,
+            0.5558767951625094,
+            0.4605820105820106,
+            0.5505097493542872,
+            0.47133237133237127,
+            0.4235838779956427,
+            0.43554078196935336
+          ],
+          "abnormal": [
+            2.548804204051882,
+            2.1916004360276804,
+            1.4564971544935659,
+            1.9929973086924955,
+            1.4027132946105278,
+            2.1446028046028043,
+            1.61702775953909,
+            1.2263415530902744,
+            2.4617293060474883,
+            1.6946921024538162
+          ]
+        },
+        "fixed_string_rate": [
+          0.625,
+          0.625,
+          0.421875,
+          0.375,
+          0.140625,
+          0.234375,
+          0.109375,
+          0.125,
+          0.1875,
+          0.109375
+        ],
+        "top1_share": [
+          0.625,
+          0.625,
+          0.421875,
+          0.375,
+          0.203125,
+          0.234375,
+          0.15625,
+          0.171875,
+          0.1875,
+          0.15625
+        ]
+      },
+      "extras_exploratory": {
+        "all": {
+          "e5_minus_loss_pick": {
+            "point": 0.0430090759565491,
+            "low": -0.03357504984765526,
+            "high": 0.12352083805908202
+          },
+          "late_minus_loss_pick": {
+            "point": 0.02868153770828851,
+            "low": -0.020862018597562017,
+            "high": 0.08439961190303101
+          },
+          "n_cases": 64,
+          "n_groups": 53,
+          "few_groups": false
+        },
+        "normal": {
+          "e5_minus_loss_pick": {
+            "point": 0.05839365660794232,
+            "low": -0.055177527218152216,
+            "high": 0.19790806030389355
+          },
+          "late_minus_loss_pick": {
+            "point": 0.050022299129442,
+            "low": -0.025884105973391663,
+            "high": 0.14837056172993673
+          },
+          "n_cases": 42,
+          "n_groups": 32,
+          "few_groups": false
+        },
+        "abnormal": {
+          "e5_minus_loss_pick": {
+            "point": 0.013638512894798348,
+            "low": -0.07297807378853886,
+            "high": 0.1046320776530192
+          },
+          "late_minus_loss_pick": {
+            "point": -0.01205991591391359,
+            "low": -0.06927614643792047,
+            "high": 0.047573562742523084
+          },
+          "n_cases": 22,
+          "n_groups": 22,
+          "few_groups": false
+        }
+      },
+      "empties": {
+        "raw_empty": 0,
+        "empty_after_normalize": 0,
+        "zero_copy_tokens": 0
+      },
+      "top_outputs": {
+        "0.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            40
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            4
+          ],
+          [
+            "no acute cardiopulmonary process",
+            2
+          ],
+          [
+            "1 diffuse bilateral interstitial and alveolar opacities consistent with chronic obstructive lung disease and bullous emphysema 2 irregular opacities in the left lung apex that could represent a cavitary lesion in the left lung apex",
+            1
+          ],
+          [
+            "1 bilateral basilar atelectasis 2 no acute cardiopulmonary disease",
+            1
+          ]
+        ],
+        "1": [
+          [
+            "no acute cardiopulmonary abnormality",
+            40
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ],
+          [
+            "no acute cardiopulmonary abnormality no evidence of active tuberculosis",
+            2
+          ],
+          [
+            "chronic obstructive lung disease and bullous emphysema there are irregular opacities in the left lung apex that could represent a cavitary lesion in the left lung apex",
+            1
+          ]
+        ],
+        "1.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            27
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "no acute disease",
+            3
+          ],
+          [
+            "no acute intrathoracic abnormality",
+            2
+          ]
+        ],
+        "2": [
+          [
+            "no acute cardiopulmonary abnormality",
+            24
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "no acute cardiopulmonary process",
+            6
+          ],
+          [
+            "no acute disease",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "2.5": [
+          [
+            "no acute cardiopulmonary disease",
+            13
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            9
+          ],
+          [
+            "no acute cardiopulmonary process",
+            5
+          ],
+          [
+            "clear lungs",
+            5
+          ],
+          [
+            "no acute disease",
+            3
+          ]
+        ],
+        "3": [
+          [
+            "no acute cardiopulmonary abnormality",
+            15
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            8
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            7
+          ],
+          [
+            "no acute cardiopulmonary findings",
+            4
+          ],
+          [
+            "normal chest",
+            3
+          ]
+        ],
+        "3.5": [
+          [
+            "no acute cardiopulmonary abnormalities",
+            10
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            7
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "no acute pulmonary disease",
+            3
+          ]
+        ],
+        "4": [
+          [
+            "no acute cardiopulmonary abnormality",
+            11
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            10
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no acute cardiopulmonary disease",
+            3
+          ]
+        ],
+        "4.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            12
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            9
+          ],
+          [
+            "no acute cardiopulmonary process",
+            5
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "5": [
+          [
+            "no acute cardiopulmonary disease",
+            10
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            7
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            7
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "no acute cardiopulmonary findings",
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "train_run": "pilot-train-Bt-s9000-lr1e-4-20261126-022334-5e3424",
+      "label": "Bt cosine s9000 lr=1e-04",
+      "epochs": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0
+      ],
+      "val_loss": [
+        1.1595554314501426,
+        1.033229287290047,
+        0.982663002063183,
+        0.9303397029907319,
+        0.9565876287661321,
+        0.93042864536151,
+        1.0205813153304062,
+        1.0210871988158288,
+        1.1297051918505128,
+        1.1323903924665053
+      ],
+      "rougeL_mean": {
+        "stripped": [
+          0.5379755715613452,
+          0.5391420389824028,
+          0.5532023640288802,
+          0.6041886880460297,
+          0.6478515017177964,
+          0.6413986519647619,
+          0.6588982545455426,
+          0.6762637520849457,
+          0.6640347906727626,
+          0.6680932733256438
+        ],
+        "raw": [
+          0.5372389303375862,
+          0.5386695371145915,
+          0.5533081775611949,
+          0.6032028072337071,
+          0.6463554472921255,
+          0.640735875105878,
+          0.6588527509773044,
+          0.6752468431691823,
+          0.6629785549163738,
+          0.6666641715405732
+        ]
+      },
+      "guide_2_6": {
+        "loss_pick_epoch": 2.0,
+        "rouge_pick_epoch": 4.0,
+        "rouge_pick_epoch_by_form": {
+          "stripped": 4.0,
+          "raw": 4.0
+        },
+        "differ": true,
+        "at_loss_pick": {
+          "val_loss": 0.9303397029907319,
+          "rougeL": 0.6041886880460297
+        },
+        "at_rouge_pick": {
+          "val_loss": 1.0210871988158288,
+          "rougeL": 0.6762637520849457
+        },
+        "pick_stability": {
+          "0.5": 0.0,
+          "1": 0.0,
+          "1.5": 0.0006,
+          "2": 0.0008,
+          "2.5": 0.0039,
+          "3": 0.0327,
+          "3.5": 0.1024,
+          "4": 0.5274,
+          "4.5": 0.0906,
+          "5": 0.2416
+        },
+        "rule": "report both and keep the loss rule (guide \u00a72.6 l.275)"
+      },
+      "d031_shadow": {
+        "metrics": [
+          "rougeL_f1",
+          "copy_rate",
+          "template_rate"
+        ],
+        "rule_pick_epoch": 2.0,
+        "replays": {
+          "1": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 2.5,
+            "differs": false
+          },
+          "2": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 3.0,
+            "differs": false
+          },
+          "4": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 4.0,
+            "differs": false
+          }
+        },
+        "comparisons": {}
+      },
+      "cells": {
+        "template_rate": {
+          "all": [
+            0.8125,
+            0.796875,
+            0.84375,
+            0.8125,
+            0.8125,
+            0.78125,
+            0.765625,
+            0.78125,
+            0.734375,
+            0.765625
+          ],
+          "normal": [
+            1.0,
+            0.9761904761904762,
+            1.0,
+            0.9761904761904762,
+            0.9761904761904762,
+            0.9761904761904762,
+            0.9761904761904762,
+            0.9523809523809523,
+            0.9285714285714286,
+            0.9523809523809523
+          ],
+          "abnormal": [
+            0.45454545454545453,
+            0.45454545454545453,
+            0.5454545454545454,
+            0.5,
+            0.5,
+            0.4090909090909091,
+            0.36363636363636365,
+            0.45454545454545453,
+            0.36363636363636365,
+            0.4090909090909091
+          ]
+        },
+        "rougeL_f1": {
+          "all": [
+            0.5379755715613452,
+            0.5391420389824028,
+            0.5532023640288802,
+            0.6041886880460297,
+            0.6478515017177964,
+            0.6413986519647619,
+            0.6588982545455426,
+            0.6762637520849457,
+            0.6640347906727626,
+            0.6680932733256438
+          ],
+          "normal": [
+            0.6872733087018801,
+            0.6904180475609047,
+            0.6910242263183439,
+            0.7602245637959923,
+            0.8359868410620289,
+            0.819885700978138,
+            0.8549524549524548,
+            0.8623837802409232,
+            0.8345958274529705,
+            0.8463538063162124
+          ],
+          "abnormal": [
+            0.25295261883850567,
+            0.2503423862416263,
+            0.2900878996580859,
+            0.3063020161597373,
+            0.28868403569698864,
+            0.300650649302862,
+            0.2846129628596188,
+            0.3209436983326252,
+            0.3384182659105481,
+            0.32777771034364944
+          ]
+        },
+        "coverage": {
+          "all": [
+            0.38913726942400995,
+            0.42080942954104716,
+            0.3944018221361971,
+            0.38141825051775713,
+            0.42373443975006475,
+            0.39747264111984504,
+            0.3985953282828283,
+            0.37423777033152034,
+            0.3930288600173414,
+            0.3868532311212338
+          ],
+          "normal": [
+            0.314484126984127,
+            0.3708333333333333,
+            0.3791366041366041,
+            0.33465608465608465,
+            0.36654985226413794,
+            0.34503968253968254,
+            0.3584415584415584,
+            0.34354904354904353,
+            0.34487179487179487,
+            0.34034391534391534
+          ],
+          "abnormal": [
+            0.531656904991059,
+            0.5162183404830464,
+            0.4235445110445111,
+            0.4706914762536771,
+            0.5329050158595614,
+            0.49757192568197345,
+            0.47525252525252526,
+            0.4328253396435215,
+            0.4849650752952029,
+            0.475643743059751
+          ]
+        },
+        "density": {
+          "all": [
+            1.6642169945073633,
+            1.0909471961861668,
+            0.8921470456626708,
+            0.790195054853772,
+            1.2529946326821326,
+            0.8729935931210603,
+            0.8671897546897547,
+            0.8052301864801865,
+            0.9187100558146127,
+            0.945182682844028
+          ],
+          "normal": [
+            0.4216269841269841,
+            0.5136904761904763,
+            0.5271885521885522,
+            0.4232804232804233,
+            0.5220023362880506,
+            0.43035714285714294,
+            0.44213564213564216,
+            0.43133903133903134,
+            0.4278998778998779,
+            0.42923280423280424
+          ],
+          "abnormal": [
+            4.036434287051723,
+            2.192982752541576,
+            1.588885987749624,
+            1.4906684424028922,
+            2.6485253803435627,
+            1.7180268163521752,
+            1.678656696838515,
+            1.5190223917496646,
+            1.8557113045609248,
+            1.9301779056472732
+          ]
+        },
+        "fixed_string_rate": [
+          0.390625,
+          0.296875,
+          0.3125,
+          0.28125,
+          0.34375,
+          0.1875,
+          0.171875,
+          0.28125,
+          0.140625,
+          0.15625
+        ],
+        "top1_share": [
+          0.390625,
+          0.296875,
+          0.3125,
+          0.28125,
+          0.359375,
+          0.1875,
+          0.171875,
+          0.28125,
+          0.15625,
+          0.171875
+        ]
+      },
+      "extras_exploratory": {
+        "all": {
+          "e5_minus_loss_pick": {
+            "point": 0.06390458527961415,
+            "low": -0.005948984913882002,
+            "high": 0.13275152445365127
+          },
+          "late_minus_loss_pick": {
+            "point": 0.06263382961119401,
+            "low": 0.003916071246172951,
+            "high": 0.1256231581081111
+          },
+          "n_cases": 64,
+          "n_groups": 53,
+          "few_groups": false
+        },
+        "normal": {
+          "e5_minus_loss_pick": {
+            "point": 0.08612924252021996,
+            "low": -0.020665520161055866,
+            "high": 0.19661560394003735
+          },
+          "late_minus_loss_pick": {
+            "point": 0.08934690344464781,
+            "low": 0.0012052481661856613,
+            "high": 0.19304476568568374
+          },
+          "n_cases": 42,
+          "n_groups": 32,
+          "few_groups": false
+        },
+        "abnormal": {
+          "e5_minus_loss_pick": {
+            "point": 0.021475694183912142,
+            "low": -0.039578298682858885,
+            "high": 0.09773935763205206
+          },
+          "late_minus_loss_pick": {
+            "point": 0.011636143201873062,
+            "low": -0.04627344729855995,
+            "high": 0.08453735115506913
+          },
+          "n_cases": 22,
+          "n_groups": 22,
+          "few_groups": false
+        }
+      },
+      "empties": {
+        "raw_empty": 0,
+        "empty_after_normalize": 0,
+        "zero_copy_tokens": 0
+      },
+      "top_outputs": {
+        "0.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            25
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            17
+          ],
+          [
+            "no acute disease",
+            2
+          ],
+          [
+            "1 diffuse bilateral interstitial and alveolar opacities consistent with chronic obstructive lung disease and bullous emphysema 2 irregular opacities in the left lung apex that could represent a cavitary lesion in the left lung apex 3 streaky opacities in the right upper lobe xxxx scarring",
+            1
+          ],
+          [
+            "1 bilateral basilar atelectasis 2 low lung volumes",
+            1
+          ]
+        ],
+        "1": [
+          [
+            "no acute cardiopulmonary abnormality",
+            19
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            10
+          ],
+          [
+            "no acute preoperative cardiopulmonary abnormality",
+            7
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ],
+          [
+            "no acute pulmonary disease",
+            3
+          ]
+        ],
+        "1.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            20
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "no acute or active disease",
+            6
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ],
+          [
+            "1 no acute disease",
+            3
+          ]
+        ],
+        "2": [
+          [
+            "no acute cardiopulmonary abnormality",
+            18
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            15
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "no acute pulmonary disease",
+            2
+          ],
+          [
+            "no acute disease",
+            2
+          ]
+        ],
+        "2.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            23
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "normal chest exam",
+            3
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality",
+            2
+          ],
+          [
+            "no acute disease",
+            2
+          ]
+        ],
+        "3": [
+          [
+            "no acute cardiopulmonary abnormality",
+            12
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            12
+          ],
+          [
+            "no acute cardiopulmonary process",
+            4
+          ],
+          [
+            "normal chest exam",
+            3
+          ],
+          [
+            "1 no acute cardiopulmonary process",
+            3
+          ]
+        ],
+        "3.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            11
+          ],
+          [
+            "no acute abnormality",
+            6
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            5
+          ],
+          [
+            "normal chest",
+            3
+          ]
+        ],
+        "4": [
+          [
+            "no acute cardiopulmonary abnormality",
+            18
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "no acute disease",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "4.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            10
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            9
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            11
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            9
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "train_run": "pilot-train-Bt-s9000-lr1e-4-const-20261126-022335-8cc6af",
+      "label": "Bt constant s9000 lr=1e-04",
+      "epochs": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0
+      ],
+      "val_loss": [
+        1.1593725699000994,
+        1.034431764546225,
+        0.9838567638917337,
+        0.9359647074518137,
+        0.9578558110249945,
+        0.9549471280654311,
+        1.0682831526860042,
+        1.047130073929054,
+        1.1998377067930885,
+        1.1853991505386328
+      ],
+      "rougeL_mean": {
+        "stripped": [
+          0.5313960276566209,
+          0.5256481850014164,
+          0.5369230731717878,
+          0.6254639891728286,
+          0.6121471082092433,
+          0.6216976002301488,
+          0.669058644800766,
+          0.6556318494602953,
+          0.6581146763447202,
+          0.6591804886760739
+        ],
+        "raw": [
+          0.530543343603652,
+          0.5249099082630508,
+          0.5361174104702908,
+          0.6243762654070864,
+          0.6111418659310561,
+          0.6205076279200565,
+          0.6684372512938068,
+          0.6546681750528207,
+          0.6582664742480205,
+          0.6574868247464187
+        ]
+      },
+      "guide_2_6": {
+        "loss_pick_epoch": 2.0,
+        "rouge_pick_epoch": 3.5,
+        "rouge_pick_epoch_by_form": {
+          "stripped": 3.5,
+          "raw": 3.5
+        },
+        "differ": true,
+        "at_loss_pick": {
+          "val_loss": 0.9359647074518137,
+          "rougeL": 0.6254639891728286
+        },
+        "at_rouge_pick": {
+          "val_loss": 1.0682831526860042,
+          "rougeL": 0.669058644800766
+        },
+        "pick_stability": {
+          "0.5": 0.0,
+          "1": 0.0,
+          "1.5": 0.0,
+          "2": 0.0354,
+          "2.5": 0.0012,
+          "3": 0.0157,
+          "3.5": 0.4183,
+          "4": 0.1633,
+          "4.5": 0.1913,
+          "5": 0.1748
+        },
+        "rule": "report both and keep the loss rule (guide \u00a72.6 l.275)"
+      },
+      "d031_shadow": {
+        "metrics": [
+          "rougeL_f1",
+          "copy_rate",
+          "template_rate"
+        ],
+        "rule_pick_epoch": 2.0,
+        "replays": {
+          "1": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 2.5,
+            "differs": false
+          },
+          "2": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 3.0,
+            "differs": false
+          },
+          "4": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 4.0,
+            "differs": false
+          }
+        },
+        "comparisons": {}
+      },
+      "cells": {
+        "template_rate": {
+          "all": [
+            0.8125,
+            0.796875,
+            0.875,
+            0.84375,
+            0.796875,
+            0.78125,
+            0.796875,
+            0.8125,
+            0.796875,
+            0.75
+          ],
+          "normal": [
+            0.9761904761904762,
+            0.9761904761904762,
+            1.0,
+            0.9761904761904762,
+            0.9523809523809523,
+            0.9761904761904762,
+            0.9761904761904762,
+            0.9761904761904762,
+            1.0,
+            0.9285714285714286
+          ],
+          "abnormal": [
+            0.5,
+            0.45454545454545453,
+            0.6363636363636364,
+            0.5909090909090909,
+            0.5,
+            0.4090909090909091,
+            0.45454545454545453,
+            0.5,
+            0.4090909090909091,
+            0.4090909090909091
+          ]
+        },
+        "rougeL_f1": {
+          "all": [
+            0.5313960276566209,
+            0.5256481850014164,
+            0.5369230731717878,
+            0.6254639891728286,
+            0.6121471082092433,
+            0.6216976002301488,
+            0.669058644800766,
+            0.6556318494602953,
+            0.6581146763447202,
+            0.6591804886760739
+          ],
+          "normal": [
+            0.6738413702699416,
+            0.6893598465027037,
+            0.6745407098348275,
+            0.8061601097315383,
+            0.7744294376647318,
+            0.7777415705987135,
+            0.8588058384111015,
+            0.8297682754449672,
+            0.8495102780817069,
+            0.8550254666132595
+          ],
+          "abnormal": [
+            0.25945491903119017,
+            0.21310774031714083,
+            0.2741984940878027,
+            0.2804986681062012,
+            0.30233538833967455,
+            0.32379547498107086,
+            0.30681400245376167,
+            0.32318958167137596,
+            0.29272307302865513,
+            0.2852946217050833
+          ]
+        },
+        "coverage": {
+          "all": [
+            0.39841938039439495,
+            0.4267399267399268,
+            0.3870802663771414,
+            0.39572256599394756,
+            0.41316395711776144,
+            0.40632019889832394,
+            0.4193807494588745,
+            0.39035429631132756,
+            0.3933472541077661,
+            0.4170042620777915
+          ],
+          "normal": [
+            0.3269179894179894,
+            0.3625,
+            0.37781385281385277,
+            0.35343915343915344,
+            0.3601284958427816,
+            0.3364061864061864,
+            0.35793650793650794,
+            0.351058201058201,
+            0.3367673331959046,
+            0.36804320018605735
+          ],
+          "abnormal": [
+            0.5349220358948054,
+            0.5493797868797868,
+            0.40477069227069234,
+            0.4764454445076455,
+            0.5144134740972687,
+            0.5397924045651318,
+            0.5366833923652105,
+            0.46537411452184174,
+            0.5013634667576835,
+            0.5104753802347385
+          ]
+        },
+        "density": {
+          "all": [
+            1.7936471317935374,
+            1.141231684981685,
+            0.9478673091954342,
+            0.7682838314828446,
+            1.1160998572683356,
+            1.1644137546481297,
+            1.2734696293290042,
+            0.7703495614628427,
+            0.8242101943036941,
+            0.9393112075832664
+          ],
+          "normal": [
+            0.6062830687830688,
+            0.5053571428571428,
+            0.5258658008658008,
+            0.4462962962962963,
+            0.544368858654573,
+            0.42538665038665036,
+            0.44206349206349205,
+            0.44153439153439156,
+            0.4204614168899883,
+            0.4669094133379848
+          ],
+          "abnormal": [
+            4.060433070268068,
+            2.355173992673993,
+            1.753506552370189,
+            1.3829873077480734,
+            2.2075863091673367,
+            2.5752836809654993,
+            2.8606995277449827,
+            1.398087613144431,
+            1.5950033148207685,
+            1.8411691784151676
+          ]
+        },
+        "fixed_string_rate": [
+          0.40625,
+          0.28125,
+          0.3125,
+          0.5,
+          0.390625,
+          0.140625,
+          0.203125,
+          0.078125,
+          0.171875,
+          0.1875
+        ],
+        "top1_share": [
+          0.40625,
+          0.28125,
+          0.3125,
+          0.5,
+          0.390625,
+          0.203125,
+          0.203125,
+          0.1875,
+          0.171875,
+          0.21875
+        ]
+      },
+      "extras_exploratory": {
+        "all": {
+          "e5_minus_loss_pick": {
+            "point": 0.033716499503245324,
+            "low": -0.028315625782046484,
+            "high": 0.10266150119721545
+          },
+          "late_minus_loss_pick": {
+            "point": 0.03503242564763515,
+            "low": -0.022188220236015632,
+            "high": 0.10372220115892339
+          },
+          "n_cases": 64,
+          "n_groups": 53,
+          "few_groups": false
+        },
+        "normal": {
+          "e5_minus_loss_pick": {
+            "point": 0.04886535688172133,
+            "low": -0.03663673977238219,
+            "high": 0.16567632070916818
+          },
+          "late_minus_loss_pick": {
+            "point": 0.042117354906220456,
+            "low": -0.04074751412933679,
+            "high": 0.16526866326036135
+          },
+          "n_cases": 42,
+          "n_groups": 32,
+          "few_groups": false
+        },
+        "abnormal": {
+          "e5_minus_loss_pick": {
+            "point": 0.0047959535988820355,
+            "low": -0.09048925048874254,
+            "high": 0.09660512291683591
+          },
+          "late_minus_loss_pick": {
+            "point": 0.021506651608517773,
+            "low": -0.055169868684068146,
+            "high": 0.09987281625636416
+          },
+          "n_cases": 22,
+          "n_groups": 22,
+          "few_groups": false
+        }
+      },
+      "empties": {
+        "raw_empty": 0,
+        "empty_after_normalize": 0,
+        "zero_copy_tokens": 0
+      },
+      "top_outputs": {
+        "0.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            26
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            13
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality",
+            2
+          ],
+          [
+            "no acute disease",
+            2
+          ],
+          [
+            "1 diffuse bilateral interstitial and alveolar opacities consistent with chronic obstructive lung disease and bullous emphysema 2 irregular opacities in the left lung apex that could represent a cavitary lesion in the left lung apex 3 streaky opacities in the right upper lobe xxxx scarring",
+            1
+          ]
+        ],
+        "1": [
+          [
+            "no acute cardiopulmonary abnormality",
+            18
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            10
+          ],
+          [
+            "no acute preoperative cardiopulmonary abnormality",
+            7
+          ],
+          [
+            "no acute cardiopulmonary process",
+            3
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ]
+        ],
+        "1.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            20
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "no acute or active disease",
+            6
+          ],
+          [
+            "no acute or active cardiac pulmonary or pleural disease",
+            3
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality",
+            3
+          ]
+        ],
+        "2": [
+          [
+            "no acute cardiopulmonary abnormality",
+            32
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "no acute disease",
+            5
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "chronic obstructive lung disease and bullous emphysema",
+            1
+          ]
+        ],
+        "2.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            25
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "no acute disease",
+            2
+          ],
+          [
+            "no acute cardiopulmonary process",
+            2
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            2
+          ]
+        ],
+        "3": [
+          [
+            "no acute cardiopulmonary disease",
+            13
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            9
+          ],
+          [
+            "no acute cardiopulmonary process",
+            7
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "3.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            13
+          ],
+          [
+            "no acute abnormality",
+            6
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            4
+          ],
+          [
+            "normal chest",
+            3
+          ]
+        ],
+        "4": [
+          [
+            "no acute cardiopulmonary abnormality",
+            12
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            12
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no acute cardiopulmonary disease",
+            3
+          ],
+          [
+            "no acute disease",
+            3
+          ]
+        ],
+        "4.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            11
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            7
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "no acute cardiopulmonary findings",
+            3
+          ]
+        ],
+        "5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            14
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            7
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no acute cardiopulmonary process",
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "train_run": "pilot-train-Bt-s9000-lr2e-4-20261126-031354-cdd618",
+      "label": "Bt cosine s9000 lr=2e-04",
+      "epochs": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0
+      ],
+      "val_loss": [
+        1.1094046180202826,
+        1.0048521785881956,
+        0.9508835506355512,
+        0.9070851962419307,
+        0.9770378448980802,
+        0.9556563191833264,
+        1.1238699636687388,
+        1.1152153722480418,
+        1.3156259235502814,
+        1.3146318551768532
+      ],
+      "rougeL_mean": {
+        "stripped": [
+          0.5438124901727843,
+          0.5604271121604751,
+          0.5793184173857853,
+          0.6027153088609267,
+          0.6174778827632089,
+          0.6682133874103267,
+          0.6522760291704135,
+          0.682734682719394,
+          0.6596250160587076,
+          0.6640588279840491
+        ],
+        "raw": [
+          0.5433726243464725,
+          0.5597771485220489,
+          0.5789146827112538,
+          0.6023397118319866,
+          0.6161736394997626,
+          0.6681143590191669,
+          0.6522481688600792,
+          0.684290443405827,
+          0.659759421897457,
+          0.6641425522622217
+        ]
+      },
+      "guide_2_6": {
+        "loss_pick_epoch": 2.0,
+        "rouge_pick_epoch": 4.0,
+        "rouge_pick_epoch_by_form": {
+          "stripped": 4.0,
+          "raw": 4.0
+        },
+        "differ": true,
+        "at_loss_pick": {
+          "val_loss": 0.9070851962419307,
+          "rougeL": 0.6027153088609267
+        },
+        "at_rouge_pick": {
+          "val_loss": 1.1152153722480418,
+          "rougeL": 0.682734682719394
+        },
+        "pick_stability": {
+          "0.5": 0.0,
+          "1": 0.0,
+          "1.5": 0.0001,
+          "2": 0.0,
+          "2.5": 0.0,
+          "3": 0.283,
+          "3.5": 0.0301,
+          "4": 0.5687,
+          "4.5": 0.0421,
+          "5": 0.076
+        },
+        "rule": "report both and keep the loss rule (guide \u00a72.6 l.275)"
+      },
+      "d031_shadow": {
+        "metrics": [
+          "rougeL_f1",
+          "copy_rate",
+          "template_rate"
+        ],
+        "rule_pick_epoch": 2.0,
+        "replays": {
+          "1": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 2.5,
+            "differs": false
+          },
+          "2": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 3.0,
+            "differs": false
+          },
+          "4": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 4.0,
+            "differs": false
+          }
+        },
+        "comparisons": {}
+      },
+      "cells": {
+        "template_rate": {
+          "all": [
+            0.84375,
+            0.796875,
+            0.859375,
+            0.8125,
+            0.78125,
+            0.78125,
+            0.75,
+            0.828125,
+            0.796875,
+            0.8125
+          ],
+          "normal": [
+            1.0,
+            0.9285714285714286,
+            0.9761904761904762,
+            0.9523809523809523,
+            0.9761904761904762,
+            0.9761904761904762,
+            0.9285714285714286,
+            0.9761904761904762,
+            0.9523809523809523,
+            0.9523809523809523
+          ],
+          "abnormal": [
+            0.5454545454545454,
+            0.5454545454545454,
+            0.6363636363636364,
+            0.5454545454545454,
+            0.4090909090909091,
+            0.4090909090909091,
+            0.4090909090909091,
+            0.5454545454545454,
+            0.5,
+            0.5454545454545454
+          ]
+        },
+        "rougeL_f1": {
+          "all": [
+            0.5438124901727843,
+            0.5604271121604751,
+            0.5793184173857853,
+            0.6027153088609267,
+            0.6174778827632089,
+            0.6682133874103267,
+            0.6522760291704135,
+            0.682734682719394,
+            0.6596250160587076,
+            0.6640588279840491
+          ],
+          "normal": [
+            0.6953422627792375,
+            0.7233488246646141,
+            0.7399370470799043,
+            0.7599892171320742,
+            0.778743082314511,
+            0.8421028706742992,
+            0.8240851080136794,
+            0.8736805522519808,
+            0.8573224672848732,
+            0.8573224672848732
+          ],
+          "abnormal": [
+            0.2545283788331916,
+            0.24939475192530053,
+            0.27268285160610367,
+            0.30246512034328127,
+            0.30960795634708677,
+            0.33624255572456113,
+            0.32427687865145144,
+            0.3182016590662734,
+            0.28220260917239137,
+            0.2951009711370213
+          ]
+        },
+        "coverage": {
+          "all": [
+            0.39305928744994567,
+            0.42369415629985485,
+            0.35694467479974445,
+            0.39586325133200134,
+            0.42284008480554536,
+            0.3974758383064304,
+            0.4293361080470456,
+            0.38099508997946496,
+            0.37451389413766056,
+            0.3736706539995659
+          ],
+          "normal": [
+            0.33477633477633484,
+            0.3918391132676848,
+            0.3374338624338625,
+            0.35505698005698005,
+            0.37176527176527174,
+            0.33452380952380956,
+            0.3907828282828283,
+            0.3544973544973545,
+            0.3408369408369408,
+            0.3408369408369408
+          ],
+          "abnormal": [
+            0.5043267425541118,
+            0.4845083293612706,
+            0.3941925893164283,
+            0.47376613285704183,
+            0.5203465460642493,
+            0.5176569841641611,
+            0.5029378239605511,
+            0.43158167589985774,
+            0.43880625952994373,
+            0.4363531973100319
+          ]
+        },
+        "density": {
+          "all": [
+            1.4903176862308107,
+            1.1801007773204464,
+            0.6496215569561158,
+            0.8040254884004884,
+            1.1980018907444894,
+            0.9906718236076788,
+            1.2308254607082731,
+            0.8283310005966256,
+            0.8429424125764586,
+            0.8093679758332449
+          ],
+          "normal": [
+            0.48520923520923515,
+            0.7045303902446759,
+            0.4207671957671958,
+            0.45197395197395196,
+            0.5171837421837422,
+            0.41785714285714287,
+            0.5304292929292929,
+            0.46772486772486777,
+            0.42929292929292934,
+            0.42929292929292934
+          ],
+          "abnormal": [
+            3.409161092726545,
+            2.088007879919645,
+            1.0865253374076904,
+            1.476123876123876,
+            2.497745628905916,
+            2.084227123222338,
+            2.567945417377236,
+            1.516760890624527,
+            1.6326368806631963,
+            1.5349657919556656
+          ]
+        },
+        "fixed_string_rate": [
+          0.296875,
+          0.171875,
+          0.234375,
+          0.359375,
+          0.234375,
+          0.203125,
+          0.171875,
+          0.203125,
+          0.1875,
+          0.1875
+        ],
+        "top1_share": [
+          0.3125,
+          0.21875,
+          0.234375,
+          0.359375,
+          0.3125,
+          0.203125,
+          0.171875,
+          0.203125,
+          0.1875,
+          0.1875
+        ]
+      },
+      "extras_exploratory": {
+        "all": {
+          "e5_minus_loss_pick": {
+            "point": 0.0613435191231225,
+            "low": -0.00838410307346562,
+            "high": 0.13052752533744894
+          },
+          "late_minus_loss_pick": {
+            "point": 0.0619583301222144,
+            "low": -0.0009433461905664807,
+            "high": 0.12773481523959349
+          },
+          "n_cases": 64,
+          "n_groups": 53,
+          "few_groups": false
+        },
+        "normal": {
+          "e5_minus_loss_pick": {
+            "point": 0.09733325015279905,
+            "low": -0.012587700311384478,
+            "high": 0.21272074599377228
+          },
+          "late_minus_loss_pick": {
+            "point": 0.09311343157677746,
+            "low": -0.010748381633798237,
+            "high": 0.2065580897544062
+          },
+          "n_cases": 42,
+          "n_groups": 32,
+          "few_groups": false
+        },
+        "abnormal": {
+          "e5_minus_loss_pick": {
+            "point": -0.007364149206259996,
+            "low": -0.07690345335960254,
+            "high": 0.0620782170149293
+          },
+          "late_minus_loss_pick": {
+            "point": 0.0024804091635030837,
+            "low": -0.055862084215459254,
+            "high": 0.06469068173486638
+          },
+          "n_cases": 22,
+          "n_groups": 22,
+          "few_groups": false
+        }
+      },
+      "empties": {
+        "raw_empty": 0,
+        "empty_after_normalize": 0,
+        "zero_copy_tokens": 0
+      },
+      "top_outputs": {
+        "0.5": [
+          [
+            "no acute cardiopulmonary disease",
+            20
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            19
+          ],
+          [
+            "no acute cardiopulmonary findings",
+            3
+          ],
+          [
+            "no acute disease",
+            3
+          ],
+          [
+            "chronic obstructive lung disease and bullous emphysema there are irregular opacities in the left lung apex that could represent a cavitary lesion in the left lung apex",
+            1
+          ]
+        ],
+        "1": [
+          [
+            "no acute cardiopulmonary disease",
+            14
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            11
+          ],
+          [
+            "no acute pulmonary disease",
+            3
+          ],
+          [
+            "no acute cardiopulmonary process",
+            3
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ]
+        ],
+        "1.5": [
+          [
+            "no acute cardiopulmonary disease",
+            15
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            15
+          ],
+          [
+            "no acute disease",
+            4
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ],
+          [
+            "1 no acute radiographic cardiopulmonary process",
+            3
+          ]
+        ],
+        "2": [
+          [
+            "no acute cardiopulmonary abnormality",
+            23
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            11
+          ],
+          [
+            "no acute disease",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "no acute cardiopulmonary process",
+            2
+          ]
+        ],
+        "2.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            20
+          ],
+          [
+            "no acute abnormality",
+            6
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "no acute disease",
+            4
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "3": [
+          [
+            "no acute cardiopulmonary abnormality",
+            13
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            13
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "1 no acute cardiopulmonary process",
+            2
+          ]
+        ],
+        "3.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            11
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "no acute abnormality",
+            6
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ]
+        ],
+        "4": [
+          [
+            "no acute cardiopulmonary abnormality",
+            13
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            7
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "4.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            12
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            7
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no acute cardiopulmonary process",
+            2
+          ]
+        ],
+        "5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            12
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            7
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no acute cardiopulmonary process",
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "train_run": "pilot-train-Bt-s9000-lr2e-4-const-20261126-031552-23ce5d",
+      "label": "Bt constant s9000 lr=2e-04",
+      "epochs": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0
+      ],
+      "val_loss": [
+        1.1098739218448803,
+        1.006351530653543,
+        0.9517386419244611,
+        0.9108937345990685,
+        0.9867456250899699,
+        0.9882054426388791,
+        1.1263319795015254,
+        1.0954785226340757,
+        1.2505848447412977,
+        1.2546039129092676
+      ],
+      "rougeL_mean": {
+        "stripped": [
+          0.5531835384507977,
+          0.561476844671163,
+          0.5796144281054283,
+          0.6135342573660932,
+          0.6313300914255618,
+          0.616453452076346,
+          0.6730917516380555,
+          0.6280100948328087,
+          0.6665527333951962,
+          0.6470775470342063
+        ],
+        "raw": [
+          0.5526867234224003,
+          0.5608268810327368,
+          0.5795181011317455,
+          0.61180176842436,
+          0.6310989813037058,
+          0.6151576610005887,
+          0.6721467192818584,
+          0.6277040887163423,
+          0.6666685207222607,
+          0.6451934075623798
+        ]
+      },
+      "guide_2_6": {
+        "loss_pick_epoch": 2.0,
+        "rouge_pick_epoch": 3.5,
+        "rouge_pick_epoch_by_form": {
+          "stripped": 3.5,
+          "raw": 3.5
+        },
+        "differ": true,
+        "at_loss_pick": {
+          "val_loss": 0.9108937345990685,
+          "rougeL": 0.6135342573660932
+        },
+        "at_rouge_pick": {
+          "val_loss": 1.1263319795015254,
+          "rougeL": 0.6730917516380555
+        },
+        "pick_stability": {
+          "0.5": 0.0,
+          "1": 0.0,
+          "1.5": 0.0002,
+          "2": 0.0139,
+          "2.5": 0.0247,
+          "3": 0.0663,
+          "3.5": 0.4357,
+          "4": 0.0411,
+          "4.5": 0.2654,
+          "5": 0.1527
+        },
+        "rule": "report both and keep the loss rule (guide \u00a72.6 l.275)"
+      },
+      "d031_shadow": {
+        "metrics": [
+          "rougeL_f1",
+          "copy_rate",
+          "template_rate"
+        ],
+        "rule_pick_epoch": 2.0,
+        "replays": {
+          "1": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 2.5,
+            "differs": false
+          },
+          "2": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 3.0,
+            "differs": false
+          },
+          "4": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 4.0,
+            "differs": false
+          }
+        },
+        "comparisons": {}
+      },
+      "cells": {
+        "template_rate": {
+          "all": [
+            0.84375,
+            0.796875,
+            0.84375,
+            0.828125,
+            0.8125,
+            0.71875,
+            0.75,
+            0.796875,
+            0.78125,
+            0.78125
+          ],
+          "normal": [
+            1.0,
+            0.9523809523809523,
+            0.9761904761904762,
+            0.9523809523809523,
+            1.0,
+            0.8809523809523809,
+            0.9523809523809523,
+            1.0,
+            0.9761904761904762,
+            0.9761904761904762
+          ],
+          "abnormal": [
+            0.5454545454545454,
+            0.5,
+            0.5909090909090909,
+            0.5909090909090909,
+            0.45454545454545453,
+            0.4090909090909091,
+            0.36363636363636365,
+            0.4090909090909091,
+            0.4090909090909091,
+            0.4090909090909091
+          ]
+        },
+        "rougeL_f1": {
+          "all": [
+            0.5531835384507977,
+            0.561476844671163,
+            0.5796144281054283,
+            0.6135342573660932,
+            0.6313300914255618,
+            0.616453452076346,
+            0.6730917516380555,
+            0.6280100948328087,
+            0.6665527333951962,
+            0.6470775470342063
+          ],
+          "normal": [
+            0.701823744260719,
+            0.7273595452166881,
+            0.7473296544725115,
+            0.7850716743573888,
+            0.8075412682555538,
+            0.7766707116331175,
+            0.8421921993350565,
+            0.796603559838854,
+            0.8604702176130749,
+            0.812358750804129
+          ],
+          "abnormal": [
+            0.2694158728136751,
+            0.24479168908425145,
+            0.25943081413190566,
+            0.28605373401907463,
+            0.29492693565921324,
+            0.3105841383770546,
+            0.3502636242165081,
+            0.3061498434576313,
+            0.29634662716106447,
+            0.3315407034734448
+          ]
+        },
+        "coverage": {
+          "all": [
+            0.38246123172654234,
+            0.404125573974887,
+            0.37736961601851304,
+            0.4000360967157842,
+            0.3981231283650639,
+            0.4061004202088761,
+            0.3988439664910254,
+            0.3818900959541551,
+            0.41145278115981243,
+            0.3886167253699423
+          ],
+          "normal": [
+            0.32882395382395385,
+            0.3745430495430495,
+            0.3441798941798942,
+            0.3474206349206349,
+            0.34748677248677245,
+            0.3625661375661376,
+            0.3494090565519137,
+            0.3061507936507936,
+            0.35337301587301584,
+            0.3424843674843675
+          ],
+          "abnormal": [
+            0.4848596713587567,
+            0.4606013024356677,
+            0.4407318122558764,
+            0.5004837965065237,
+            0.494792535041802,
+            0.48921132343592233,
+            0.493219703647511,
+            0.5264833094423905,
+            0.5223323330709694,
+            0.47668759042422143
+          ]
+        },
+        "density": {
+          "all": [
+            1.2854884319407587,
+            1.157939014504659,
+            0.8076770434766758,
+            1.1343969181859805,
+            0.9477298304667257,
+            0.9384377826013854,
+            0.9637455630562248,
+            0.9845850397379516,
+            0.8183415911345598,
+            0.8635046933875059
+          ],
+          "normal": [
+            0.47925685425685416,
+            0.7116281866281866,
+            0.4489417989417989,
+            0.4581349206349207,
+            0.43082010582010577,
+            0.4601851851851852,
+            0.4390555211983783,
+            0.35575396825396827,
+            0.4359126984126984,
+            0.41030543530543523
+          ],
+          "abnormal": [
+            2.824657807519122,
+            2.0099869586324695,
+            1.492535237588713,
+            2.4254425498743677,
+            1.9345574866102724,
+            1.8514654685777685,
+            1.9654265520575682,
+            2.18508072166192,
+            1.5484331136035678,
+            1.7287032769987312
+          ]
+        },
+        "fixed_string_rate": [
+          0.328125,
+          0.171875,
+          0.25,
+          0.5,
+          0.3125,
+          0.140625,
+          0.21875,
+          0.078125,
+          0.1875,
+          0.09375
+        ],
+        "top1_share": [
+          0.328125,
+          0.21875,
+          0.25,
+          0.5,
+          0.3125,
+          0.140625,
+          0.21875,
+          0.203125,
+          0.1875,
+          0.140625
+        ]
+      },
+      "extras_exploratory": {
+        "all": {
+          "e5_minus_loss_pick": {
+            "point": 0.03354328966811308,
+            "low": -0.06380201924752954,
+            "high": 0.13100197237349073
+          },
+          "late_minus_loss_pick": {
+            "point": 0.04014877435897347,
+            "low": -0.03300682894362252,
+            "high": 0.12400399582835965
+          },
+          "n_cases": 64,
+          "n_groups": 53,
+          "few_groups": false
+        },
+        "normal": {
+          "e5_minus_loss_pick": {
+            "point": 0.027287076446740312,
+            "low": -0.11414663539834537,
+            "high": 0.19177940115440112
+          },
+          "late_minus_loss_pick": {
+            "point": 0.0428345075403899,
+            "low": -0.06410446490849298,
+            "high": 0.18843022360059655
+          },
+          "n_cases": 42,
+          "n_groups": 32,
+          "few_groups": false
+        },
+        "abnormal": {
+          "e5_minus_loss_pick": {
+            "point": 0.04548696945437018,
+            "low": -0.03269447034313862,
+            "high": 0.12430500840525309
+          },
+          "late_minus_loss_pick": {
+            "point": 0.035021465558087536,
+            "low": -0.03520365730606376,
+            "high": 0.10306272265832943
+          },
+          "n_cases": 22,
+          "n_groups": 22,
+          "few_groups": false
+        }
+      },
+      "empties": {
+        "raw_empty": 0,
+        "empty_after_normalize": 0,
+        "zero_copy_tokens": 0
+      },
+      "top_outputs": {
+        "0.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            21
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            19
+          ],
+          [
+            "no acute disease",
+            3
+          ],
+          [
+            "no acute cardiopulmonary findings",
+            2
+          ],
+          [
+            "1 no acute disease",
+            2
+          ]
+        ],
+        "1": [
+          [
+            "no acute cardiopulmonary disease",
+            14
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            11
+          ],
+          [
+            "1 no acute cardiopulmonary process",
+            4
+          ],
+          [
+            "no acute pulmonary disease",
+            3
+          ],
+          [
+            "no acute cardiopulmonary process",
+            3
+          ]
+        ],
+        "1.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            16
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            15
+          ],
+          [
+            "no acute disease",
+            5
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ],
+          [
+            "no acute or active cardiac pulmonary or pleural disease",
+            2
+          ]
+        ],
+        "2": [
+          [
+            "no acute cardiopulmonary abnormality",
+            32
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "no acute disease",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "chronic obstructive lung disease and bullous emphysema there are irregular opacities in the left lung apex that could represent a cavitary lesion in the left lung apex",
+            1
+          ]
+        ],
+        "2.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            20
+          ],
+          [
+            "no acute abnormality",
+            6
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "no acute disease",
+            4
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "3": [
+          [
+            "no acute cardiopulmonary abnormality",
+            9
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            7
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "no acute cardiopulmonary process",
+            4
+          ],
+          [
+            "normal chest exam",
+            3
+          ]
+        ],
+        "3.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            14
+          ],
+          [
+            "no acute abnormality",
+            6
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "4": [
+          [
+            "no acute cardiopulmonary disease",
+            13
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            9
+          ],
+          [
+            "no evidence of active disease",
+            4
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "4.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            12
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "no acute abnormality",
+            6
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "no acute cardiopulmonary findings",
+            3
+          ]
+        ],
+        "5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            9
+          ],
+          [
+            "no acute abnormality",
+            7
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "no active disease",
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "train_run": "pilot-train-Bt-s9000-lr4e-4-20261127-030654-b02575",
+      "label": "Bt cosine s9000 lr=4e-04",
+      "epochs": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0
+      ],
+      "val_loss": [
+        1.103975924278573,
+        0.9836629694299688,
+        0.9510619736602577,
+        0.9247972639417696,
+        1.0274703965065561,
+        0.9843583682393179,
+        1.2035710966814246,
+        1.1866708961725534,
+        1.387106904571123,
+        1.3861435754683313
+      ],
+      "rougeL_mean": {
+        "stripped": [
+          0.5179306396866215,
+          0.5854592884732661,
+          0.6037311243831135,
+          0.588933392481052,
+          0.6235450627497858,
+          0.655845139741974,
+          0.6739042821537449,
+          0.6779044680025166,
+          0.6822359751378984,
+          0.6790536734935069
+        ],
+        "raw": [
+          0.5176651771940155,
+          0.5863261732138407,
+          0.6029015482692461,
+          0.5863068908099791,
+          0.622248589996288,
+          0.655018854363996,
+          0.6746386956097248,
+          0.6769314612958287,
+          0.6813189135841483,
+          0.6782893805883397
+        ]
+      },
+      "guide_2_6": {
+        "loss_pick_epoch": 2.0,
+        "rouge_pick_epoch": 4.5,
+        "rouge_pick_epoch_by_form": {
+          "stripped": 4.5,
+          "raw": 4.5
+        },
+        "differ": true,
+        "at_loss_pick": {
+          "val_loss": 0.9247972639417696,
+          "rougeL": 0.588933392481052
+        },
+        "at_rouge_pick": {
+          "val_loss": 1.387106904571123,
+          "rougeL": 0.6822359751378984
+        },
+        "pick_stability": {
+          "0.5": 0.0,
+          "1": 0.0,
+          "1.5": 0.0005,
+          "2": 0.0,
+          "2.5": 0.0013,
+          "3": 0.0292,
+          "3.5": 0.2502,
+          "4": 0.2545,
+          "4.5": 0.3105,
+          "5": 0.1538
+        },
+        "rule": "report both and keep the loss rule (guide \u00a72.6 l.275)"
+      },
+      "d031_shadow": {
+        "metrics": [
+          "rougeL_f1",
+          "copy_rate",
+          "template_rate"
+        ],
+        "rule_pick_epoch": 2.0,
+        "replays": {
+          "1": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 2.5,
+            "differs": false
+          },
+          "2": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 3.0,
+            "differs": false
+          },
+          "4": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 4.0,
+            "differs": false
+          }
+        },
+        "comparisons": {}
+      },
+      "cells": {
+        "template_rate": {
+          "all": [
+            0.90625,
+            0.78125,
+            0.84375,
+            0.84375,
+            0.796875,
+            0.765625,
+            0.78125,
+            0.78125,
+            0.75,
+            0.78125
+          ],
+          "normal": [
+            1.0,
+            0.9761904761904762,
+            1.0,
+            0.9285714285714286,
+            0.9761904761904762,
+            0.9523809523809523,
+            0.9523809523809523,
+            0.9761904761904762,
+            0.9523809523809523,
+            0.9761904761904762
+          ],
+          "abnormal": [
+            0.7272727272727273,
+            0.4090909090909091,
+            0.5454545454545454,
+            0.6818181818181818,
+            0.45454545454545453,
+            0.4090909090909091,
+            0.45454545454545453,
+            0.4090909090909091,
+            0.36363636363636365,
+            0.4090909090909091
+          ]
+        },
+        "rougeL_f1": {
+          "all": [
+            0.5179306396866215,
+            0.5854592884732661,
+            0.6037311243831135,
+            0.588933392481052,
+            0.6235450627497858,
+            0.655845139741974,
+            0.6739042821537449,
+            0.6779044680025166,
+            0.6822359751378984,
+            0.6790536734935069
+          ],
+          "normal": [
+            0.6741969670541098,
+            0.7506488012127109,
+            0.7708478029906602,
+            0.7474933796362367,
+            0.8104702176130748,
+            0.8464970214970216,
+            0.8535197606626179,
+            0.8817732462469304,
+            0.885588525805917,
+            0.8815397565397566
+          ],
+          "abnormal": [
+            0.21960401471232532,
+            0.2700974914252349,
+            0.28469019249597916,
+            0.2862279624575177,
+            0.26668794891987074,
+            0.2918733654823378,
+            0.33100200500044213,
+            0.28870043680863566,
+            0.2940174693171351,
+            0.29248933313248465
+          ]
+        },
+        "coverage": {
+          "all": [
+            0.3492724187577129,
+            0.41867474402425064,
+            0.38244408200850016,
+            0.3856171983210027,
+            0.3909814694970945,
+            0.38357467185592187,
+            0.41236765564479383,
+            0.4275945473470695,
+            0.42289143956193587,
+            0.4133622198879552
+          ],
+          "normal": [
+            0.33856421356421357,
+            0.34523809523809523,
+            0.32962962962962966,
+            0.3523911273911274,
+            0.34378908128908126,
+            0.34589947089947093,
+            0.36819384319384313,
+            0.3789777021919879,
+            0.3696523053665911,
+            0.3601284958427816
+          ],
+          "abnormal": [
+            0.36971535594530247,
+            0.5588719826160019,
+            0.4832716729136166,
+            0.4490487882780372,
+            0.4810760288033016,
+            0.4555000555000555,
+            0.4966994794147904,
+            0.5204085244613161,
+            0.5245297866621397,
+            0.5149902385196502
+          ]
+        },
+        "density": {
+          "all": [
+            0.6507986396773161,
+            1.1904494240226149,
+            0.8391300883508365,
+            0.7179106332978615,
+            0.7000021785178036,
+            0.7466498778998779,
+            0.9580668052707526,
+            0.9382695171043312,
+            1.055470512857921,
+            0.8878147613211952
+          ],
+          "normal": [
+            0.4478715728715728,
+            0.4619047619047619,
+            0.40899470899470897,
+            0.44229751729751726,
+            0.4631974506974507,
+            0.43875661375661373,
+            0.45188792688792695,
+            0.5297713529856387,
+            0.4847316704459562,
+            0.44346182917611493
+          ],
+          "abnormal": [
+            1.0382048581246444,
+            2.581307415338516,
+            1.6602976307579889,
+            1.244081127480337,
+            1.152083931629386,
+            1.3344461094461093,
+            1.924408300365238,
+            1.7181296486036528,
+            2.1450628483716723,
+            1.7361249045072575
+          ]
+        },
+        "fixed_string_rate": [
+          0.4375,
+          0.3125,
+          0.34375,
+          0.375,
+          0.375,
+          0.1875,
+          0.15625,
+          0.140625,
+          0.140625,
+          0.171875
+        ],
+        "top1_share": [
+          0.4375,
+          0.3125,
+          0.34375,
+          0.375,
+          0.390625,
+          0.1875,
+          0.15625,
+          0.15625,
+          0.15625,
+          0.171875
+        ]
+      },
+      "extras_exploratory": {
+        "all": {
+          "e5_minus_loss_pick": {
+            "point": 0.09012028101245471,
+            "low": 0.029475961044158495,
+            "high": 0.1517369319178859
+          },
+          "late_minus_loss_pick": {
+            "point": 0.0893412072158646,
+            "low": 0.031692479744596616,
+            "high": 0.14917954527529548
+          },
+          "n_cases": 64,
+          "n_groups": 53,
+          "few_groups": false
+        },
+        "normal": {
+          "e5_minus_loss_pick": {
+            "point": 0.13404637690351975,
+            "low": 0.039440142680032375,
+            "high": 0.23894483415135584
+          },
+          "late_minus_loss_pick": {
+            "point": 0.1281119426775687,
+            "low": 0.03806915410104771,
+            "high": 0.23406360447499294
+          },
+          "n_cases": 42,
+          "n_groups": 32,
+          "few_groups": false
+        },
+        "abnormal": {
+          "e5_minus_loss_pick": {
+            "point": 0.006261370674966923,
+            "low": -0.05871361037509389,
+            "high": 0.07777167931074049
+          },
+          "late_minus_loss_pick": {
+            "point": 0.015324348607156719,
+            "low": -0.04833687437467379,
+            "high": 0.08143183733812875
+          },
+          "n_cases": 22,
+          "n_groups": 22,
+          "few_groups": false
+        }
+      },
+      "empties": {
+        "raw_empty": 0,
+        "empty_after_normalize": 0,
+        "zero_copy_tokens": 0
+      },
+      "top_outputs": {
+        "0.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            28
+          ],
+          [
+            "no acute disease",
+            8
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            3
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality",
+            3
+          ],
+          [
+            "no active disease",
+            2
+          ]
+        ],
+        "1": [
+          [
+            "no acute cardiopulmonary abnormality",
+            20
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            10
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "1.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            22
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            12
+          ],
+          [
+            "no acute disease",
+            5
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            2
+          ]
+        ],
+        "2": [
+          [
+            "no acute cardiopulmonary abnormality",
+            24
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            12
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "no acute cardiopulmonary findings",
+            2
+          ],
+          [
+            "no acute disease",
+            2
+          ]
+        ],
+        "2.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            25
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "no acute disease",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "1 no acute intrathoracic abnormality",
+            2
+          ]
+        ],
+        "3": [
+          [
+            "no acute cardiopulmonary abnormality",
+            12
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            8
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            8
+          ],
+          [
+            "normal chest exam",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "3.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            10
+          ],
+          [
+            "no acute abnormality",
+            6
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "no acute disease",
+            3
+          ]
+        ],
+        "4": [
+          [
+            "no acute cardiopulmonary abnormality",
+            10
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            10
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "no acute cardiopulmonary findings",
+            3
+          ]
+        ],
+        "4.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            10
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            9
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            11
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            8
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "train_run": "pilot-train-Bt-s9000-lr4e-4-const-20261127-030655-e81c9f",
+      "label": "Bt constant s9000 lr=4e-04",
+      "epochs": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0
+      ],
+      "val_loss": [
+        1.1079290470125205,
+        0.993384454727412,
+        1.310737936050746,
+        0.9395132936948281,
+        1.0392030772408367,
+        1.0146925442526071,
+        1.1372130326115888,
+        1.115657782137633,
+        1.2040028654608723,
+        1.1248755358167015
+      ],
+      "rougeL_mean": {
+        "stripped": [
+          0.5099614178713683,
+          0.5720314258970731,
+          0.5604810272959602,
+          0.6232198363827424,
+          0.5936528322425976,
+          0.6526954889723496,
+          0.6400771193657833,
+          0.6349907968813258,
+          0.6409999598352853,
+          0.6667954525601184
+        ],
+        "raw": [
+          0.509956215696052,
+          0.5730433706879503,
+          0.5595290444385853,
+          0.6220552190032143,
+          0.5920302404647599,
+          0.6527777213784949,
+          0.6392775917679898,
+          0.6343855636584265,
+          0.6411773760564197,
+          0.6657128637465097
+        ]
+      },
+      "guide_2_6": {
+        "loss_pick_epoch": 2.0,
+        "rouge_pick_epoch": 5.0,
+        "rouge_pick_epoch_by_form": {
+          "stripped": 5.0,
+          "raw": 5.0
+        },
+        "differ": true,
+        "at_loss_pick": {
+          "val_loss": 0.9395132936948281,
+          "rougeL": 0.6232198363827424
+        },
+        "at_rouge_pick": {
+          "val_loss": 1.1248755358167015,
+          "rougeL": 0.6667954525601184
+        },
+        "pick_stability": {
+          "0.5": 0.0,
+          "1": 0.0,
+          "1.5": 0.0,
+          "2": 0.006,
+          "2.5": 0.0,
+          "3": 0.2423,
+          "3.5": 0.0923,
+          "4": 0.1023,
+          "4.5": 0.0789,
+          "5": 0.4782
+        },
+        "rule": "report both and keep the loss rule (guide \u00a72.6 l.275)"
+      },
+      "d031_shadow": {
+        "metrics": [
+          "rougeL_f1",
+          "copy_rate",
+          "template_rate"
+        ],
+        "rule_pick_epoch": 2.0,
+        "replays": {
+          "1": {
+            "pick_epoch": 1.0,
+            "stop_epoch": 1.5,
+            "differs": true
+          },
+          "2": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 3.0,
+            "differs": false
+          },
+          "4": {
+            "pick_epoch": 2.0,
+            "stop_epoch": 4.0,
+            "differs": false
+          }
+        },
+        "comparisons": {
+          "1": {
+            "replay_pick_epoch": 1.0,
+            "rule_pick_epoch": 2.0,
+            "monitor_replay_minus_rule": {
+              "rougeL_f1": {
+                "point": -0.05118841048566918,
+                "low": -0.09995866331019403,
+                "high": -0.004187820307366434,
+                "n": 64
+              },
+              "copy_rate": {
+                "point": 0.010513648932766576,
+                "low": -0.038411514923244613,
+                "high": 0.060818080287002606,
+                "n": 64
+              },
+              "template_rate": {
+                "point": -0.046875,
+                "low": -0.10909090909090909,
+                "high": 0.0,
+                "n": 64
+              }
+            },
+            "val_loss_gap_replay_minus_rule": {
+              "decider": {
+                "point": 0.053871161032583936,
+                "low": 0.027319283524627973,
+                "high": 0.08293709253331677
+              },
+              "report_only": {
+                "point": 0.053871161032583936,
+                "low": 0.027835067385211392,
+                "high": 0.08105535806824166
+              }
+            }
+          }
+        }
+      },
+      "cells": {
+        "template_rate": {
+          "all": [
+            0.90625,
+            0.78125,
+            0.921875,
+            0.828125,
+            0.796875,
+            0.828125,
+            0.78125,
+            0.703125,
+            0.828125,
+            0.734375
+          ],
+          "normal": [
+            1.0,
+            0.9761904761904762,
+            1.0,
+            0.9761904761904762,
+            0.9285714285714286,
+            1.0,
+            0.9761904761904762,
+            0.9047619047619048,
+            0.9761904761904762,
+            0.9523809523809523
+          ],
+          "abnormal": [
+            0.7272727272727273,
+            0.4090909090909091,
+            0.7727272727272727,
+            0.5454545454545454,
+            0.5454545454545454,
+            0.5,
+            0.4090909090909091,
+            0.3181818181818182,
+            0.5454545454545454,
+            0.3181818181818182
+          ]
+        },
+        "rougeL_f1": {
+          "all": [
+            0.5099614178713683,
+            0.5720314258970731,
+            0.5604810272959602,
+            0.6232198363827424,
+            0.5936528322425976,
+            0.6526954889723496,
+            0.6400771193657833,
+            0.6349907968813258,
+            0.6409999598352853,
+            0.6667954525601184
+          ],
+          "normal": [
+            0.6586899872614159,
+            0.7253640539354824,
+            0.7482333143047428,
+            0.7983060590203449,
+            0.7721206353559295,
+            0.8291003969575398,
+            0.7928776250204821,
+            0.8076067451067452,
+            0.8185956900242615,
+            0.8712540766112195
+          ],
+          "abnormal": [
+            0.2260250581267319,
+            0.2793054996419281,
+            0.20204484300646577,
+            0.2889643204382288,
+            0.2529415717535092,
+            0.31592248281880475,
+            0.34836706311590343,
+            0.30545125936007056,
+            0.30195356583814914,
+            0.2764653520989255
+          ]
+        },
+        "coverage": {
+          "all": [
+            0.35553309537684535,
+            0.41414472731108765,
+            0.3487688830266955,
+            0.403631078378321,
+            0.3487263102394681,
+            0.35019865551115553,
+            0.40362547481113653,
+            0.41394922805714957,
+            0.38565626931736846,
+            0.3828760822510823
+          ],
+          "normal": [
+            0.3326118326118326,
+            0.33611111111111114,
+            0.3359298770013056,
+            0.35462962962962963,
+            0.32714103635156266,
+            0.30952380952380953,
+            0.3301346801346801,
+            0.3607520786092214,
+            0.35013227513227513,
+            0.3418470418470419
+          ],
+          "abnormal": [
+            0.3992918697464152,
+            0.5631179946019519,
+            0.3732797127115308,
+            0.4971792987167319,
+            0.38993456038910584,
+            0.42785063421427055,
+            0.543926082829826,
+            0.5155074224577396,
+            0.45347480367072845,
+            0.46120425029515943
+          ]
+        },
+        "density": {
+          "all": [
+            0.7454898400210901,
+            1.2424565502920282,
+            0.613621764520202,
+            1.0802715641180716,
+            0.6128407730792599,
+            0.7218422896547896,
+            0.952046130952381,
+            1.0268421995075339,
+            0.7787283178985764,
+            0.6933013167388168
+          ],
+          "normal": [
+            0.4419191919191919,
+            0.4527777777777778,
+            0.4565647976362262,
+            0.4804232804232804,
+            0.47215742347321293,
+            0.3957671957671957,
+            0.4138287638287638,
+            0.4881897203325775,
+            0.4585978835978836,
+            0.4265031265031265
+          ],
+          "abnormal": [
+            1.3250338045792591,
+            2.750025116001052,
+            0.9134577922077923,
+            2.2254364693535815,
+            0.8814180768726224,
+            1.3443492870765599,
+            1.9795520136429225,
+            2.055178750659723,
+            1.389886419745354,
+            1.20264331627968
+          ]
+        },
+        "fixed_string_rate": [
+          0.390625,
+          0.28125,
+          0.28125,
+          0.46875,
+          0.171875,
+          0.140625,
+          0.078125,
+          0.078125,
+          0.234375,
+          0.234375
+        ],
+        "top1_share": [
+          0.390625,
+          0.28125,
+          0.421875,
+          0.46875,
+          0.171875,
+          0.15625,
+          0.140625,
+          0.140625,
+          0.234375,
+          0.25
+        ]
+      },
+      "extras_exploratory": {
+        "all": {
+          "e5_minus_loss_pick": {
+            "point": 0.043575616177375986,
+            "low": -0.013897791576921191,
+            "high": 0.11389484016471871
+          },
+          "late_minus_loss_pick": {
+            "point": 0.0224959957778858,
+            "low": -0.016852992621164607,
+            "high": 0.06849670727574385
+          },
+          "n_cases": 64,
+          "n_groups": 53,
+          "few_groups": false
+        },
+        "normal": {
+          "e5_minus_loss_pick": {
+            "point": 0.07294801759087473,
+            "low": -0.01987836926981663,
+            "high": 0.19375582668396255
+          },
+          "late_minus_loss_pick": {
+            "point": 0.024277475170332324,
+            "low": -0.03553680229740497,
+            "high": 0.09872402597402592
+          },
+          "n_cases": 42,
+          "n_groups": 32,
+          "few_groups": false
+        },
+        "abnormal": {
+          "e5_minus_loss_pick": {
+            "point": -0.012498968339303413,
+            "low": -0.07424439974654583,
+            "high": 0.04316482253964047
+          },
+          "late_minus_loss_pick": {
+            "point": 0.019094989665033344,
+            "low": -0.028312050685958604,
+            "high": 0.06364551459838008
+          },
+          "n_cases": 22,
+          "n_groups": 22,
+          "few_groups": false
+        }
+      },
+      "empties": {
+        "raw_empty": 0,
+        "empty_after_normalize": 0,
+        "zero_copy_tokens": 0
+      },
+      "top_outputs": {
+        "0.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            25
+          ],
+          [
+            "no acute disease",
+            10
+          ],
+          [
+            "no active disease",
+            4
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality",
+            3
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            2
+          ]
+        ],
+        "1": [
+          [
+            "no acute cardiopulmonary abnormality",
+            18
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            10
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality",
+            5
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ],
+          [
+            "1 no acute cardiopulmonary disease",
+            2
+          ]
+        ],
+        "1.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            27
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "no acute abnormality no evidence of active disease",
+            3
+          ],
+          [
+            "no evidence of active disease no evidence of pneumonia",
+            2
+          ],
+          [
+            "no acute disease no evidence of active tuberculosis",
+            2
+          ]
+        ],
+        "2": [
+          [
+            "no acute cardiopulmonary abnormality",
+            30
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "chronic obstructive pulmonary disease and bullous emphysema left upper lobe cavitary lesion",
+            1
+          ],
+          [
+            "negative for acute cardiopulmonary abnormality",
+            1
+          ]
+        ],
+        "2.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            11
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            9
+          ],
+          [
+            "no acute cardiopulmonary process",
+            7
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "no acute disease",
+            4
+          ]
+        ],
+        "3": [
+          [
+            "no acute cardiopulmonary process",
+            10
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            9
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            9
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            7
+          ],
+          [
+            "no acute disease",
+            3
+          ]
+        ],
+        "3.5": [
+          [
+            "no acute cardiopulmonary process",
+            9
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            9
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            6
+          ],
+          [
+            "no acute abnormality",
+            6
+          ],
+          [
+            "no acute disease",
+            4
+          ]
+        ],
+        "4": [
+          [
+            "no acute cardiopulmonary abnormality",
+            9
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            7
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            3
+          ]
+        ],
+        "4.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            15
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            8
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            7
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "1 no acute intrathoracic abnormality",
+            2
+          ]
+        ],
+        "5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            16
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            8
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "train_run": "pilot-train-Bt-s9000-lr5e-5-20261126-013337-ea2b5a",
+      "label": "Bt cosine s9000 lr=5e-05",
+      "epochs": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0
+      ],
+      "val_loss": [
+        1.234451696745969,
+        1.0807414035141887,
+        1.0304216770614043,
+        0.9794370027996951,
+        0.9647369370148438,
+        0.9447063522179842,
+        0.9694024744026042,
+        0.9622767043059903,
+        0.9889355867719997,
+        0.9920662869944974
+      ],
+      "rougeL_mean": {
+        "stripped": [
+          0.5342074152825957,
+          0.5190554324159374,
+          0.5518176034118276,
+          0.5746884404452691,
+          0.6428069572333015,
+          0.6007415956471898,
+          0.598463197354367,
+          0.6055561066608536,
+          0.6320590099553451,
+          0.6306110326452988
+        ],
+        "raw": [
+          0.5330553053598371,
+          0.5188320279778678,
+          0.5515141715346412,
+          0.5745200269939954,
+          0.6421306975556462,
+          0.599502713033534,
+          0.5975902586321638,
+          0.604417528619076,
+          0.6314520767948035,
+          0.630007749063711
+        ]
+      },
+      "guide_2_6": {
+        "loss_pick_epoch": 3.0,
+        "rouge_pick_epoch": 2.5,
+        "rouge_pick_epoch_by_form": {
+          "stripped": 2.5,
+          "raw": 2.5
+        },
+        "differ": true,
+        "at_loss_pick": {
+          "val_loss": 0.9447063522179842,
+          "rougeL": 0.6007415956471898
+        },
+        "at_rouge_pick": {
+          "val_loss": 0.9647369370148438,
+          "rougeL": 0.6428069572333015
+        },
+        "pick_stability": {
+          "0.5": 0.0,
+          "1": 0.0,
+          "1.5": 0.0,
+          "2": 0.0,
+          "2.5": 0.5279,
+          "3": 0.0245,
+          "3.5": 0.0273,
+          "4": 0.0119,
+          "4.5": 0.4084,
+          "5": 0.0
+        },
+        "rule": "report both and keep the loss rule (guide \u00a72.6 l.275)"
+      },
+      "d031_shadow": {
+        "metrics": [
+          "rougeL_f1",
+          "copy_rate",
+          "template_rate"
+        ],
+        "rule_pick_epoch": 3.0,
+        "replays": {
+          "1": {
+            "pick_epoch": 3.0,
+            "stop_epoch": 3.5,
+            "differs": false
+          },
+          "2": {
+            "pick_epoch": 3.0,
+            "stop_epoch": 4.0,
+            "differs": false
+          },
+          "4": {
+            "pick_epoch": 3.0,
+            "stop_epoch": 5.0,
+            "differs": false
+          }
+        },
+        "comparisons": {}
+      },
+      "cells": {
+        "template_rate": {
+          "all": [
+            0.859375,
+            0.828125,
+            0.8125,
+            0.796875,
+            0.796875,
+            0.8125,
+            0.796875,
+            0.78125,
+            0.78125,
+            0.765625
+          ],
+          "normal": [
+            1.0,
+            0.9761904761904762,
+            0.9523809523809523,
+            0.9523809523809523,
+            0.9761904761904762,
+            0.9523809523809523,
+            0.9761904761904762,
+            0.9761904761904762,
+            0.9761904761904762,
+            0.9761904761904762
+          ],
+          "abnormal": [
+            0.5909090909090909,
+            0.5454545454545454,
+            0.5454545454545454,
+            0.5,
+            0.45454545454545453,
+            0.5454545454545454,
+            0.45454545454545453,
+            0.4090909090909091,
+            0.4090909090909091,
+            0.36363636363636365
+          ]
+        },
+        "rougeL_f1": {
+          "all": [
+            0.5342074152825957,
+            0.5190554324159374,
+            0.5518176034118276,
+            0.5746884404452691,
+            0.6428069572333015,
+            0.6007415956471898,
+            0.598463197354367,
+            0.6055561066608536,
+            0.6320590099553451,
+            0.6306110326452988
+          ],
+          "normal": [
+            0.7047566190423333,
+            0.6629099736242594,
+            0.6908562337133766,
+            0.7134150183839625,
+            0.8239811775526061,
+            0.7580044030044031,
+            0.7535053848963623,
+            0.7525605625229685,
+            0.8001796101420162,
+            0.8001796101420162
+          ],
+          "abnormal": [
+            0.20861348083218745,
+            0.24442403556368664,
+            0.28638021829068894,
+            0.30984679165321816,
+            0.29692890026008356,
+            0.3005125997834189,
+            0.3024735665923762,
+            0.32491123637863395,
+            0.31110150050806423,
+            0.30688920287883864
+          ]
+        },
+        "coverage": {
+          "all": [
+            0.3463649278568009,
+            0.3872975482775075,
+            0.3810621459483552,
+            0.4176233384026534,
+            0.42395058152846465,
+            0.37869110056610056,
+            0.42063008986323136,
+            0.3964441762550315,
+            0.4113457966254019,
+            0.42139696621604517
+          ],
+          "normal": [
+            0.29484126984126985,
+            0.33630952380952384,
+            0.35337301587301584,
+            0.3741591080876795,
+            0.36671476671476666,
+            0.33637566137566133,
+            0.358994708994709,
+            0.34708994708994706,
+            0.36494708994708996,
+            0.36494708994708996
+          ],
+          "abnormal": [
+            0.4447282749773602,
+            0.48463832226184,
+            0.43392321245582116,
+            0.5006005053676037,
+            0.5332189552637062,
+            0.45947512083875713,
+            0.538297635157683,
+            0.4906658864792836,
+            0.49992514573854296,
+            0.5291649118204144
+          ]
+        },
+        "density": {
+          "all": [
+            1.0065666375892768,
+            0.9662708357086753,
+            0.9202562021940419,
+            1.0147312429142925,
+            0.8977672358815936,
+            0.7542334835303586,
+            0.9307047260275056,
+            0.8624330119807093,
+            0.8750198175362649,
+            0.9350161625655047
+          ],
+          "normal": [
+            0.39960317460317457,
+            0.45535714285714285,
+            0.6499338624338625,
+            0.5054705215419502,
+            0.48233525733525734,
+            0.42268518518518516,
+            0.44907407407407407,
+            0.4312169312169312,
+            0.44907407407407407,
+            0.44907407407407407
+          ],
+          "abnormal": [
+            2.165315066926382,
+            1.9416515220616013,
+            1.4363261235543845,
+            1.98695625644331,
+            1.6908646494700532,
+            1.3871893258256895,
+            1.8501814252113298,
+            1.6856637116206494,
+            1.6881889641459018,
+            1.8627237860491448
+          ]
+        },
+        "fixed_string_rate": [
+          0.6875,
+          0.28125,
+          0.3125,
+          0.234375,
+          0.390625,
+          0.15625,
+          0.21875,
+          0.21875,
+          0.1875,
+          0.1875
+        ],
+        "top1_share": [
+          0.6875,
+          0.28125,
+          0.3125,
+          0.234375,
+          0.390625,
+          0.203125,
+          0.21875,
+          0.21875,
+          0.1875,
+          0.1875
+        ]
+      },
+      "extras_exploratory": {
+        "all": {
+          "e5_minus_loss_pick": {
+            "point": 0.0298694369981092,
+            "low": -0.035141099816303756,
+            "high": 0.10457932582529107
+          },
+          "late_minus_loss_pick": {
+            "point": 0.015930741006776467,
+            "low": -0.03649211069967071,
+            "high": 0.07179703819684326
+          },
+          "n_cases": 64,
+          "n_groups": 53,
+          "few_groups": false
+        },
+        "normal": {
+          "e5_minus_loss_pick": {
+            "point": 0.04217520713761316,
+            "low": -0.0557462757092846,
+            "high": 0.16936831026116742
+          },
+          "late_minus_loss_pick": {
+            "point": 0.018601888921437805,
+            "low": -0.05529328284386469,
+            "high": 0.10243908282455717
+          },
+          "n_cases": 42,
+          "n_groups": 32,
+          "few_groups": false
+        },
+        "abnormal": {
+          "e5_minus_loss_pick": {
+            "point": 0.006376603095419794,
+            "low": -0.06904251804696142,
+            "high": 0.08601390066240107
+          },
+          "late_minus_loss_pick": {
+            "point": 0.01083127680605937,
+            "low": -0.049918465691721606,
+            "high": 0.07931134259493246
+          },
+          "n_cases": 22,
+          "n_groups": 22,
+          "few_groups": false
+        }
+      },
+      "empties": {
+        "raw_empty": 0,
+        "empty_after_normalize": 0,
+        "zero_copy_tokens": 0
+      },
+      "top_outputs": {
+        "0.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            44
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality",
+            7
+          ],
+          [
+            "1 diffuse bilateral interstitial and alveolar opacities consistent with chronic obstructive lung disease and bullous emphysema 2 irregular opacities in the left lung apex that could represent a cavitary lesion in the left lung apex 3 streaky opacities in the right upper lobe xxxx scarring",
+            1
+          ],
+          [
+            "1 bilateral basilar atelectasis 2 low lung volumes",
+            1
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality 2 no evidence of active disease",
+            1
+          ]
+        ],
+        "1": [
+          [
+            "no acute cardiopulmonary abnormality",
+            18
+          ],
+          [
+            "no acute cardiopulmonary findings",
+            13
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            10
+          ],
+          [
+            "no acute disease",
+            5
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ]
+        ],
+        "1.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            20
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            10
+          ],
+          [
+            "no acute disease",
+            4
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality",
+            3
+          ],
+          [
+            "no acute cardiopulmonary process",
+            2
+          ]
+        ],
+        "2": [
+          [
+            "no acute cardiopulmonary disease",
+            15
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            15
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "no acute cardiopulmonary findings",
+            2
+          ],
+          [
+            "no acute disease",
+            2
+          ]
+        ],
+        "2.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            25
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "normal chest exam",
+            3
+          ],
+          [
+            "no acute disease",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "3": [
+          [
+            "no acute cardiopulmonary disease",
+            13
+          ],
+          [
+            "no acute cardiopulmonary process",
+            10
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            10
+          ],
+          [
+            "no acute disease",
+            4
+          ],
+          [
+            "no acute cardiopulmonary findings",
+            3
+          ]
+        ],
+        "3.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            14
+          ],
+          [
+            "no acute disease",
+            10
+          ],
+          [
+            "no acute cardiopulmonary process",
+            5
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ]
+        ],
+        "4": [
+          [
+            "no acute cardiopulmonary abnormality",
+            14
+          ],
+          [
+            "no acute disease",
+            9
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "no acute cardiopulmonary process",
+            4
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ]
+        ],
+        "4.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            12
+          ],
+          [
+            "no acute disease",
+            9
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            4
+          ],
+          [
+            "normal chest",
+            3
+          ]
+        ],
+        "5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            12
+          ],
+          [
+            "no acute disease",
+            9
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            4
+          ],
+          [
+            "normal chest",
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "train_run": "pilot-train-Bt-s9000-lr5e-5-const-20261126-013338-5e5a7c",
+      "label": "Bt constant s9000 lr=5e-05",
+      "epochs": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0
+      ],
+      "val_loss": [
+        1.2344839610211709,
+        1.0780898982567437,
+        1.0276603708535044,
+        0.9714591415559756,
+        0.9488873391506545,
+        0.9428346369725651,
+        0.9901664629544962,
+        1.0019620318529958,
+        1.1096435095320867,
+        1.017416321918174
+      ],
+      "rougeL_mean": {
+        "stripped": [
+          0.5336493795683099,
+          0.515893230034985,
+          0.5473253789287944,
+          0.5826436564291064,
+          0.6004975163816555,
+          0.5836623946506388,
+          0.6415397139545331,
+          0.5595211963910337,
+          0.6215811995061209,
+          0.6666012313179904
+        ],
+        "raw": [
+          0.5324972696455514,
+          0.5156698255969152,
+          0.5469219751843947,
+          0.5819489116798717,
+          0.6006203601651972,
+          0.5835856078480818,
+          0.6413827344087579,
+          0.558720247929362,
+          0.6204991486410709,
+          0.6661644810235974
+        ]
+      },
+      "guide_2_6": {
+        "loss_pick_epoch": 3.0,
+        "rouge_pick_epoch": 5.0,
+        "rouge_pick_epoch_by_form": {
+          "stripped": 5.0,
+          "raw": 5.0
+        },
+        "differ": true,
+        "at_loss_pick": {
+          "val_loss": 0.9428346369725651,
+          "rougeL": 0.5836623946506388
+        },
+        "at_rouge_pick": {
+          "val_loss": 1.017416321918174,
+          "rougeL": 0.6666012313179904
+        },
+        "pick_stability": {
+          "0.5": 0.0,
+          "1": 0.0,
+          "1.5": 0.0,
+          "2": 0.0,
+          "2.5": 0.0,
+          "3": 0.0005,
+          "3.5": 0.319,
+          "4": 0.0019,
+          "4.5": 0.0095,
+          "5": 0.6691
+        },
+        "rule": "report both and keep the loss rule (guide \u00a72.6 l.275)"
+      },
+      "d031_shadow": {
+        "metrics": [
+          "rougeL_f1",
+          "copy_rate",
+          "template_rate"
+        ],
+        "rule_pick_epoch": 3.0,
+        "replays": {
+          "1": {
+            "pick_epoch": 3.0,
+            "stop_epoch": 3.5,
+            "differs": false
+          },
+          "2": {
+            "pick_epoch": 3.0,
+            "stop_epoch": 4.0,
+            "differs": false
+          },
+          "4": {
+            "pick_epoch": 3.0,
+            "stop_epoch": 5.0,
+            "differs": false
+          }
+        },
+        "comparisons": {}
+      },
+      "cells": {
+        "template_rate": {
+          "all": [
+            0.859375,
+            0.84375,
+            0.84375,
+            0.78125,
+            0.8125,
+            0.78125,
+            0.78125,
+            0.734375,
+            0.796875,
+            0.796875
+          ],
+          "normal": [
+            1.0,
+            0.9761904761904762,
+            0.9761904761904762,
+            0.9523809523809523,
+            1.0,
+            0.9523809523809523,
+            0.9761904761904762,
+            0.9047619047619048,
+            0.9523809523809523,
+            0.9761904761904762
+          ],
+          "abnormal": [
+            0.5909090909090909,
+            0.5909090909090909,
+            0.5909090909090909,
+            0.45454545454545453,
+            0.45454545454545453,
+            0.45454545454545453,
+            0.4090909090909091,
+            0.4090909090909091,
+            0.5,
+            0.45454545454545453
+          ]
+        },
+        "rougeL_f1": {
+          "all": [
+            0.5336493795683099,
+            0.515893230034985,
+            0.5473253789287944,
+            0.5826436564291064,
+            0.6004975163816555,
+            0.5836623946506388,
+            0.6415397139545331,
+            0.5595211963910337,
+            0.6215811995061209,
+            0.6666012313179904
+          ],
+          "normal": [
+            0.7039062789062789,
+            0.6572410393838966,
+            0.6871047331131364,
+            0.7245261294950736,
+            0.7538346574060859,
+            0.7387186887186887,
+            0.8121520014377156,
+            0.700277528097077,
+            0.7983744436309672,
+            0.8267102223869142
+          ],
+          "abnormal": [
+            0.20861348083218745,
+            0.2460474121870633,
+            0.2804738845768686,
+            0.3117771169395326,
+            0.30776297442592465,
+            0.287645833247998,
+            0.31582534694118425,
+            0.29080456313404196,
+            0.28406682435868685,
+            0.3609386120045907
+          ]
+        },
+        "coverage": {
+          "all": [
+            0.3455836778568009,
+            0.3873309350296442,
+            0.37786378941940657,
+            0.41911790104030816,
+            0.4047160383357108,
+            0.40349617335637067,
+            0.4334526687219944,
+            0.3908150848927059,
+            0.37278097692426254,
+            0.40940682432476627
+          ],
+          "normal": [
+            0.29365079365079366,
+            0.34093915343915343,
+            0.355988455988456,
+            0.37270408163265306,
+            0.343188689617261,
+            0.35664428164428164,
+            0.36981721981721977,
+            0.32890211640211636,
+            0.3349326599326599,
+            0.3306216931216931
+          ],
+          "abnormal": [
+            0.4447282749773602,
+            0.4758970635205813,
+            0.4196257896057668,
+            0.5077261017276498,
+            0.5221773404345695,
+            0.49294069389763157,
+            0.5549385257220186,
+            0.509012570192922,
+            0.445036854817322,
+            0.5598148020760877
+          ]
+        },
+        "density": {
+          "all": [
+            1.005785387589277,
+            0.924704329298419,
+            0.9179776404171249,
+            1.0272924162073735,
+            0.9032231886431329,
+            1.1009060855689143,
+            1.2243608992889423,
+            0.8218508893660104,
+            0.6360236144896554,
+            0.9849993849841892
+          ],
+          "normal": [
+            0.39841269841269844,
+            0.46527777777777773,
+            0.66012506012506,
+            0.5225340136054422,
+            0.4588091802377517,
+            0.4626882376882377,
+            0.45351130351130353,
+            0.42691798941798936,
+            0.4222342472342472,
+            0.4326058201058201
+          ],
+          "abnormal": [
+            2.165315066926382,
+            1.8017913822014613,
+            1.4102416573383392,
+            1.9909220939019703,
+            1.7516499319624967,
+            2.3193219769774798,
+            2.6959828548644342,
+            1.5758136983576863,
+            1.044166951977253,
+            2.0395689179338024
+          ]
+        },
+        "fixed_string_rate": [
+          0.671875,
+          0.265625,
+          0.296875,
+          0.390625,
+          0.359375,
+          0.09375,
+          0.1875,
+          0.0625,
+          0.3125,
+          0.21875
+        ],
+        "top1_share": [
+          0.671875,
+          0.265625,
+          0.296875,
+          0.390625,
+          0.359375,
+          0.234375,
+          0.1875,
+          0.15625,
+          0.3125,
+          0.21875
+        ]
+      },
+      "extras_exploratory": {
+        "all": {
+          "e5_minus_loss_pick": {
+            "point": 0.08293883666735168,
+            "low": 0.02069895541571872,
+            "high": 0.143358077540588
+          },
+          "late_minus_loss_pick": {
+            "point": 0.038648440641780746,
+            "low": -0.004122795466958042,
+            "high": 0.08238315102852442
+          },
+          "n_cases": 64,
+          "n_groups": 53,
+          "few_groups": false
+        },
+        "normal": {
+          "e5_minus_loss_pick": {
+            "point": 0.0879915336682254,
+            "low": -0.000555714457500129,
+            "high": 0.16618257895686675
+          },
+          "late_minus_loss_pick": {
+            "point": 0.045659860169479816,
+            "low": -0.019715856776212157,
+            "high": 0.1145036807423208
+          },
+          "n_cases": 42,
+          "n_groups": 32,
+          "few_groups": false
+        },
+        "abnormal": {
+          "e5_minus_loss_pick": {
+            "point": 0.07329277875659274,
+            "low": 0.0018982330995370481,
+            "high": 0.160253678923556
+          },
+          "late_minus_loss_pick": {
+            "point": 0.025263003361627977,
+            "low": -0.028402431234951727,
+            "high": 0.08334374093960169
+          },
+          "n_cases": 22,
+          "n_groups": 22,
+          "few_groups": false
+        }
+      },
+      "empties": {
+        "raw_empty": 0,
+        "empty_after_normalize": 0,
+        "zero_copy_tokens": 0
+      },
+      "top_outputs": {
+        "0.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            43
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality",
+            8
+          ],
+          [
+            "1 diffuse bilateral interstitial and alveolar opacities consistent with chronic obstructive lung disease and bullous emphysema 2 irregular opacities in the left lung apex that could represent a cavitary lesion in the left lung apex 3 streaky opacities in the right upper lobe xxxx scarring",
+            1
+          ],
+          [
+            "1 bilateral basilar atelectasis 2 low lung volumes",
+            1
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality 2 no evidence of active disease",
+            1
+          ]
+        ],
+        "1": [
+          [
+            "no acute cardiopulmonary abnormality",
+            17
+          ],
+          [
+            "no acute cardiopulmonary findings",
+            13
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            10
+          ],
+          [
+            "no acute disease",
+            5
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ]
+        ],
+        "1.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            19
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            11
+          ],
+          [
+            "no acute disease",
+            4
+          ],
+          [
+            "1 no acute cardiopulmonary abnormality",
+            3
+          ],
+          [
+            "no acute cardiopulmonary process",
+            2
+          ]
+        ],
+        "2": [
+          [
+            "no acute cardiopulmonary abnormality",
+            25
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            10
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "no acute disease",
+            2
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            2
+          ]
+        ],
+        "2.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            23
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            11
+          ],
+          [
+            "no acute disease",
+            3
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "1 chronic obstructive lung disease and bullous emphysema 2 irregular opacities in the left lung apex xxxx cavitary lesion",
+            1
+          ]
+        ],
+        "3": [
+          [
+            "no acute cardiopulmonary disease",
+            15
+          ],
+          [
+            "no acute cardiopulmonary process",
+            11
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            6
+          ],
+          [
+            "no acute cardiopulmonary findings",
+            4
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            3
+          ]
+        ],
+        "3.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            12
+          ],
+          [
+            "no acute disease",
+            9
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            6
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "1 no acute cardiopulmonary process",
+            3
+          ]
+        ],
+        "4": [
+          [
+            "no acute cardiopulmonary disease",
+            10
+          ],
+          [
+            "no active disease",
+            6
+          ],
+          [
+            "no acute cardiopulmonary abnormality",
+            5
+          ],
+          [
+            "normal chest",
+            3
+          ],
+          [
+            "no acute cardiopulmonary process",
+            3
+          ]
+        ],
+        "4.5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            20
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            7
+          ],
+          [
+            "no acute cardiopulmonary process",
+            4
+          ],
+          [
+            "1 no evidence of active disease",
+            2
+          ],
+          [
+            "1 no acute intrathoracic abnormality",
+            2
+          ]
+        ],
+        "5": [
+          [
+            "no acute cardiopulmonary abnormality",
+            14
+          ],
+          [
+            "no acute cardiopulmonary abnormalities",
+            9
+          ],
+          [
+            "no acute cardiopulmonary process",
+            5
+          ],
+          [
+            "no acute cardiopulmonary disease",
+            5
+          ],
+          [
+            "no acute disease",
+            3
+          ]
+        ]
+      }
+    }
+  ]
+}

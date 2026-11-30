@@ -1,0 +1,17 @@
+[
+  "lrcheck.resample_unit",
+  "paths.server_root",
+  "scoring.forms",
+  "scoring.radeval.commit",
+  "scoring.references.name",
+  "scoring.references.sha256",
+  "scoring.references.version",
+  "seeds.bootstrap",
+  "shadow.ci_level",
+  "shadow.loss_gap_resamples",
+  "shadow.monitor_metrics",
+  "shadow.monitor_resample_unit",
+  "shadow.monitor_resamples",
+  "shadow.patience",
+  "shadow.threshold"
+]

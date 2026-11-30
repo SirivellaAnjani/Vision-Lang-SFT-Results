@@ -1,0 +1,6 @@
+{
+  "bootstrap": [
+    "p7_monitor",
+    "shadow_check"
+  ]
+}
