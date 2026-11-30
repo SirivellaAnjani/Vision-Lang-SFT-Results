@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "6f481aed4565aff46a3690b634be93682c46f2316e32ee90d2f4be941a352daf",
+  "checkpoint": null,
+  "determinism": "driver only",
+  "parent_run": null,
+  "pilot": true,
+  "run_id": "pilot-p2-20261130-221933",
+  "started": "2026-11-30T22:19:34+00:00",
+  "timestamp_zone": "UTC"
+}

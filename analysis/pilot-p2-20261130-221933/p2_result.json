@@ -1,0 +1,34 @@
+{
+  "select": [
+    "pilot-gen-A1-s9000-base-p1-",
+    "pilot-gen-Bt-s9000-lr2e-4-m",
+    "pilot-gen-Bt-s8000-lr2e-4-m"
+  ],
+  "gen_runs": [
+    "pilot-gen-A1-s9000-base-p1-20261125-080515-cab9d3",
+    "pilot-gen-Bt-s9000-lr2e-4-m60-20261126-034445-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m120-20261126-034628-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m180-20261126-034802-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m240-20261126-034930-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m300-20261126-035055-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m360-20261126-035223-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m420-20261126-035351-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m480-20261126-035515-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m540-20261126-035651-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m600-20261126-035828-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m60-20261127-022827-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m120-20261127-023011-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m180-20261127-023142-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m240-20261127-023313-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m300-20261127-023436-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m360-20261127-023610-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m420-20261127-023737-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m480-20261127-023907-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m540-20261127-024034-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m600-20261127-024202-cfe128"
+  ],
+  "gpu": "1",
+  "shell_tests": "exit 137 in 3473 s (log: shell_tests.log)",
+  "error": "P2Error: shell tests failed (exit 137); see shell_tests.log",
+  "score_runs": []
+}

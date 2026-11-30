@@ -1,0 +1,8 @@
+# P2 report (end-to-end scoring)
+
+- shell tests: exit 137 in 3473 s (log: shell_tests.log)
+- offline check (T-RE-5): not run
+- reference check: not run
+
+**STOPPED:** P2Error: shell tests failed (exit 137); see shell_tests.log
+Score jobs finished before the stop are kept and pushed; a new P2 can read their caches. Re-run the rest with `--select` for the remaining runs.
