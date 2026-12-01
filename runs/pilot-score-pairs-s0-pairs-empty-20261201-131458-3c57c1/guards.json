@@ -1,0 +1,140 @@
+{
+  "cache_stats": {
+    "identical_only_after_strip": 0,
+    "new_keys": 21,
+    "reused_keys": 0
+  },
+  "groups": {
+    "None|None|None|raw": {
+      "bertscore_empty_output_share": 1.0,
+      "empty_output_rate": 1.0,
+      "green_normal_pair_share": 0.8,
+      "green_normal_pair_zero_sig_share": 0.0,
+      "green_parse_failure_rate": {
+        "insig": 1.0,
+        "matched": 1.0,
+        "sig": 1.0
+      },
+      "green_rerun_count": 20,
+      "hit_cap_rate": null,
+      "judge_near_cap_rate": 0.0,
+      "mean_matched": null,
+      "mean_output_words": 0.0,
+      "n": 20,
+      "nan_counts": {
+        "bertscore_f1": 0,
+        "chexbert_acc_all": 0,
+        "chexbert_acc_top5": 0,
+        "green_insig_a": 20,
+        "green_insig_b": 20,
+        "green_insig_c": 20,
+        "green_insig_count": 20,
+        "green_insig_d": 20,
+        "green_insig_e": 20,
+        "green_insig_f": 20,
+        "green_matched": 20,
+        "green_score": 20,
+        "green_sig_a": 20,
+        "green_sig_b": 20,
+        "green_sig_c": 20,
+        "green_sig_count": 20,
+        "green_sig_d": 20,
+        "green_sig_e": 20,
+        "green_sig_f": 20,
+        "green_total_count": 20,
+        "radcliq": 0,
+        "radeval_bertscore": 0,
+        "radgraph_complete": 0,
+        "radgraph_partial": 0,
+        "radgraph_radcliq": 0,
+        "radgraph_relation_f1": 0,
+        "radgraph_simple": 0,
+        "rougeL_f1": 0,
+        "srrbert": 0
+      },
+      "prefix_rate": null,
+      "radgraph": {
+        "either_zero_entities": 1.0,
+        "neither_relations": 1.0,
+        "ref_no_relations": 1.0
+      },
+      "radgraph_relation_conditional": {
+        "mean_relation_f1": null,
+        "n": 0
+      },
+      "reference_empty_rate": 0.0,
+      "too_short_rate": 1.0,
+      "zero_matched_zero_sig_share": 0.0
+    },
+    "None|None|None|stripped": {
+      "bertscore_empty_output_share": 1.0,
+      "empty_output_rate": 1.0,
+      "green_normal_pair_share": 0.8,
+      "green_normal_pair_zero_sig_share": 0.0,
+      "green_parse_failure_rate": {
+        "insig": 1.0,
+        "matched": 1.0,
+        "sig": 1.0
+      },
+      "green_rerun_count": 20,
+      "hit_cap_rate": null,
+      "judge_near_cap_rate": 0.0,
+      "mean_matched": null,
+      "mean_output_words": 0.0,
+      "n": 20,
+      "nan_counts": {
+        "bertscore_f1": 0,
+        "chexbert_acc_all": 0,
+        "chexbert_acc_top5": 0,
+        "green_insig_a": 20,
+        "green_insig_b": 20,
+        "green_insig_c": 20,
+        "green_insig_count": 20,
+        "green_insig_d": 20,
+        "green_insig_e": 20,
+        "green_insig_f": 20,
+        "green_matched": 20,
+        "green_score": 20,
+        "green_sig_a": 20,
+        "green_sig_b": 20,
+        "green_sig_c": 20,
+        "green_sig_count": 20,
+        "green_sig_d": 20,
+        "green_sig_e": 20,
+        "green_sig_f": 20,
+        "green_total_count": 20,
+        "radcliq": 0,
+        "radeval_bertscore": 0,
+        "radgraph_complete": 0,
+        "radgraph_partial": 0,
+        "radgraph_radcliq": 0,
+        "radgraph_relation_f1": 0,
+        "radgraph_simple": 0,
+        "rougeL_f1": 0,
+        "srrbert": 0
+      },
+      "prefix_rate": null,
+      "radgraph": {
+        "either_zero_entities": 1.0,
+        "neither_relations": 1.0,
+        "ref_no_relations": 1.0
+      },
+      "radgraph_relation_conditional": {
+        "mean_relation_f1": null,
+        "n": 0
+      },
+      "reference_empty_rate": 0.0,
+      "too_short_rate": 1.0,
+      "zero_matched_zero_sig_share": 0.0
+    }
+  },
+  "job": {
+    "output_changed_score_tied": {}
+  },
+  "optional_errors": {
+    "ratescore": "IndexError: list index out of range"
+  },
+  "removed_metrics": [
+    "ratescore"
+  ]
+}
