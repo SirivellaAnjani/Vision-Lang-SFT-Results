@@ -1,0 +1,8 @@
+[
+  "data.source.local_dir",
+  "data.source.shard_sha256",
+  "frozen.split",
+  "merger.train",
+  "processor.max_pixels",
+  "processor.min_pixels"
+]
