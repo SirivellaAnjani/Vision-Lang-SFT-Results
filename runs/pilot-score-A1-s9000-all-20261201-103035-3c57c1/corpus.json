@@ -1,0 +1,28 @@
+[
+  {
+    "bleu4_corpus": 3.5449076146943837e-06,
+    "chexbert_macro_f1_all": 0.21428571428571427,
+    "chexbert_macro_f1_top5": 0.0,
+    "chexbert_micro_f1_all": 0.9230769230769231,
+    "chexbert_micro_f1_top5": 0.0,
+    "donor_pass": null,
+    "form": "raw",
+    "group": "pilot-gen-A1-s9000-base-p1-20261125-080515-cab9d3|real|None|raw",
+    "input_condition": "real",
+    "n": 5,
+    "run_id": "pilot-gen-A1-s9000-base-p1-20261125-080515-cab9d3"
+  },
+  {
+    "bleu4_corpus": 3.5449076146943837e-06,
+    "chexbert_macro_f1_all": 0.21428571428571427,
+    "chexbert_macro_f1_top5": 0.0,
+    "chexbert_micro_f1_all": 0.9230769230769231,
+    "chexbert_micro_f1_top5": 0.0,
+    "donor_pass": null,
+    "form": "stripped",
+    "group": "pilot-gen-A1-s9000-base-p1-20261125-080515-cab9d3|real|None|stripped",
+    "input_condition": "real",
+    "n": 5,
+    "run_id": "pilot-gen-A1-s9000-base-p1-20261125-080515-cab9d3"
+  }
+]
