@@ -1,0 +1,151 @@
+{
+  "cache_stats": {
+    "identical_only_after_strip": 0,
+    "new_keys": 29,
+    "reused_keys": 27
+  },
+  "groups": {
+    "pilot-gen-Bt-s9000-lr2e-4-m240-20261126-034930-cfe128|no_image|None|raw": {
+      "bertscore_empty_output_share": 0.0,
+      "empty_output_rate": 0.0,
+      "green_normal_pair_share": 0.71875,
+      "green_normal_pair_zero_sig_share": 0.8260869565217391,
+      "green_parse_failure_rate": {
+        "insig": 0.296875,
+        "matched": 0.078125,
+        "sig": 0.3125
+      },
+      "green_rerun_count": 20,
+      "hit_cap_rate": 0.0,
+      "judge_near_cap_rate": 0.0,
+      "mean_matched": 1.1016949152542372,
+      "mean_output_words": 5.734375,
+      "n": 64,
+      "nan_counts": {
+        "bertscore_f1": 0,
+        "chexbert_acc_all": 0,
+        "chexbert_acc_top5": 0,
+        "green_insig_a": 19,
+        "green_insig_b": 19,
+        "green_insig_c": 19,
+        "green_insig_count": 19,
+        "green_insig_d": 19,
+        "green_insig_e": 19,
+        "green_insig_f": 19,
+        "green_matched": 5,
+        "green_score": 20,
+        "green_sig_a": 20,
+        "green_sig_b": 20,
+        "green_sig_c": 20,
+        "green_sig_count": 20,
+        "green_sig_d": 20,
+        "green_sig_e": 20,
+        "green_sig_f": 20,
+        "green_total_count": 20,
+        "radcliq": 0,
+        "radeval_bertscore": 0,
+        "radgraph_complete": 0,
+        "radgraph_partial": 0,
+        "radgraph_radcliq": 0,
+        "radgraph_relation_f1": 0,
+        "radgraph_simple": 0,
+        "ratescore": 0,
+        "rougeL_f1": 0,
+        "srrbert": 0
+      },
+      "prefix_rate": 0.0,
+      "radgraph": {
+        "either_zero_entities": 0.0,
+        "neither_relations": 0.015625,
+        "ref_no_relations": 0.015625
+      },
+      "radgraph_relation_conditional": {
+        "mean_relation_f1": 0.34202879546016807,
+        "n": 63
+      },
+      "reference_empty_rate": 0.0,
+      "too_short_rate": 0.0,
+      "zero_matched_zero_sig_share": 0.0
+    },
+    "pilot-gen-Bt-s9000-lr2e-4-m240-20261126-034930-cfe128|no_image|None|stripped": {
+      "bertscore_empty_output_share": 0.0,
+      "empty_output_rate": 0.0,
+      "green_normal_pair_share": 0.71875,
+      "green_normal_pair_zero_sig_share": 0.8260869565217391,
+      "green_parse_failure_rate": {
+        "insig": 0.28125,
+        "matched": 0.078125,
+        "sig": 0.296875
+      },
+      "green_rerun_count": 19,
+      "hit_cap_rate": 0.0,
+      "judge_near_cap_rate": 0.0,
+      "mean_matched": 1.0847457627118644,
+      "mean_output_words": 5.703125,
+      "n": 64,
+      "nan_counts": {
+        "bertscore_f1": 0,
+        "chexbert_acc_all": 0,
+        "chexbert_acc_top5": 0,
+        "green_insig_a": 18,
+        "green_insig_b": 18,
+        "green_insig_c": 18,
+        "green_insig_count": 18,
+        "green_insig_d": 18,
+        "green_insig_e": 18,
+        "green_insig_f": 18,
+        "green_matched": 5,
+        "green_score": 19,
+        "green_sig_a": 19,
+        "green_sig_b": 19,
+        "green_sig_c": 19,
+        "green_sig_count": 19,
+        "green_sig_d": 19,
+        "green_sig_e": 19,
+        "green_sig_f": 19,
+        "green_total_count": 19,
+        "radcliq": 0,
+        "radeval_bertscore": 0,
+        "radgraph_complete": 0,
+        "radgraph_partial": 0,
+        "radgraph_radcliq": 0,
+        "radgraph_relation_f1": 0,
+        "radgraph_simple": 0,
+        "ratescore": 0,
+        "rougeL_f1": 0,
+        "srrbert": 0
+      },
+      "prefix_rate": 0.0,
+      "radgraph": {
+        "either_zero_entities": 0.0,
+        "neither_relations": 0.015625,
+        "ref_no_relations": 0.015625
+      },
+      "radgraph_relation_conditional": {
+        "mean_relation_f1": 0.341043216043216,
+        "n": 63
+      },
+      "reference_empty_rate": 0.0,
+      "too_short_rate": 0.0,
+      "zero_matched_zero_sig_share": 0.0
+    }
+  },
+  "job": {
+    "output_changed_score_tied": {
+      "raw": {
+        "green_sig_count": null,
+        "pairs_changed": 0,
+        "radgraph_partial": null,
+        "rougeL_f1": null
+      },
+      "stripped": {
+        "green_sig_count": null,
+        "pairs_changed": 0,
+        "radgraph_partial": null,
+        "rougeL_f1": null
+      }
+    }
+  },
+  "optional_errors": {},
+  "removed_metrics": []
+}
