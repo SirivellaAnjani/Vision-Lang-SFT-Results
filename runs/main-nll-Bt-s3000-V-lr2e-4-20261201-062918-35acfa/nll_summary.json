@@ -1,0 +1,19 @@
+{
+  "slice": "V",
+  "n_cases": 320,
+  "autocast_bf16": true,
+  "condition": "no_image",
+  "arm_own_condition": true,
+  "noimg_template": "configs/noimg_template-v1.json",
+  "loss_step0": 2.566459904845763,
+  "loss_step60": 1.110845681549673,
+  "loss_step120": 1.0138684177829127,
+  "loss_step180": 0.9724168446501614,
+  "loss_step240": 0.91119900716762,
+  "loss_step300": 0.9697823597448939,
+  "loss_step360": 0.9503428273328927,
+  "loss_step420": 1.1276543281718325,
+  "loss_step480": 1.117247005044263,
+  "loss_step540": 1.279082790129223,
+  "loss_step600": 1.2809295925275312
+}
