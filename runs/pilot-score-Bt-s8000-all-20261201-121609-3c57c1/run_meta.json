@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "3c57c1d926798836ed610d53b8b112587f7426bc374999d9cc383d82fbd93dc1",
+  "checkpoint": null,
+  "determinism": "scoring: GREEN greedy (do_sample=False), fp16, batch scoring.green.batch_size on one card; identical scored strings share one cached score (D-104, D-172 R5)",
+  "parent_run": "pilot-gen-Bt-s8000-lr2e-4-m120-20261127-023011-cfe128",
+  "pilot": true,
+  "run_id": "pilot-score-Bt-s8000-all-20261201-121609-3c57c1",
+  "started": "2026-12-01T12:16:09+00:00",
+  "timestamp_zone": "UTC"
+}
