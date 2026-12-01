@@ -1,0 +1,23 @@
+{
+  "arm_own_condition": true,
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "35acfa4b354763aa8c697d2c0307ab5c824b5e068b2c54c8752d7f955373c076",
+  "checkpoint": "all",
+  "determinism": "set_seed only (D-071)",
+  "input_condition": "no_image",
+  "parent_run": "main-train-Bt-s4000-lr2e-4-20261201-064031-35acfa",
+  "pilot": false,
+  "run_id": "main-nll-Bt-s4000-V-lr2e-4-20261201-070043-35acfa",
+  "started": "2026-12-01T07:00:43+00:00",
+  "timestamp_zone": "UTC"
+}
