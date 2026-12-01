@@ -1,0 +1,3 @@
+2026-11-30 22:37:32,633 INFO train: MAIN-STAGE run (not pilot): every key it reads is decided; 10 unread non-final key(s) listed in placeholders.md (D-262)
+2026-11-30 22:37:41,489 INFO train: W&B mode: offline (live view: wandb leet /data/DLproject/runs/main-train-A1-s5000-lr2e-4-20261201-033732-bcb6db/wandb)
+2026-11-30 22:37:44,909 INFO train: [A1] trainable 66,642,176 (formula 66,642,176); {'steps_per_epoch': 120, 'save_steps': 60, 'max_steps': 600}
