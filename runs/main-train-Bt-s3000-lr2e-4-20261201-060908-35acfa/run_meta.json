@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "35acfa4b354763aa8c697d2c0307ab5c824b5e068b2c54c8752d7f955373c076",
+  "checkpoint": null,
+  "determinism": "set_seed only (D-071)",
+  "parent_run": null,
+  "pilot": false,
+  "run_id": "main-train-Bt-s3000-lr2e-4-20261201-060908-35acfa",
+  "started": "2026-12-01T06:09:08+00:00",
+  "timestamp_zone": "UTC"
+}
