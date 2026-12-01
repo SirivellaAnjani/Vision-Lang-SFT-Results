@@ -1,0 +1,10 @@
+69a098ea6009eaa418a305eacb9b85dfb8be7a9c20885309a32e1d352b82385f  GREEN-RadLlama2-7b-832389d5.sha256
+f9a33d7d63483ac08c6b530dfc52430b572325f6465a84825d60545b3202aa27  cache_from/pilot-score-A1-s9000-all-20261201-103035-3c57c1/pair_cache.jsonl
+bf1c69da50585cc261cc4c034b0291cc36c7369e56825bf0406fc7630ea8f50a  cache_from/pilot-score-Bt-s9000-all-20261201-103413-3c57c1/pair_cache.jsonl
+46829d90f480a07f9768087f37322a9749cdccb83074a31920b65facbd11e9bd  cache_from/pilot-score-Bt-s9000-all-20261201-104957-3c57c1/pair_cache.jsonl
+e5f2746fe981978affad7c726f7dc02585e84a89416cdb5e4acb7c74147afc41  cache_from/pilot-score-Bt-s9000-all-20261201-110212-3c57c1/pair_cache.jsonl
+5682199ff31b8b3e9f0d0a903a2da7e58b6a1765512bf9e36bf4dd924b3431b1  cache_from/pilot-score-Bt-s9000-all-20261201-111200-3c57c1/pair_cache.jsonl
+6fabdf769bedfebb3ff98c4a3d6b45971c54bab9a7ad88772c1ebbee5d444ae6  cache_from/pilot-score-Bt-s9000-all-20261201-112122-3c57c1/pair_cache.jsonl
+90d0ec8c4615cb7ac53bf2f0388a105ab446b0b46eed5cdeaed83e1ed674f93b  gen/pilot-gen-Bt-s9000-lr2e-4-m360-20261126-035223-cfe128/generations.jsonl
+d198c5dfee8dbb5323e4c110ff5d9d56860dfaa298c5d0d9e94336065ac736cc  references.jsonl
+9bc3e476a803769097605c32858dc2a6ca30bd12730eb1f51d1f125c62143f2b  scorers-v1.sha256
