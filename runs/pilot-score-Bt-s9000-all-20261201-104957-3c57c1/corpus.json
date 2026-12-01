@@ -1,0 +1,28 @@
+[
+  {
+    "bleu4_corpus": 0.2151944747466684,
+    "chexbert_macro_f1_all": 0.3836309523809524,
+    "chexbert_macro_f1_top5": 0.36,
+    "chexbert_micro_f1_all": 0.8467153284671532,
+    "chexbert_micro_f1_top5": 0.7692307692307693,
+    "donor_pass": null,
+    "form": "raw",
+    "group": "pilot-gen-Bt-s9000-lr2e-4-m120-20261126-034628-cfe128|no_image|None|raw",
+    "input_condition": "no_image",
+    "n": 64,
+    "run_id": "pilot-gen-Bt-s9000-lr2e-4-m120-20261126-034628-cfe128"
+  },
+  {
+    "bleu4_corpus": 0.21526517984995283,
+    "chexbert_macro_f1_all": 0.3836309523809524,
+    "chexbert_macro_f1_top5": 0.36,
+    "chexbert_micro_f1_all": 0.8467153284671532,
+    "chexbert_micro_f1_top5": 0.7692307692307693,
+    "donor_pass": null,
+    "form": "stripped",
+    "group": "pilot-gen-Bt-s9000-lr2e-4-m120-20261126-034628-cfe128|no_image|None|stripped",
+    "input_condition": "no_image",
+    "n": 64,
+    "run_id": "pilot-gen-Bt-s9000-lr2e-4-m120-20261126-034628-cfe128"
+  }
+]
