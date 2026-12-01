@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "6278d8d9e1ff99b992c83ca1864d8b195255cd55ff5583cc5ebb07238fce0bcd",
+  "checkpoint": null,
+  "determinism": "set_seed only (D-071)",
+  "parent_run": null,
+  "pilot": false,
+  "run_id": "main-train-A1-s1000-lr2e-4-mlr1e-4-20261201-074350-6278d8",
+  "started": "2026-12-01T07:43:50+00:00",
+  "timestamp_zone": "UTC"
+}
