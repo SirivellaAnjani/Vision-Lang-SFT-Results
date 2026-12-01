@@ -1,0 +1,87 @@
+2026-12-01 05:13:15,449 INFO p2: run [scorers_copy]: /opt/dlproject/envs/train/bin/python -c import sys; from pathlib import Path; from vlsft import frozen; c = Path(sys.argv[1]); l = frozen.local_model_copy(c, Path(sys.argv[2])); frozen.verify_model(l, c.parent / (c.name + '.sha256')); print('verified copy:', l) /data/DLproject/models/scorers-v1 /opt/dlproject/models
+2026-12-01 05:14:02,807 INFO p2: P2: 21 generation runs: ['pilot-gen-A1-s9000-base-p1-20261125-080515-cab9d3', 'pilot-gen-Bt-s9000-lr2e-4-m60-20261126-034445-cfe128', 'pilot-gen-Bt-s9000-lr2e-4-m120-20261126-034628-cfe128', 'pilot-gen-Bt-s9000-lr2e-4-m180-20261126-034802-cfe128', 'pilot-gen-Bt-s9000-lr2e-4-m240-20261126-034930-cfe128', 'pilot-gen-Bt-s9000-lr2e-4-m300-20261126-035055-cfe128', 'pilot-gen-Bt-s9000-lr2e-4-m360-20261126-035223-cfe128', 'pilot-gen-Bt-s9000-lr2e-4-m420-20261126-035351-cfe128', 'pilot-gen-Bt-s9000-lr2e-4-m480-20261126-035515-cfe128', 'pilot-gen-Bt-s9000-lr2e-4-m540-20261126-035651-cfe128', 'pilot-gen-Bt-s9000-lr2e-4-m600-20261126-035828-cfe128', 'pilot-gen-Bt-s8000-lr2e-4-m60-20261127-022827-cfe128', 'pilot-gen-Bt-s8000-lr2e-4-m120-20261127-023011-cfe128', 'pilot-gen-Bt-s8000-lr2e-4-m180-20261127-023142-cfe128', 'pilot-gen-Bt-s8000-lr2e-4-m240-20261127-023313-cfe128', 'pilot-gen-Bt-s8000-lr2e-4-m300-20261127-023436-cfe128', 'pilot-gen-Bt-s8000-lr2e-4-m360-20261127-023610-cfe128', 'pilot-gen-Bt-s8000-lr2e-4-m420-20261127-023737-cfe128', 'pilot-gen-Bt-s8000-lr2e-4-m480-20261127-023907-cfe128', 'pilot-gen-Bt-s8000-lr2e-4-m540-20261127-024034-cfe128', 'pilot-gen-Bt-s8000-lr2e-4-m600-20261127-024202-cfe128']
+2026-12-01 05:14:02,807 INFO p2: run [shell_tests]: uv run --locked --project /data/DLproject/code/score pytest -p no:cacheprovider -m radeval -q -rA ...
+2026-12-01 05:17:06,460 INFO p2: run [offline_check]: uv run --locked --project /data/DLproject/code/score python -c 
+import os,sys
+from pathlib import Path
+sys.path[:0]=['/data/DLproject/code'+'/score','/data/DLproject/code'+'/src']
+from vlsft_score import models
+S=Path('/opt/dlproject/models/scorers-v1');G=Path('/data/DLproject/models/GREEN-RadLlama2-7b-832389d5')
+os.environ.update(models.offline_env(S,network_off=True))
+b=models.snapshot(S);bg=models.snapshot(G)
+import radeval
+from vlsft_score import radgraph_run,chexbert_run,radeval_run,green_run
+r=['No pleural effusion.'];h=['No effusion.']
+print('radgraph-xl',radgraph_run.score(r,h,model_cache_dir=S/'radgraph')[0]['radgraph_partial'])
+print('chexbert',chexbert_run.labels(r,scorer=chexbert_run.load(hf_cache=S/'hf'))[0])
+print('rouge+bertscore',radeval_run.rouge_bertscore(radeval_run.load_rouge_bertscore(),r,h)[0])
+green_run.load_scorer(G,output_dir=Path('.'),batch_size=1)
+print('GREEN loaded')
+models.check_unchanged(S,b);models.check_unchanged(G,bg)
+print('T-RE-5 OK: offline with the network off; scorer folders unchanged')
+
+2026-12-01 05:17:36,630 INFO p2: run [refcheck]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 05:22:36,685 INFO p2: [refcheck] still running: 5 min, CPU 3067 s, no CPU progress for 0 min
+2026-12-01 05:27:36,736 INFO p2: [refcheck] still running: 10 min, CPU 3367 s, no CPU progress for 0 min
+2026-12-01 05:29:11,976 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 05:32:49,892 INFO p2: scored pilot-gen-A1-s9000-base-p1-20261125-080515-cab9d3: 5 cases, GREEN 15.33 s/pair, wall 218 s
+2026-12-01 05:32:49,893 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 05:37:49,943 INFO p2: [scoring] still running: 5 min, CPU 410 s, no CPU progress for 0 min
+2026-12-01 05:42:49,993 INFO p2: [scoring] still running: 10 min, CPU 710 s, no CPU progress for 0 min
+2026-12-01 05:47:50,043 INFO p2: [scoring] still running: 15 min, CPU 1113 s, no CPU progress for 0 min
+2026-12-01 05:48:34,493 INFO p2: scored pilot-gen-Bt-s9000-lr2e-4-m60-20261126-034445-cfe128: 64 cases, GREEN 9.75 s/pair, wall 945 s
+2026-12-01 05:48:34,493 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 05:53:34,540 INFO p2: [scoring] still running: 5 min, CPU 409 s, no CPU progress for 0 min
+2026-12-01 05:58:34,589 INFO p2: [scoring] still running: 10 min, CPU 709 s, no CPU progress for 0 min
+2026-12-01 06:00:49,204 INFO p2: scored pilot-gen-Bt-s9000-lr2e-4-m120-20261126-034628-cfe128: 64 cases, GREEN 9.15 s/pair, wall 735 s
+2026-12-01 06:00:49,205 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 06:05:49,255 INFO p2: [scoring] still running: 5 min, CPU 410 s, no CPU progress for 0 min
+2026-12-01 06:10:37,949 INFO p2: scored pilot-gen-Bt-s9000-lr2e-4-m180-20261126-034802-cfe128: 64 cases, GREEN 9.12 s/pair, wall 589 s
+2026-12-01 06:10:37,950 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 06:15:38,001 INFO p2: [scoring] still running: 5 min, CPU 409 s, no CPU progress for 0 min
+2026-12-01 06:20:00,092 INFO p2: scored pilot-gen-Bt-s9000-lr2e-4-m240-20261126-034930-cfe128: 64 cases, GREEN 8.38 s/pair, wall 562 s
+2026-12-01 06:20:00,093 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 06:25:00,144 INFO p2: [scoring] still running: 5 min, CPU 412 s, no CPU progress for 0 min
+2026-12-01 06:28:35,856 INFO p2: scored pilot-gen-Bt-s9000-lr2e-4-m300-20261126-035055-cfe128: 64 cases, GREEN 11.63 s/pair, wall 516 s
+2026-12-01 06:28:35,856 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 06:33:35,908 INFO p2: [scoring] still running: 5 min, CPU 410 s, no CPU progress for 0 min
+2026-12-01 06:37:51,998 INFO p2: scored pilot-gen-Bt-s9000-lr2e-4-m360-20261126-035223-cfe128: 64 cases, GREEN 10.02 s/pair, wall 556 s
+2026-12-01 06:37:51,998 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 06:42:52,050 INFO p2: [scoring] still running: 5 min, CPU 405 s, no CPU progress for 0 min
+2026-12-01 06:45:30,308 INFO p2: scored pilot-gen-Bt-s9000-lr2e-4-m420-20261126-035351-cfe128: 64 cases, GREEN 9.33 s/pair, wall 458 s
+2026-12-01 06:45:30,308 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 06:50:30,359 INFO p2: [scoring] still running: 5 min, CPU 408 s, no CPU progress for 0 min
+2026-12-01 06:53:27,193 INFO p2: scored pilot-gen-Bt-s9000-lr2e-4-m480-20261126-035515-cfe128: 64 cases, GREEN 10.76 s/pair, wall 477 s
+2026-12-01 06:53:27,193 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 06:58:27,245 INFO p2: [scoring] still running: 5 min, CPU 409 s, no CPU progress for 0 min
+2026-12-01 07:01:03,750 INFO p2: scored pilot-gen-Bt-s9000-lr2e-4-m540-20261126-035651-cfe128: 64 cases, GREEN 11.70 s/pair, wall 456 s
+2026-12-01 07:01:03,751 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 07:05:09,972 INFO p2: scored pilot-gen-Bt-s9000-lr2e-4-m600-20261126-035828-cfe128: 64 cases, GREEN 12.96 s/pair, wall 246 s
+2026-12-01 07:05:09,972 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 07:10:10,024 INFO p2: [scoring] still running: 5 min, CPU 405 s, no CPU progress for 0 min
+2026-12-01 07:14:46,000 INFO p2: scored pilot-gen-Bt-s8000-lr2e-4-m60-20261127-022827-cfe128: 64 cases, GREEN 10.98 s/pair, wall 576 s
+2026-12-01 07:14:46,000 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 07:19:46,051 INFO p2: [scoring] still running: 5 min, CPU 408 s, no CPU progress for 0 min
+2026-12-01 07:22:20,454 INFO p2: scored pilot-gen-Bt-s8000-lr2e-4-m120-20261127-023011-cfe128: 64 cases, GREEN 9.46 s/pair, wall 454 s
+2026-12-01 07:22:20,454 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 07:27:20,505 INFO p2: [scoring] still running: 5 min, CPU 410 s, no CPU progress for 0 min
+2026-12-01 07:30:04,522 INFO p2: scored pilot-gen-Bt-s8000-lr2e-4-m180-20261127-023142-cfe128: 64 cases, GREEN 9.71 s/pair, wall 464 s
+2026-12-01 07:30:04,523 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 07:35:04,574 INFO p2: [scoring] still running: 5 min, CPU 406 s, no CPU progress for 0 min
+2026-12-01 07:37:33,154 INFO p2: scored pilot-gen-Bt-s8000-lr2e-4-m240-20261127-023313-cfe128: 64 cases, GREEN 11.44 s/pair, wall 449 s
+2026-12-01 07:37:33,154 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 07:42:33,205 INFO p2: [scoring] still running: 5 min, CPU 405 s, no CPU progress for 0 min
+2026-12-01 07:45:30,990 INFO p2: scored pilot-gen-Bt-s8000-lr2e-4-m300-20261127-023436-cfe128: 64 cases, GREEN 11.55 s/pair, wall 478 s
+2026-12-01 07:45:30,991 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 07:50:22,085 INFO p2: scored pilot-gen-Bt-s8000-lr2e-4-m360-20261127-023610-cfe128: 64 cases, GREEN 12.11 s/pair, wall 291 s
+2026-12-01 07:50:22,086 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 07:55:22,136 INFO p2: [scoring] still running: 5 min, CPU 409 s, no CPU progress for 0 min
+2026-12-01 07:56:08,637 INFO p2: scored pilot-gen-Bt-s8000-lr2e-4-m420-20261127-023737-cfe128: 64 cases, GREEN 12.43 s/pair, wall 346 s
+2026-12-01 07:56:08,637 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 08:01:08,688 INFO p2: [scoring] still running: 5 min, CPU 410 s, no CPU progress for 0 min
+2026-12-01 08:01:49,732 INFO p2: scored pilot-gen-Bt-s8000-lr2e-4-m480-20261127-023907-cfe128: 64 cases, GREEN 10.20 s/pair, wall 341 s
+2026-12-01 08:01:49,732 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 08:06:49,783 INFO p2: [scoring] still running: 5 min, CPU 430 s, no CPU progress for 0 min
+2026-12-01 08:07:20,411 INFO p2: scored pilot-gen-Bt-s8000-lr2e-4-m540-20261127-024034-cfe128: 64 cases, GREEN 10.21 s/pair, wall 331 s
+2026-12-01 08:07:20,411 INFO p2: run [scoring]: uv run --locked --project /data/DLproject/code/score python /data/DLproject/code/score/score.py --stage pilot --pilot --device cuda:1 ...
+2026-12-01 08:10:41,099 INFO p2: scored pilot-gen-Bt-s8000-lr2e-4-m600-20261127-024202-cfe128: 64 cases, GREEN 8.42 s/pair, wall 201 s

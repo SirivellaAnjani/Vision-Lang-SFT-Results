@@ -1,0 +1,46 @@
+# P2 report (end-to-end scoring)
+
+- shell tests: exit 0 in 184 s (log: shell_tests.log)
+- offline check (T-RE-5): passed in 30 s (log: offline_check.log)
+- reference check: done in 695 s: `pilot-score-refs-s0-refcheck-20261201-101820-3c57c1`
+
+## Reference check (D-080 item 6, D-146; the plan's G-31)
+- references: 3193; empty after the XXXX strip: 0
+- RadGraph-XL zero-entity share: 0.0044
+- RaTEScore zero share (self-score 0, read as no entity [inferred]): 0.0000
+- no-relation share (R4): 0.0492
+- k, RadGraph-XL partial units per reference: min 0, median 3, max 24
+- What counts as a "large" zero-entity share is open (G-31); these are numbers only.
+
+## GREEN timing and memory (the P2 numbers)
+- GREEN seconds per judged pair: **10.17** (637 pairs judged, 6478.2 s)
+- judged pairs per case: 0.50 (2 forms; cache hits and stripped == raw pairs lower it)
+- wall seconds per case, all scorers and overheads: 7.54
+- mean non-GREEN seconds per job (load, hash checks, other scorers): 152.9
+- peak GPU memory of one scoring process: reserved 15.21 GiB, allocated 15.02 GiB
+- 21 jobs, 1285 cases, wall 2.69 h
+
+## Per job
+| gen run | cases | rows | wall s | GREEN s/pair | pairs/case | peak GiB | statuses |
+|---|---|---|---|---|---|---|---|
+| `pilot-gen-A1-s9000-base-p1-20261125-080515-cab9d3` | 5 | 10 | 218 | 15.33 | 1.00 | 14.98 | green_insig_status: ok=10; green_matched_status: ok=10; green_sig_status: ok=10 |
+| `pilot-gen-Bt-s9000-lr2e-4-m60-20261126-034445-cfe128` | 64 | 128 | 945 | 9.75 | 1.23 | 15.21 | green_insig_status: ok=99, parse_failure=29; green_matched_status: ok=122, parse_failure=6; green_sig_status: ok=96, parse_failure=32 |
+| `pilot-gen-Bt-s9000-lr2e-4-m120-20261126-034628-cfe128` | 64 | 128 | 735 | 9.15 | 0.97 | 15.11 | green_insig_status: ok=94, parse_failure=34; green_matched_status: ok=122, parse_failure=6; green_sig_status: ok=90, parse_failure=38 |
+| `pilot-gen-Bt-s9000-lr2e-4-m180-20261126-034802-cfe128` | 64 | 128 | 589 | 9.12 | 0.73 | 15.07 | green_insig_status: ok=96, parse_failure=32; green_matched_status: ok=116, parse_failure=12; green_sig_status: ok=94, parse_failure=34 |
+| `pilot-gen-Bt-s9000-lr2e-4-m240-20261126-034930-cfe128` | 64 | 128 | 562 | 8.38 | 0.75 | 15.07 | green_insig_status: ok=91, parse_failure=37; green_matched_status: ok=118, parse_failure=10; green_sig_status: ok=89, parse_failure=39 |
+| `pilot-gen-Bt-s9000-lr2e-4-m300-20261126-035055-cfe128` | 64 | 128 | 516 | 11.63 | 0.48 | 15.02 | green_insig_status: ok=87, parse_failure=41; green_matched_status: ok=118, parse_failure=10; green_sig_status: ok=84, parse_failure=44 |
+| `pilot-gen-Bt-s9000-lr2e-4-m360-20261126-035223-cfe128` | 64 | 128 | 556 | 10.02 | 0.62 | 15.07 | green_insig_status: ok=98, parse_failure=30; green_matched_status: ok=120, parse_failure=8; green_sig_status: ok=96, parse_failure=32 |
+| `pilot-gen-Bt-s9000-lr2e-4-m420-20261126-035351-cfe128` | 64 | 128 | 458 | 9.33 | 0.52 | 15.00 | green_insig_status: ok=83, parse_failure=45; green_matched_status: ok=119, parse_failure=9; green_sig_status: ok=81, parse_failure=47 |
+| `pilot-gen-Bt-s9000-lr2e-4-m480-20261126-035515-cfe128` | 64 | 128 | 477 | 10.76 | 0.47 | 15.03 | green_insig_status: ok=98, parse_failure=30; green_matched_status: ok=120, parse_failure=8; green_sig_status: ok=96, parse_failure=32 |
+| `pilot-gen-Bt-s9000-lr2e-4-m540-20261126-035651-cfe128` | 64 | 128 | 456 | 11.70 | 0.41 | 15.03 | green_insig_status: ok=97, parse_failure=31; green_matched_status: ok=120, parse_failure=8; green_sig_status: ok=92, parse_failure=36 |
+| `pilot-gen-Bt-s9000-lr2e-4-m600-20261126-035828-cfe128` | 64 | 128 | 246 | 12.96 | 0.12 | 14.96 | green_insig_status: ok=95, parse_failure=33; green_matched_status: ok=118, parse_failure=10; green_sig_status: ok=88, parse_failure=40 |
+| `pilot-gen-Bt-s8000-lr2e-4-m60-20261127-022827-cfe128` | 64 | 128 | 576 | 10.98 | 0.59 | 15.07 | green_insig_status: ok=101, parse_failure=27; green_matched_status: ok=122, parse_failure=6; green_sig_status: ok=101, parse_failure=27 |
+| `pilot-gen-Bt-s8000-lr2e-4-m120-20261127-023011-cfe128` | 64 | 128 | 454 | 9.46 | 0.50 | 15.03 | green_insig_status: ok=92, parse_failure=36; green_matched_status: ok=118, parse_failure=10; green_sig_status: ok=89, parse_failure=39 |
+| `pilot-gen-Bt-s8000-lr2e-4-m180-20261127-023142-cfe128` | 64 | 128 | 464 | 9.71 | 0.50 | 15.01 | green_insig_status: ok=91, parse_failure=37; green_matched_status: ok=118, parse_failure=10; green_sig_status: ok=91, parse_failure=37 |
+| `pilot-gen-Bt-s8000-lr2e-4-m240-20261127-023313-cfe128` | 64 | 128 | 449 | 11.44 | 0.41 | 15.03 | green_insig_status: ok=100, parse_failure=28; green_matched_status: ok=120, parse_failure=8; green_sig_status: ok=98, parse_failure=30 |
+| `pilot-gen-Bt-s8000-lr2e-4-m300-20261127-023436-cfe128` | 64 | 128 | 478 | 11.55 | 0.44 | 15.01 | green_insig_status: ok=99, parse_failure=29; green_matched_status: ok=120, parse_failure=8; green_sig_status: ok=95, parse_failure=33 |
+| `pilot-gen-Bt-s8000-lr2e-4-m360-20261127-023610-cfe128` | 64 | 128 | 291 | 12.11 | 0.19 | 14.95 | green_insig_status: ok=98, parse_failure=30; green_matched_status: ok=118, parse_failure=10; green_sig_status: ok=98, parse_failure=30 |
+| `pilot-gen-Bt-s8000-lr2e-4-m420-20261127-023737-cfe128` | 64 | 128 | 346 | 12.43 | 0.25 | 14.99 | green_insig_status: ok=96, parse_failure=32; green_matched_status: ok=120, parse_failure=8; green_sig_status: ok=96, parse_failure=32 |
+| `pilot-gen-Bt-s8000-lr2e-4-m480-20261127-023907-cfe128` | 64 | 128 | 341 | 10.20 | 0.30 | 14.99 | green_insig_status: ok=93, parse_failure=35; green_matched_status: ok=117, parse_failure=11; green_sig_status: ok=91, parse_failure=37 |
+| `pilot-gen-Bt-s8000-lr2e-4-m540-20261127-024034-cfe128` | 64 | 128 | 331 | 10.21 | 0.28 | 14.98 | green_insig_status: ok=90, parse_failure=38; green_matched_status: ok=118, parse_failure=10; green_sig_status: ok=86, parse_failure=42 |
+| `pilot-gen-Bt-s8000-lr2e-4-m600-20261127-024202-cfe128` | 64 | 128 | 201 | 8.42 | 0.11 | 14.91 | green_insig_status: ok=88, parse_failure=40; green_matched_status: ok=118, parse_failure=10; green_sig_status: ok=84, parse_failure=44 |

@@ -1,0 +1,847 @@
+{
+  "select": [
+    "pilot-gen-A1-s9000-base-p1-",
+    "pilot-gen-Bt-s9000-lr2e-4-m",
+    "pilot-gen-Bt-s8000-lr2e-4-m"
+  ],
+  "gen_runs": [
+    "pilot-gen-A1-s9000-base-p1-20261125-080515-cab9d3",
+    "pilot-gen-Bt-s9000-lr2e-4-m60-20261126-034445-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m120-20261126-034628-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m180-20261126-034802-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m240-20261126-034930-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m300-20261126-035055-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m360-20261126-035223-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m420-20261126-035351-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m480-20261126-035515-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m540-20261126-035651-cfe128",
+    "pilot-gen-Bt-s9000-lr2e-4-m600-20261126-035828-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m60-20261127-022827-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m120-20261127-023011-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m180-20261127-023142-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m240-20261127-023313-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m300-20261127-023436-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m360-20261127-023610-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m420-20261127-023737-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m480-20261127-023907-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m540-20261127-024034-cfe128",
+    "pilot-gen-Bt-s8000-lr2e-4-m600-20261127-024202-cfe128"
+  ],
+  "gpu": "1",
+  "scorers_read_from": "/opt/dlproject/models/scorers-v1",
+  "shell_tests": "exit 0 in 184 s (log: shell_tests.log)",
+  "offline_check": "passed in 30 s (log: offline_check.log)",
+  "refcheck_run": "pilot-score-refs-s0-refcheck-20261201-101820-3c57c1",
+  "refcheck": {
+    "n": 3193,
+    "radgraph_zero_entity_share": 0.004384591293454432,
+    "ratescore_zero_share": 0.0,
+    "no_relation_share": 0.049170059505167556,
+    "empty_after_strip": 0,
+    "normalize_changed": 1,
+    "strip_changed": 385,
+    "partial_units_k": {
+      "counts": {
+        "0": 14,
+        "1": 66,
+        "10": 55,
+        "11": 39,
+        "12": 23,
+        "13": 12,
+        "14": 13,
+        "15": 9,
+        "16": 2,
+        "17": 5,
+        "18": 7,
+        "19": 1,
+        "2": 584,
+        "20": 3,
+        "21": 3,
+        "22": 3,
+        "23": 1,
+        "24": 1,
+        "3": 1430,
+        "4": 217,
+        "5": 220,
+        "6": 195,
+        "7": 103,
+        "8": 112,
+        "9": 75
+      },
+      "max": 24,
+      "median": 3,
+      "min": 0
+    }
+  },
+  "refcheck_status": "done in 695 s: `pilot-score-refs-s0-refcheck-20261201-101820-3c57c1`",
+  "jobs": [
+    {
+      "score_run": "pilot-score-A1-s9000-all-20261201-103035-3c57c1",
+      "gen_run": "pilot-gen-A1-s9000-base-p1-20261125-080515-cab9d3",
+      "cases": 5,
+      "rows": 10,
+      "wall_seconds": 217.9,
+      "green_seconds": 76.7,
+      "green_pairs_judged": 5,
+      "green_seconds_per_pair": 15.333096992969512,
+      "judged_pairs_per_case": 1.0,
+      "wall_seconds_per_case": 43.58272077515721,
+      "non_green_seconds": 141.2,
+      "gpu_peak_allocated_gib": 14.849053859710693,
+      "gpu_peak_reserved_gib": 14.978515625,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 10
+        },
+        "green_matched_status": {
+          "ok": 10
+        },
+        "green_sig_status": {
+          "ok": 10
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 5,
+        "reused_keys": 0
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s9000-all-20261201-103413-3c57c1",
+      "gen_run": "pilot-gen-Bt-s9000-lr2e-4-m60-20261126-034445-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 944.6,
+      "green_seconds": 770.5,
+      "green_pairs_judged": 79,
+      "green_seconds_per_pair": 9.75263970491441,
+      "judged_pairs_per_case": 1.234375,
+      "wall_seconds_per_case": 14.759231275180355,
+      "non_green_seconds": 174.1,
+      "gpu_peak_allocated_gib": 15.018782138824463,
+      "gpu_peak_reserved_gib": 15.208984375,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 99,
+          "parse_failure": 29
+        },
+        "green_matched_status": {
+          "ok": 122,
+          "parse_failure": 6
+        },
+        "green_sig_status": {
+          "ok": 96,
+          "parse_failure": 32
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 57,
+        "reused_keys": 0
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s9000-all-20261201-104957-3c57c1",
+      "gen_run": "pilot-gen-Bt-s9000-lr2e-4-m120-20261126-034628-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 734.7,
+      "green_seconds": 567.4,
+      "green_pairs_judged": 62,
+      "green_seconds_per_pair": 9.151202710285302,
+      "judged_pairs_per_case": 0.96875,
+      "wall_seconds_per_case": 11.479734323365847,
+      "non_green_seconds": 167.3,
+      "gpu_peak_allocated_gib": 14.91254711151123,
+      "gpu_peak_reserved_gib": 15.11328125,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 94,
+          "parse_failure": 34
+        },
+        "green_matched_status": {
+          "ok": 122,
+          "parse_failure": 6
+        },
+        "green_sig_status": {
+          "ok": 90,
+          "parse_failure": 38
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 42,
+        "reused_keys": 18
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s9000-all-20261201-110212-3c57c1",
+      "gen_run": "pilot-gen-Bt-s9000-lr2e-4-m180-20261126-034802-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 588.7,
+      "green_seconds": 428.8,
+      "green_pairs_judged": 47,
+      "green_seconds_per_pair": 9.123102643428014,
+      "judged_pairs_per_case": 0.734375,
+      "wall_seconds_per_case": 9.19900625559967,
+      "non_green_seconds": 160.0,
+      "gpu_peak_allocated_gib": 14.884423732757568,
+      "gpu_peak_reserved_gib": 15.068359375,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 96,
+          "parse_failure": 32
+        },
+        "green_matched_status": {
+          "ok": 116,
+          "parse_failure": 12
+        },
+        "green_sig_status": {
+          "ok": 94,
+          "parse_failure": 34
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 32,
+        "reused_keys": 24
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s9000-all-20261201-111200-3c57c1",
+      "gen_run": "pilot-gen-Bt-s9000-lr2e-4-m240-20261126-034930-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 562.1,
+      "green_seconds": 402.4,
+      "green_pairs_judged": 48,
+      "green_seconds_per_pair": 8.382406098418869,
+      "judged_pairs_per_case": 0.75,
+      "wall_seconds_per_case": 8.783344754425343,
+      "non_green_seconds": 159.8,
+      "gpu_peak_allocated_gib": 14.872234344482422,
+      "gpu_peak_reserved_gib": 15.06640625,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 91,
+          "parse_failure": 37
+        },
+        "green_matched_status": {
+          "ok": 118,
+          "parse_failure": 10
+        },
+        "green_sig_status": {
+          "ok": 89,
+          "parse_failure": 39
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 29,
+        "reused_keys": 27
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s9000-all-20261201-112122-3c57c1",
+      "gen_run": "pilot-gen-Bt-s9000-lr2e-4-m300-20261126-035055-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 515.8,
+      "green_seconds": 360.5,
+      "green_pairs_judged": 31,
+      "green_seconds_per_pair": 11.62753249752906,
+      "judged_pairs_per_case": 0.484375,
+      "wall_seconds_per_case": 8.058688185061328,
+      "non_green_seconds": 155.3,
+      "gpu_peak_allocated_gib": 14.855961799621582,
+      "gpu_peak_reserved_gib": 15.021484375,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 87,
+          "parse_failure": 41
+        },
+        "green_matched_status": {
+          "ok": 118,
+          "parse_failure": 10
+        },
+        "green_sig_status": {
+          "ok": 84,
+          "parse_failure": 44
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 25,
+        "reused_keys": 33
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s9000-all-20261201-112958-3c57c1",
+      "gen_run": "pilot-gen-Bt-s9000-lr2e-4-m360-20261126-035223-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 556.1,
+      "green_seconds": 400.7,
+      "green_pairs_judged": 40,
+      "green_seconds_per_pair": 10.017371394485235,
+      "judged_pairs_per_case": 0.625,
+      "wall_seconds_per_case": 8.689573704497889,
+      "non_green_seconds": 155.4,
+      "gpu_peak_allocated_gib": 14.872234344482422,
+      "gpu_peak_reserved_gib": 15.06640625,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 98,
+          "parse_failure": 30
+        },
+        "green_matched_status": {
+          "ok": 120,
+          "parse_failure": 8
+        },
+        "green_sig_status": {
+          "ok": 96,
+          "parse_failure": 32
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 28,
+        "reused_keys": 27
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s9000-all-20261201-113915-3c57c1",
+      "gen_run": "pilot-gen-Bt-s9000-lr2e-4-m420-20261126-035351-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 458.3,
+      "green_seconds": 308.0,
+      "green_pairs_judged": 33,
+      "green_seconds_per_pair": 9.331898209554227,
+      "judged_pairs_per_case": 0.515625,
+      "wall_seconds_per_case": 7.160979542677524,
+      "non_green_seconds": 150.4,
+      "gpu_peak_allocated_gib": 14.847654342651367,
+      "gpu_peak_reserved_gib": 15.00390625,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 83,
+          "parse_failure": 45
+        },
+        "green_matched_status": {
+          "ok": 119,
+          "parse_failure": 9
+        },
+        "green_sig_status": {
+          "ok": 81,
+          "parse_failure": 47
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 22,
+        "reused_keys": 33
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s9000-all-20261201-114653-3c57c1",
+      "gen_run": "pilot-gen-Bt-s9000-lr2e-4-m480-20261126-035515-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 476.9,
+      "green_seconds": 322.9,
+      "green_pairs_judged": 30,
+      "green_seconds_per_pair": 10.762877663162847,
+      "judged_pairs_per_case": 0.46875,
+      "wall_seconds_per_case": 7.451194942812435,
+      "non_green_seconds": 154.0,
+      "gpu_peak_allocated_gib": 14.853062629699707,
+      "gpu_peak_reserved_gib": 15.03125,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 98,
+          "parse_failure": 30
+        },
+        "green_matched_status": {
+          "ok": 120,
+          "parse_failure": 8
+        },
+        "green_sig_status": {
+          "ok": 96,
+          "parse_failure": 32
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 22,
+        "reused_keys": 33
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s9000-all-20261201-115450-3c57c1",
+      "gen_run": "pilot-gen-Bt-s9000-lr2e-4-m540-20261126-035651-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 456.5,
+      "green_seconds": 304.2,
+      "green_pairs_judged": 26,
+      "green_seconds_per_pair": 11.69835262867407,
+      "judged_pairs_per_case": 0.40625,
+      "wall_seconds_per_case": 7.13358837083797,
+      "non_green_seconds": 152.4,
+      "gpu_peak_allocated_gib": 14.843803882598877,
+      "gpu_peak_reserved_gib": 15.029296875,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 97,
+          "parse_failure": 31
+        },
+        "green_matched_status": {
+          "ok": 120,
+          "parse_failure": 8
+        },
+        "green_sig_status": {
+          "ok": 92,
+          "parse_failure": 36
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 19,
+        "reused_keys": 37
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s9000-all-20261201-120226-3c57c1",
+      "gen_run": "pilot-gen-Bt-s9000-lr2e-4-m600-20261126-035828-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 246.2,
+      "green_seconds": 103.7,
+      "green_pairs_judged": 8,
+      "green_seconds_per_pair": 12.960366904037073,
+      "judged_pairs_per_case": 0.125,
+      "wall_seconds_per_case": 3.847071436000988,
+      "non_green_seconds": 142.5,
+      "gpu_peak_allocated_gib": 14.83760404586792,
+      "gpu_peak_reserved_gib": 14.958984375,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 95,
+          "parse_failure": 33
+        },
+        "green_matched_status": {
+          "ok": 118,
+          "parse_failure": 10
+        },
+        "green_sig_status": {
+          "ok": 88,
+          "parse_failure": 40
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 6,
+        "reused_keys": 50
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s8000-all-20261201-120633-3c57c1",
+      "gen_run": "pilot-gen-Bt-s8000-lr2e-4-m60-20261127-022827-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 576.0,
+      "green_seconds": 417.4,
+      "green_pairs_judged": 38,
+      "green_seconds_per_pair": 10.98407994294049,
+      "judged_pairs_per_case": 0.59375,
+      "wall_seconds_per_case": 9.000298623228446,
+      "non_green_seconds": 158.6,
+      "gpu_peak_allocated_gib": 14.871150970458984,
+      "gpu_peak_reserved_gib": 15.06640625,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 101,
+          "parse_failure": 27
+        },
+        "green_matched_status": {
+          "ok": 122,
+          "parse_failure": 6
+        },
+        "green_sig_status": {
+          "ok": 101,
+          "parse_failure": 27
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 30,
+        "reused_keys": 25
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s8000-all-20261201-121609-3c57c1",
+      "gen_run": "pilot-gen-Bt-s8000-lr2e-4-m120-20261127-023011-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 454.4,
+      "green_seconds": 302.6,
+      "green_pairs_judged": 32,
+      "green_seconds_per_pair": 9.457720656355377,
+      "judged_pairs_per_case": 0.5,
+      "wall_seconds_per_case": 7.100717090303078,
+      "non_green_seconds": 151.8,
+      "gpu_peak_allocated_gib": 14.843857288360596,
+      "gpu_peak_reserved_gib": 15.029296875,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 92,
+          "parse_failure": 36
+        },
+        "green_matched_status": {
+          "ok": 118,
+          "parse_failure": 10
+        },
+        "green_sig_status": {
+          "ok": 89,
+          "parse_failure": 39
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 20,
+        "reused_keys": 34
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s8000-all-20261201-122343-3c57c1",
+      "gen_run": "pilot-gen-Bt-s8000-lr2e-4-m180-20261127-023142-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 464.1,
+      "green_seconds": 310.7,
+      "green_pairs_judged": 32,
+      "green_seconds_per_pair": 9.7089050199138,
+      "judged_pairs_per_case": 0.5,
+      "wall_seconds_per_case": 7.250943611841649,
+      "non_green_seconds": 153.4,
+      "gpu_peak_allocated_gib": 14.847616195678711,
+      "gpu_peak_reserved_gib": 15.005859375,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 91,
+          "parse_failure": 37
+        },
+        "green_matched_status": {
+          "ok": 118,
+          "parse_failure": 10
+        },
+        "green_sig_status": {
+          "ok": 91,
+          "parse_failure": 37
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 21,
+        "reused_keys": 34
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s8000-all-20261201-123127-3c57c1",
+      "gen_run": "pilot-gen-Bt-s8000-lr2e-4-m240-20261127-023313-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 448.6,
+      "green_seconds": 297.5,
+      "green_pairs_judged": 26,
+      "green_seconds_per_pair": 11.44053816014471,
+      "judged_pairs_per_case": 0.40625,
+      "wall_seconds_per_case": 7.00973367629922,
+      "non_green_seconds": 151.2,
+      "gpu_peak_allocated_gib": 14.836187362670898,
+      "gpu_peak_reserved_gib": 15.029296875,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 100,
+          "parse_failure": 28
+        },
+        "green_matched_status": {
+          "ok": 120,
+          "parse_failure": 8
+        },
+        "green_sig_status": {
+          "ok": 98,
+          "parse_failure": 30
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 19,
+        "reused_keys": 38
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s8000-all-20261201-123856-3c57c1",
+      "gen_run": "pilot-gen-Bt-s8000-lr2e-4-m300-20261127-023436-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 477.8,
+      "green_seconds": 323.4,
+      "green_pairs_judged": 28,
+      "green_seconds_per_pair": 11.550505249694522,
+      "judged_pairs_per_case": 0.4375,
+      "wall_seconds_per_case": 7.466073976858752,
+      "non_green_seconds": 154.4,
+      "gpu_peak_allocated_gib": 14.847654342651367,
+      "gpu_peak_reserved_gib": 15.005859375,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 99,
+          "parse_failure": 29
+        },
+        "green_matched_status": {
+          "ok": 120,
+          "parse_failure": 8
+        },
+        "green_sig_status": {
+          "ok": 95,
+          "parse_failure": 33
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 21,
+        "reused_keys": 38
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s8000-all-20261201-124654-3c57c1",
+      "gen_run": "pilot-gen-Bt-s8000-lr2e-4-m360-20261127-023610-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 291.1,
+      "green_seconds": 145.4,
+      "green_pairs_judged": 12,
+      "green_seconds_per_pair": 12.114303951151669,
+      "judged_pairs_per_case": 0.1875,
+      "wall_seconds_per_case": 4.548226850281935,
+      "non_green_seconds": 145.7,
+      "gpu_peak_allocated_gib": 14.820520877838135,
+      "gpu_peak_reserved_gib": 14.953125,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 98,
+          "parse_failure": 30
+        },
+        "green_matched_status": {
+          "ok": 118,
+          "parse_failure": 10
+        },
+        "green_sig_status": {
+          "ok": 98,
+          "parse_failure": 30
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 10,
+        "reused_keys": 50
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s8000-all-20261201-125145-3c57c1",
+      "gen_run": "pilot-gen-Bt-s8000-lr2e-4-m420-20261127-023737-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 346.5,
+      "green_seconds": 198.9,
+      "green_pairs_judged": 16,
+      "green_seconds_per_pair": 12.433988523087464,
+      "judged_pairs_per_case": 0.25,
+      "wall_seconds_per_case": 5.414744719950249,
+      "non_green_seconds": 147.6,
+      "gpu_peak_allocated_gib": 14.832831859588623,
+      "gpu_peak_reserved_gib": 14.994140625,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 96,
+          "parse_failure": 32
+        },
+        "green_matched_status": {
+          "ok": 120,
+          "parse_failure": 8
+        },
+        "green_sig_status": {
+          "ok": 96,
+          "parse_failure": 32
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 12,
+        "reused_keys": 45
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s8000-all-20261201-125731-3c57c1",
+      "gen_run": "pilot-gen-Bt-s8000-lr2e-4-m480-20261127-023907-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 341.1,
+      "green_seconds": 193.8,
+      "green_pairs_judged": 19,
+      "green_seconds_per_pair": 10.20196143096607,
+      "judged_pairs_per_case": 0.296875,
+      "wall_seconds_per_case": 5.329475983191514,
+      "non_green_seconds": 147.2,
+      "gpu_peak_allocated_gib": 14.832831859588623,
+      "gpu_peak_reserved_gib": 14.994140625,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 93,
+          "parse_failure": 35
+        },
+        "green_matched_status": {
+          "ok": 117,
+          "parse_failure": 11
+        },
+        "green_sig_status": {
+          "ok": 91,
+          "parse_failure": 37
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 12,
+        "reused_keys": 46
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s8000-all-20261201-130312-3c57c1",
+      "gen_run": "pilot-gen-Bt-s8000-lr2e-4-m540-20261127-024034-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 330.7,
+      "green_seconds": 183.8,
+      "green_pairs_judged": 18,
+      "green_seconds_per_pair": 10.211086142083836,
+      "judged_pairs_per_case": 0.28125,
+      "wall_seconds_per_case": 5.166743780311663,
+      "non_green_seconds": 146.9,
+      "gpu_peak_allocated_gib": 14.835180759429932,
+      "gpu_peak_reserved_gib": 14.9765625,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 90,
+          "parse_failure": 38
+        },
+        "green_matched_status": {
+          "ok": 118,
+          "parse_failure": 10
+        },
+        "green_sig_status": {
+          "ok": 86,
+          "parse_failure": 42
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 11,
+        "reused_keys": 46
+      },
+      "removed_metrics": []
+    },
+    {
+      "score_run": "pilot-score-Bt-s8000-all-20261201-130843-3c57c1",
+      "gen_run": "pilot-gen-Bt-s8000-lr2e-4-m600-20261127-024202-cfe128",
+      "cases": 64,
+      "rows": 128,
+      "wall_seconds": 200.7,
+      "green_seconds": 58.9,
+      "green_pairs_judged": 7,
+      "green_seconds_per_pair": 8.418755901445236,
+      "judged_pairs_per_case": 0.109375,
+      "wall_seconds_per_case": 3.135629211930791,
+      "non_green_seconds": 141.7,
+      "gpu_peak_allocated_gib": 14.802560329437256,
+      "gpu_peak_reserved_gib": 14.908203125,
+      "status_counts": {
+        "green_insig_status": {
+          "ok": 88,
+          "parse_failure": 40
+        },
+        "green_matched_status": {
+          "ok": 118,
+          "parse_failure": 10
+        },
+        "green_sig_status": {
+          "ok": 84,
+          "parse_failure": 44
+        }
+      },
+      "cache_stats": {
+        "identical_only_after_strip": 0,
+        "new_keys": 4,
+        "reused_keys": 55
+      },
+      "removed_metrics": []
+    }
+  ],
+  "totals": {
+    "jobs": 21,
+    "cases": 1285,
+    "green_pairs_judged": 637,
+    "green_seconds": 6478.2,
+    "green_seconds_per_pair": 10.169858712715852,
+    "judged_pairs_per_case": 0.49571984435797667,
+    "wall_seconds": 9688.8,
+    "wall_seconds_per_case": 7.539922178988329,
+    "mean_non_green_seconds_per_job": 152.88571428571453,
+    "gpu_peak_reserved_gib_max": 15.208984375,
+    "gpu_peak_allocated_gib_max": 15.018782138824463
+  },
+  "score_runs": [
+    "pilot-score-A1-s9000-all-20261201-103035-3c57c1",
+    "pilot-score-Bt-s9000-all-20261201-103413-3c57c1",
+    "pilot-score-Bt-s9000-all-20261201-104957-3c57c1",
+    "pilot-score-Bt-s9000-all-20261201-110212-3c57c1",
+    "pilot-score-Bt-s9000-all-20261201-111200-3c57c1",
+    "pilot-score-Bt-s9000-all-20261201-112122-3c57c1",
+    "pilot-score-Bt-s9000-all-20261201-112958-3c57c1",
+    "pilot-score-Bt-s9000-all-20261201-113915-3c57c1",
+    "pilot-score-Bt-s9000-all-20261201-114653-3c57c1",
+    "pilot-score-Bt-s9000-all-20261201-115450-3c57c1",
+    "pilot-score-Bt-s9000-all-20261201-120226-3c57c1",
+    "pilot-score-Bt-s8000-all-20261201-120633-3c57c1",
+    "pilot-score-Bt-s8000-all-20261201-121609-3c57c1",
+    "pilot-score-Bt-s8000-all-20261201-122343-3c57c1",
+    "pilot-score-Bt-s8000-all-20261201-123127-3c57c1",
+    "pilot-score-Bt-s8000-all-20261201-123856-3c57c1",
+    "pilot-score-Bt-s8000-all-20261201-124654-3c57c1",
+    "pilot-score-Bt-s8000-all-20261201-125145-3c57c1",
+    "pilot-score-Bt-s8000-all-20261201-125731-3c57c1",
+    "pilot-score-Bt-s8000-all-20261201-130312-3c57c1",
+    "pilot-score-Bt-s8000-all-20261201-130843-3c57c1"
+  ]
+}
