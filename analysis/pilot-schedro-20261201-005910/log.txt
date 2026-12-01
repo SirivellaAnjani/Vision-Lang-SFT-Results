@@ -1,0 +1,15 @@
+2026-11-30 19:59:11,402 INFO sched_readouts: ==============================================================================================================================================
+D-220 schedule readouts (descriptive; one seed; 320 V cases, 248 duplicate groups, B=2000, 95% percentile)
+(a) best epoch: A1 cosine e2 (0.9054); A1 constant e2 (0.9193); Bt cosine e2 (0.9071); Bt constant e2 (0.9109)
+(b) A1 cosine - constant best val loss: -0.0139 [-0.0231, -0.0045]; seed gap 0.0049; clearly different
+(c) image effect (no-image - with-image V loss) by epoch:
+    cosine: e0.5:+0.0098 e1:+0.0019 e1.5:+0.0059 e2:+0.0157 e2.5:-0.0262 e3:-0.0116 e3.5:-0.0523 e4:-0.0505 e4.5:-0.0887 e5:-0.0886
+    cosine: slope -0.0241 [-0.0313, -0.0171] per epoch, clear; at best e2: +0.0157, positive (no-image loss higher)
+    constant: e0.5:+0.0101 e1:+0.0055 e1.5:+0.0075 e2:+0.0100 e2.5:-0.0157 e3:+0.0044 e3.5:-0.0291 e4:-0.0380 e4.5:-0.0259 e5:-0.0449
+    constant: slope -0.0126 [-0.0167, -0.0085] per epoch, clear; at best e2: +0.0100, positive (no-image loss higher)
+    case: trend seen under both schedules (one seed)
+(d) A1 - Bt best val loss: cosine -0.0016 [-0.0094, +0.0067]; constant +0.0084 [-0.0018, +0.0187]; not schedule-fragile
+    caveat: under constant, A1 runs at its cosine-chosen LR while Bt runs at its own constant LR, so the LR mismatch alone could move the sign
+epoch picks (gate56 9.4): No sign of schedule sensitivity in the epoch picks (one seed)
+None of these changes the schedule, A1's LR, the checkpoint rule or the headline.
+==============================================================================================================================================

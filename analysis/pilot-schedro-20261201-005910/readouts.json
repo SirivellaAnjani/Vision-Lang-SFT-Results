@@ -1,0 +1,133 @@
+{
+  "check": "d220_schedule_readouts",
+  "analysis_id": "pilot-schedro-20261201-005910",
+  "spec": "research/schedule_choice_gate56.md v1.3.1 \u00a79.3-\u00a79.4 (D-220)",
+  "lr_a1": 0.0002,
+  "lr_bt": 0.0002,
+  "runs": {
+    "A1 cosine": {
+      "train": "pilot-train-A1-s9000-lr2e-4-20261127-090449-4c495f",
+      "f5": "pilot-nll-A1-s9000-V-lr2e-4-20261127-110523-9d4a96",
+      "f5_no_image": "pilot-nll-A1-s9000-V-noimg-lr2e-4-20261201-003956-24d448"
+    },
+    "A1 constant": {
+      "train": "pilot-train-A1-s9000-lr2e-4-const-20261130-214047-d50a48",
+      "f5": "pilot-nll-A1-s9000-V-lr2e-4-const-20261130-234435-24d448",
+      "f5_no_image": "pilot-nll-A1-s9000-V-noimg-lr2e-4-const-20261201-005035-24d448"
+    },
+    "Bt cosine": {
+      "train": "pilot-train-Bt-s9000-lr2e-4-20261126-031354-cdd618",
+      "f5": "pilot-nll-Bt-s9000-V-lr2e-4-20261126-033348-cfe128"
+    },
+    "Bt constant": {
+      "train": "pilot-train-Bt-s9000-lr2e-4-const-20261126-031552-23ce5d",
+      "f5": "pilot-nll-Bt-s9000-V-lr2e-4-const-20261126-033548-cfe128"
+    },
+    "A1 cosine s8000": {
+      "train": "pilot-train-A1-s8000-lr2e-4-20261127-115832-4c495f",
+      "f5": "pilot-nll-A1-s8000-V-lr2e-4-20261127-135911-9d4a96"
+    }
+  },
+  "n_val_cases": 320,
+  "n_groups": 248,
+  "a_best_epoch": {
+    "A1 cosine": {
+      "epoch": 2.0,
+      "loss": 0.9054497551595196
+    },
+    "A1 constant": {
+      "epoch": 2.0,
+      "loss": 0.9193326861652711
+    },
+    "Bt cosine": {
+      "epoch": 2.0,
+      "loss": 0.9070851962419307
+    },
+    "Bt constant": {
+      "epoch": 2.0,
+      "loss": 0.9108937345990685
+    }
+  },
+  "c_image_effect": {
+    "cosine": {
+      "effect_by_epoch": {
+        "0.5": 0.00975372372802319,
+        "1": 0.0019384123975318968,
+        "1.5": 0.005860202515137192,
+        "2": 0.015684386093912983,
+        "2.5": -0.02615235963483209,
+        "3": -0.011635998953339333,
+        "3.5": -0.05226333661746607,
+        "4": -0.050476075007151344,
+        "4.5": -0.088714334334143,
+        "5": -0.08862022392847835
+      },
+      "slope_per_epoch": {
+        "point": -0.024132641831446366,
+        "low": -0.03132122975826649,
+        "high": -0.01709404054164127,
+        "clear": true
+      },
+      "best_epoch": 2.0,
+      "effect_at_best": 0.015684386093912983,
+      "sign_at_best": "positive (no-image loss higher)"
+    },
+    "constant": {
+      "effect_by_epoch": {
+        "0.5": 0.010055163846450998,
+        "1": 0.005452817098546836,
+        "1.5": 0.007453627033960575,
+        "2": 0.010005728168078654,
+        "2.5": -0.015698579935134682,
+        "3": 0.0043671481774647525,
+        "3.5": -0.029055380255988972,
+        "4": -0.03797088277898908,
+        "4.5": -0.025865230460650368,
+        "5": -0.04485838862776803
+      },
+      "slope_per_epoch": {
+        "point": -0.012578041835232767,
+        "low": -0.01671309611216938,
+        "high": -0.008461742621243851,
+        "clear": true
+      },
+      "best_epoch": 2.0,
+      "effect_at_best": 0.010005728168078654,
+      "sign_at_best": "positive (no-image loss higher)"
+    },
+    "case": "trend seen under both schedules (one seed)"
+  },
+  "b_cosine_minus_constant": {
+    "cosine_minus_constant": {
+      "point": -0.013882931005751442,
+      "low": -0.02311595919439417,
+      "high": -0.004458511688620312
+    },
+    "interval_excludes_0": true,
+    "seed_gap": 0.004947828777216667,
+    "seed8000_run": "pilot-train-A1-s8000-lr2e-4-20261127-115832-4c495f",
+    "clearly_different": true,
+    "label": "clearly different"
+  },
+  "d_a1_minus_bt": {
+    "cosine": {
+      "point": -0.0016354410824110932,
+      "low": -0.009404618341456316,
+      "high": 0.006738329045917866
+    },
+    "constant": {
+      "point": 0.008438951566202557,
+      "low": -0.0017657176639809238,
+      "high": 0.01867594085495747
+    },
+    "schedule_fragile": false,
+    "caveat": "under constant, A1 runs at its cosine-chosen LR while Bt runs at its own constant LR, so the LR mismatch alone could move the sign"
+  },
+  "epoch_picks": {
+    "a1_cosine_within_half_epoch_of_bt": true,
+    "a1_constant_within_half_epoch_of_a1_cosine": true,
+    "wording": "No sign of schedule sensitivity in the epoch picks (one seed)"
+  },
+  "n_resamples": 2000,
+  "level": 0.95
+}

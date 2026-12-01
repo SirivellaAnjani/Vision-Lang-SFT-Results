@@ -1,0 +1,9 @@
+[
+  "frozen.split",
+  "lrcheck.compare_ci_level",
+  "lrcheck.compare_resamples",
+  "lrcheck.resample_unit",
+  "paths.server_root",
+  "seeds.bootstrap",
+  "seeds.pilot"
+]

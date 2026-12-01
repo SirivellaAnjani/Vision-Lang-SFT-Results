@@ -1,0 +1,5 @@
+{
+  "bootstrap": [
+    "sched_readouts"
+  ]
+}
