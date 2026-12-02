@@ -1,0 +1,73 @@
+{
+  "derivation": "np.random.default_rng(SeedSequence(seed, spawn_key=(use_index,)))",
+  "run_seed": 4000,
+  "seeds": {
+    "batchcheck": 7008,
+    "bootstrap": 7003,
+    "donor_map": 7001,
+    "main": [
+      1000,
+      2000,
+      3000,
+      4000,
+      5000
+    ],
+    "monitor_subset": 7002,
+    "n5_control": 7007,
+    "permutation": 7004,
+    "pilot": [
+      8000,
+      9000
+    ],
+    "positive_control": 7005,
+    "power_grid": 7006,
+    "reading_set": 7009,
+    "split": 42
+  },
+  "use_index": {
+    "batchcheck": {
+      "shuffle": 0
+    },
+    "bootstrap": {
+      "ceiling_hit_e5_vs_e4": 0,
+      "d023_case_bootstrap": 7,
+      "final_intervals": 2,
+      "lr_check": 3,
+      "p7_monitor": 6,
+      "p8_extras": 8,
+      "s1_case_bootstrap": 1,
+      "sched_readouts": 5,
+      "shadow_check": 4
+    },
+    "donor_map": {
+      "opposite_label": 0,
+      "p2_plumbing": 2,
+      "same_label": 1
+    },
+    "monitor_subset": {
+      "draw": 0
+    },
+    "n5_control": {
+      "draw": 0
+    },
+    "permutation": {
+      "helped_hurt": 1,
+      "mismatched_family": 2,
+      "n5": 3,
+      "sign_flip_confirmatory": 0
+    },
+    "positive_control": {
+      "injection": 0,
+      "read_sample": 1
+    },
+    "power_grid": {
+      "d023_label": 1,
+      "d023_seed_shift": 2,
+      "simulation": 0
+    },
+    "reading_set": {
+      "draws": 0
+    }
+  },
+  "uses_drawn": {}
+}
