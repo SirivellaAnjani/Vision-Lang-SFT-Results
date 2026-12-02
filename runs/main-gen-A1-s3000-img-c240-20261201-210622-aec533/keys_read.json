@@ -1,0 +1,12 @@
+[
+  "data.source.local_dir",
+  "data.source.shard_sha256",
+  "frozen.split",
+  "generation.autocast_bf16",
+  "generation.batch_size",
+  "generation.max_new_tokens",
+  "generation.repetition_penalty",
+  "merger.train",
+  "processor.max_pixels",
+  "processor.min_pixels"
+]
