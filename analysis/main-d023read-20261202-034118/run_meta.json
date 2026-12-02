@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "464cd3022c2a638e8f5904c1a3b2fe601cc269f88f2ab526a93c896edc6a9b3f",
+  "checkpoint": null,
+  "determinism": "seed streams power_grid/d023_label, power_grid/d023_seed_shift, bootstrap/d023_case_bootstrap (D-158, D-231)",
+  "parent_run": null,
+  "pilot": true,
+  "run_id": "main-d023read-20261202-034118",
+  "started": "2026-12-02T03:41:18+00:00",
+  "timestamp_zone": "UTC"
+}

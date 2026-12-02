@@ -1,0 +1,9 @@
+{
+  "bootstrap": [
+    "d023_case_bootstrap"
+  ],
+  "power_grid": [
+    "d023_label",
+    "d023_seed_shift"
+  ]
+}

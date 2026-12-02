@@ -1,0 +1,9 @@
++----------------------------------------------------------------------------------------------------------------------------------------------+
+| D-023 read main-d023read-20261202-034118: BINDING                                                                                            |
+|   rougeL_f1: n 962, SD_case 0.0828, rho 0.65; M not reachable (P10 power 0.599); K not reachable (3.41 x P90 SE 0.0102 vs delta 0.01)        |
+|     report-only: M power at mu=0.25d 0.478, mu=0.5d 0.237; at sigma_s 0.310, at its bound 0.029                                              |
+|   radgraph_partial: n 962, SD_case 0.1052, rho 0.58; M not reachable (P10 power 0.284); K not reachable (3.41 x P90 SE 0.0126 vs delta 0.01) |
+|     report-only: M power at mu=0.25d 0.233, mu=0.5d 0.126; at sigma_s 0.284, at its bound 0.028                                              |
+|   green_sig_count: n 959, SD_case 0.2760, rho 0.74; M REACHABLE (P10 power 0.938); K REACHABLE (3.41 x P90 SE 0.0337 vs delta 0.05)          |
+|     report-only: M power at mu=0.25d 0.829, mu=0.5d 0.493; at sigma_s 0.938, at its bound 0.938                                              |
++----------------------------------------------------------------------------------------------------------------------------------------------+
