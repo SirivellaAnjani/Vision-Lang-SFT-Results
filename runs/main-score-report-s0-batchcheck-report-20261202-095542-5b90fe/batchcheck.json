@@ -1,0 +1,85 @@
+{
+  "B1a": {
+    "parse_failure_rate": {
+      "insig": 0.0,
+      "matched": 0.0,
+      "sig": 0.0
+    }
+  },
+  "B1b": {
+    "identical_text_share": 1.0,
+    "parse_failure_rate": {
+      "insig": 0.0,
+      "matched": 0.0,
+      "sig": 0.0
+    },
+    "per_category_flip_rate": {
+      "a": 0.0,
+      "b": 0.0,
+      "c": 0.0,
+      "d": 0.0,
+      "e": 0.0,
+      "f": 0.0
+    },
+    "sig_flip_distribution": {},
+    "sig_flip_rate": 0.0
+  },
+  "B1c": {
+    "identical_text_share": 1.0,
+    "parse_failure_rate": {
+      "insig": 0.0,
+      "matched": 0.0,
+      "sig": 0.0
+    },
+    "per_category_flip_rate": {
+      "a": 0.0,
+      "b": 0.0,
+      "c": 0.0,
+      "d": 0.0,
+      "e": 0.0,
+      "f": 0.0
+    },
+    "sig_flip_distribution": {},
+    "sig_flip_rate": 0.0
+  },
+  "B8-in": {
+    "identical_text_share": 0.984375,
+    "parse_failure_rate": {
+      "insig": 0.0,
+      "matched": 0.0,
+      "sig": 0.0
+    },
+    "per_category_flip_rate": {
+      "a": 0.0,
+      "b": 0.0,
+      "c": 0.0,
+      "d": 0.0,
+      "e": 0.0,
+      "f": 0.0
+    },
+    "sig_flip_distribution": {},
+    "sig_flip_rate": 0.0
+  },
+  "B8-sh": {
+    "identical_text_share": 0.9859375,
+    "parse_failure_rate": {
+      "insig": 0.0,
+      "matched": 0.0,
+      "sig": 0.0
+    },
+    "per_category_flip_rate": {
+      "a": 0.0,
+      "b": 0.0,
+      "c": 0.0,
+      "d": 0.0,
+      "e": 0.0,
+      "f": 0.0
+    },
+    "sig_flip_distribution": {},
+    "sig_flip_rate": 0.0
+  },
+  "arm_mean_delta": {
+    "B1a": 0.018750000000000044,
+    "B8-in": 0.018750000000000044
+  }
+}

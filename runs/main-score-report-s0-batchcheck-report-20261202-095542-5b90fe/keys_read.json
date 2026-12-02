@@ -1,0 +1,15 @@
+[
+  "paths.server_root",
+  "scoring.green.none_pattern",
+  "scoring.green.num_gpus",
+  "scoring.green.parse_rule",
+  "scoring.judge.rerun_on_parse_failure",
+  "scoring.judge.rerun_scope",
+  "scoring.offline",
+  "scoring.parallel_cards",
+  "scoring.radgraph.entity_f1",
+  "scoring.radgraph.relation_conditional_view",
+  "scoring.radgraph.relation_tuple",
+  "scoring.text.normalize_refs",
+  "scoring.too_short.as_missing"
+]

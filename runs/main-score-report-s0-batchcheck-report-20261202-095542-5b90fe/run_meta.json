@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "5b90fefe05303039856e71feb304e36325c6f75fa763267fee8c1b7f04d63586",
+  "checkpoint": null,
+  "determinism": "scoring: GREEN greedy (do_sample=False), fp16, batch scoring.green.batch_size on one card; identical scored strings share one cached score (D-104, D-172 R5)",
+  "parent_run": "main-score-A1Bt-s0-batchcheck-B1a-20261202-055536-5b90fe,main-score-A1Bt-s0-batchcheck-B1b-20261202-075614-5b90fe,main-score-A1Bt-s0-batchcheck-B1c-20261202-055535-5b90fe,main-score-A1Bt-s0-batchcheck-B8-in-20261202-075617-5b90fe,main-score-A1Bt-s0-batchcheck-B8-sh-20261202-082939-5b90fe",
+  "pilot": false,
+  "run_id": "main-score-report-s0-batchcheck-report-20261202-095542-5b90fe",
+  "started": "2026-12-02T09:55:42+00:00",
+  "timestamp_zone": "UTC"
+}
