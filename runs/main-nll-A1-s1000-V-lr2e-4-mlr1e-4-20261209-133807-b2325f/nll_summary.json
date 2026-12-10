@@ -1,0 +1,20 @@
+{
+  "slice": "V",
+  "n_cases": 320,
+  "autocast_bf16": true,
+  "condition": "real",
+  "arm_own_condition": true,
+  "run_kind": "pre-registered sensitivity (D-055)",
+  "merger_lr": 0.0001,
+  "loss_step0": 2.4643909520347234,
+  "loss_step60": 1.123407824682735,
+  "loss_step120": 0.9892749957837456,
+  "loss_step180": 0.9859636755202456,
+  "loss_step240": 0.9361599614023565,
+  "loss_step300": 0.9577331255235847,
+  "loss_step360": 0.9562643475935177,
+  "loss_step420": 1.1002849396290173,
+  "loss_step480": 1.0911623592836897,
+  "loss_step540": 1.271897097197506,
+  "loss_step600": 1.2713719988559393
+}
