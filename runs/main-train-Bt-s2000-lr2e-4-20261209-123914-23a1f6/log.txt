@@ -1,0 +1,3 @@
+2026-12-09 05:39:14,309 INFO train: MAIN-STAGE run (not pilot): every key it reads is decided; 3 unread non-final key(s) listed in placeholders.md (D-262)
+2026-12-09 05:39:21,308 INFO train: W&B mode: offline (live view: wandb leet /localscratch/anjani.9429481.0/job_root/runs/main-train-Bt-s2000-lr2e-4-20261209-123914-23a1f6/wandb)
+2026-12-09 05:39:23,061 INFO train: [Bt] trainable 29,933,568 (formula 29,933,568); {'steps_per_epoch': 120, 'save_steps': 60, 'max_steps': 600}
