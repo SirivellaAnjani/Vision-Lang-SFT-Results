@@ -1,0 +1,23 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "23a1f67a51b6a3417b20ce823cc1274f4066f83b96f54496c296caca9c918393",
+  "checkpoint": "checkpoint-240",
+  "determinism": "greedy, batch 1 (D-072)",
+  "merger_lr": null,
+  "parent_run": "main-train-Bt-s5000-lr2e-4-20261209-125438-23a1f6",
+  "pilot": false,
+  "run_id": "main-gen-Bt-s5000-noimg-c240-20261209-154749-23a1f6",
+  "run_kind": null,
+  "started": "2026-12-09T15:47:49+00:00",
+  "timestamp_zone": "UTC"
+}
