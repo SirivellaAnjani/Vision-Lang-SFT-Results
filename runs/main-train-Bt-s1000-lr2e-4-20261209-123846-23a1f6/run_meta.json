@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "23a1f67a51b6a3417b20ce823cc1274f4066f83b96f54496c296caca9c918393",
+  "checkpoint": null,
+  "determinism": "set_seed only (D-071)",
+  "parent_run": null,
+  "pilot": false,
+  "run_id": "main-train-Bt-s1000-lr2e-4-20261209-123846-23a1f6",
+  "started": "2026-12-09T12:38:46+00:00",
+  "timestamp_zone": "UTC"
+}
