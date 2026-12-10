@@ -1,0 +1,18 @@
+[
+  "frozen.split",
+  "lrcheck.flags.clip_share",
+  "lrcheck.flags.ma_rise_run",
+  "lrcheck.flags.ma_rise_strict",
+  "lrcheck.flags.ma_window",
+  "lrcheck.flags.ma_window_after_warmup",
+  "lrcheck.flags.spike_max_gap",
+  "lrcheck.flags.spike_min_deviations",
+  "lrcheck.flags.spike_sd",
+  "lrcheck.flags.spike_window",
+  "merger.lr",
+  "optim.lr",
+  "p9_gates.cap_hit_rate",
+  "sched.type",
+  "scoring.parallel_cards",
+  "seeds.main"
+]
