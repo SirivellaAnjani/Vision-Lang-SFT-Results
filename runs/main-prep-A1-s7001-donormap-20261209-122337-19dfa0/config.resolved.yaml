@@ -1,0 +1,2182 @@
+adapter:
+  family:
+    decides: spec
+    needed_by: P3
+    proposed_by: spec
+    source: course spec; considerations B66; plan §8 note item 3
+    status: spec
+    value: lora
+analysis:
+  alpha:
+    decides: user
+    decision: D-145
+    needed_by: final analysis
+    proposed_by: ours
+    source: 'D-145: two-sided, Holm over 3'
+    status: decided
+    value: 0.05
+  final:
+    copy_empty_gap_points:
+      decides: user
+      decision: D-285
+      needed_by: final analysis (F5)
+      proposed_by: ours
+      source: 'D-285 (G-8, D-180 item 4 / P-3): ''sensitive to empty outputs'' if
+        0-token rates differ by strict > 0.02 (2 points) pooled over runs (max_seed
+        co-reported; plan section 11)'
+      status: decided
+      value: 2
+    drop_rate_threshold:
+      decides: user
+      decision: D-285
+      needed_by: final analysis (F5)
+      proposed_by: ours
+      source: 'D-285 (G-8, D-130): co-report available-seed when 1 - n_complete /
+        N_set > 0.02 (strict >, evaluated per tested contrast/direction/subset N_set;
+        plan section 11)'
+      status: decided
+      value: 0.02
+    helped_hurt_epsilon:
+      decides: user
+      decision: D-285
+      needed_by: final analysis (F5)
+      proposed_by: ours
+      source: 'D-285 (D-073 / D-127 item 1): 0.0 across all primaries & secondaries
+        (Main V 0/1,600 -r2 diffs & batchcheck B1b=1.0, B1c=1.0 on 640/640); pre-specified
+        D-146 non-zero epsilon sensitivity grid in plan sections 7.5, 14'
+      status: decided
+      value: 0.0
+    ir_candidates:
+      decides: user
+      decision: D-285
+      needed_by: image-reliance readouts (F5)
+      proposed_by: ours
+      source: 'D-285 (D-255 P-4 cutoff; plan sections 7.7, 7.9, 7.11): locked at 50
+        / 30 after Pre-F6 closure with Main V zero donor passes'
+      status: decided
+      value:
+        effusion_min_positives: 30
+        shared_head_min_per_group: 50
+    missing_gap_points:
+      decides: user
+      decision: D-285
+      needed_by: final analysis (F5)
+      proposed_by: ours
+      source: 'D-285 (G-8, D-080 item 3 / D-130 / P-3): ''sensitive to missingness''
+        if missing rates differ by strict > 0.02 (2 points) pooled over runs (max_seed
+        co-reported; single seed > 0.02 prose flag; plan section 11)'
+      status: decided
+      value: 2
+    reading_set:
+      decides: user
+      needed_by: reading set (F4)
+      proposed_by: ours
+      source: D-165 item 10 (research/reading_set_choice.md R4, R5, R7); D-285 recommends
+        (480, 200) pending 30 s morning /data Main V cost(L) <= 5 h dry run before
+        F6 (plan section 15; G-16, F4)
+      status: candidate
+      value:
+        budget_min: 480
+        floor_min: 200
+        minutes_per_case:
+          CG: 2.5
+          CR: 2.5
+          O: 2
+          X: 2
+        mismatch_bins:
+          high: 70
+          low: 30
+        pair_minutes: 2
+        replication: 0.25
+        shares:
+          CG: 0.4
+          CR: 0.2
+          O: 0.2
+          X: 0.2
+    worst_case_quantile:
+      decides: user
+      decision: D-279
+      needed_by: final analysis (F5 / G-32)
+      proposed_by: ours
+      source: 'D-279 (G-32 option O3+s; amends D-080 item 2 and D-256 P-3 / G-8):
+        fixes imputation level at 95th percentile per seed of scored outputs of that
+        condition over contrast''s test cases before dropping (plan sections 7.2,
+        11)'
+      status: decided
+      value: 0.95
+  margins:
+    grid:
+      decides: user
+      decision: D-146
+      needed_by: final analysis
+      proposed_by: ours
+      source: D-146; research/p8_contrast_and_margins_choice.md YAML
+      status: decided
+      value:
+        green_sig_count:
+        - 0.02
+        - 0.05
+        - 0.1
+        radgraph_partial:
+        - 0.0025
+        - 0.005
+        - 0.01
+        - 0.02
+        rougeL_f1:
+        - 0.0025
+        - 0.005
+        - 0.01
+        - 0.02
+    primary:
+      decides: user
+      decision: D-146
+      needed_by: before P2's swap check
+      proposed_by: ours
+      source: D-146
+      status: decided
+      value:
+        green_sig_count: 0.05
+        radgraph_partial: 0.01
+        rougeL_f1: 0.01
+    secondary_reference:
+      decides: user
+      decision: D-146
+      needed_by: final analysis
+      proposed_by: ours
+      source: D-146; research/p8_contrast_and_margins_choice.md YAML; D-172 R4(a)
+        removed radgraph_entity_f1 (entity F1 is radgraph_simple, reported once; no
+        separate entity-F1 column)
+      status: decided
+      value:
+        green_score: 0.02
+        green_total_count: 0.05
+        radgraph_complete: 0.01
+        radgraph_relation_f1: 0.01
+        radgraph_simple: 0.01
+    strict_tier:
+      decides: user
+      decision: D-146
+      needed_by: before P2's swap check
+      proposed_by: ours
+      source: 'D-146: reported with equal prominence'
+      status: decided
+      value:
+        green_sig_count: 0.02
+        radgraph_partial: 0.0025
+        rougeL_f1: 0.0025
+  positive_control:
+    decides: user
+    decision: D-147
+    needed_by: before P2's swap check
+    proposed_by: ours
+    source: 'D-147 (rate = 2 x delta_count); D-198 fill order: false_positive = the
+      specific tier first, then FN, laterality, and the generic normal-statement tier
+      last (positive_control.TYPES)'
+    status: decided
+    value:
+      fill_order:
+      - false_positive
+      - false_negative
+      - laterality_swap
+      - false_positive_generic
+      mix:
+      - laterality_swap
+      - false_positive
+      - false_negative
+      rate: 0.1
+      rule: lower_bound_of_holm_step_interval_ge_delta
+  positive_control_lexicon:
+    decides: user
+    decision: D-212
+    needed_by: before P2's swap check
+    proposed_by: ours
+    source: D-197 (lexicon + string rules), D-212 (v2.2 fixes); research/d147_lexicon_choice.md
+      §5 binding, research/tables/pc_lexicon-v1.draft.yaml v2.2 copied unchanged;
+      SHA-256 pinned (§5 item 16)
+    status: decided
+    value:
+      path: configs/pc_lexicon-v1.yaml
+      sha256: 24a86edfda2331fa4a426ff3bba68426d9d3bd613249f1a809694480fecce035
+  primary_contrast:
+    decides: user
+    decision: D-145
+    needed_by: P8
+    proposed_by: ours
+    source: D-145; secondary family type ii (D-135)
+    status: decided
+    value: type_i_within_model
+  tost_family:
+    decides: user
+    decision: D-145
+    needed_by: final analysis
+    proposed_by: ours
+    source: D-145
+    status: decided
+    value: holm_3_levels_0.967_0.95_0.90_order_by_max_p
+arm:
+  input_conditions:
+    decides: user
+    decision: D-151
+    needed_by: every run
+    proposed_by: ours
+    source: D-151; trained with its image; evaluated also without it (type i, D-145)
+    status: decided
+    value:
+    - real
+  label:
+    decides: user
+    decision: D-151
+    needed_by: every run
+    proposed_by: ours
+    source: D-151 (arm design A1+Bt)
+    status: decided
+    value: A1
+ceiling_hit:
+  ci_level:
+    decides: user
+    decision: D-111
+    needed_by: P7
+    proposed_by: ours
+    source: D-111
+    status: decided
+    value: 0.95
+  comparator_epoch:
+    decides: user
+    decision: D-111
+    needed_by: P7
+    proposed_by: ours
+    source: D-111
+    status: decided
+    value: final_minus_1
+  resample_unit:
+    decides: user
+    decision: D-111
+    needed_by: P7
+    proposed_by: ours
+    source: D-111 item 3b; D-163 item 4 (group interval report-only)
+    status: decided
+    value: case
+  resamples:
+    decides: user
+    decision: D-111
+    needed_by: P7
+    proposed_by: ours
+    source: D-111
+    status: decided
+    value: 2000
+copy:
+  calibration_cohort:
+    decides: user
+    decision: D-174
+    needed_by: P0
+    proposed_by: ours
+    source: D-174 §4.11 (report only)
+    status: decided
+    value: trienes_filter
+  calibration_targets:
+    decides: user
+    decision: D-040
+    needed_by: P0
+    proposed_by: ours
+    source: D-040 (Trienes et al.)
+    status: decided
+    value:
+      novel_1: 59.8
+      novel_2: 86.8
+  headline:
+    decides: user
+    decision: D-040
+    needed_by: P6
+    proposed_by: ours
+    source: D-040
+    status: decided
+    value: types
+  ngram_n:
+    decides: user
+    decision: D-040
+    needed_by: P6
+    proposed_by: ours
+    source: D-040
+    status: decided
+    value:
+    - 1
+    - 2
+  punkt_dir: models/nltk-punkt_tab-4f15a3d8
+  short_output:
+    decides: user
+    decision: D-040
+    needed_by: P6
+    proposed_by: ours
+    source: D-040
+    status: decided
+    value: nan
+  xxxx:
+    decides: user
+    decision: D-174
+    needed_by: P6
+    proposed_by: ours
+    source: D-040; D-174 §4.6
+    status: decided
+    value: removed_by_d091_strip_before_tokenising
+data:
+  cohort:
+    expected_frontal: 3193
+    expected_pairs: 3331
+    require:
+      decides: user
+      decision: D-182
+      needed_by: P0
+      proposed_by: ours
+      source: 'D-182 item 1 (P0 cohort accepted as shown: 3,851 -> 3,331 -> 3,193);
+        register #5; research/01_dataset.md §3'
+      status: decided
+      value:
+      - findings
+      - impression
+      - img_frontal
+  decode:
+    exclude_on:
+      decides: user
+      decision: D-101
+      needed_by: P0
+      proposed_by: ours
+      source: D-101 item 1
+      status: decided
+      value:
+      - UnidentifiedImageError
+      - OSError
+      - FileNotFoundError
+  dedup:
+    big_group_share:
+      decides: user
+      decision: D-118
+      needed_by: P0
+      proposed_by: ours
+      source: D-118
+      status: decided
+      value: 0.01
+    group_by:
+      decides: user
+      decision: D-037
+      needed_by: P0
+      proposed_by: ours
+      source: D-037
+      status: decided
+      value: findings_key_or_any_image_hash
+    placement_log_min_size:
+      decides: user
+      decision: D-118
+      needed_by: P0
+      proposed_by: ours
+      source: D-118 item 1
+      status: decided
+      value: 10
+    stop_component_share:
+      decides: user
+      decision: D-118
+      needed_by: P0
+      proposed_by: ours
+      source: D-118 item 5
+      status: decided
+      value: 0.05
+    text_key:
+      decides: user
+      decision: D-174
+      needed_by: P0
+      proposed_by: ours
+      source: D-174 §4.8
+      status: decided
+      value: non_word_to_space_lower_collapse
+  label:
+    case_insensitive:
+      decides: user
+      decision: D-174
+      needed_by: P0
+      proposed_by: ours
+      source: D-174 §4.1
+      status: decided
+      value: true
+    max_words:
+      decides: user
+      decision: D-174
+      needed_by: P0
+      proposed_by: ours
+      source: D-174 §4.1
+      status: decided
+      value: 12
+    normal_regex:
+      decides: user
+      decision: D-174
+      needed_by: P0
+      proposed_by: ours
+      source: D-039, D-102; D-174 §4.1
+      status: decided
+      value: \b(no acute|normal chest|no active|negative for acute|no evidence of
+        active)\b
+    secondary:
+      decides: user
+      decision: D-102
+      needed_by: final analysis
+      proposed_by: ours
+      source: D-102
+      status: decided
+      value: mesh_3_level_plus_unknown
+  source:
+    expected_rows:
+      decides: user
+      decision: D-143
+      needed_by: P0
+      proposed_by: ours
+      source: plan §5.1 v6.3 box (P-3)
+      status: decided
+      value: 3851
+    hf_repo:
+      decides: user
+      decision: D-143
+      needed_by: P0
+      proposed_by: ours
+      source: D-143 P-1
+      status: decided
+      value: ykumards/open-i
+    local_dir:
+      decides: user
+      decision: D-143
+      needed_by: P0
+      proposed_by: ours
+      source: D-143; D-144 (under paths.server_root)
+      status: decided
+      value: data/open-i-790f3151
+    revision:
+      decides: user
+      decision: D-143
+      needed_by: P0
+      proposed_by: ours
+      source: D-143; research/dataset_access_and_server_route.md l.130
+      status: decided
+      value: 790f3151f867653cd90371e28cbca2f131dea8f2
+    shard_sha256:
+      decides: user
+      decision: D-143
+      needed_by: P0
+      proposed_by: ours
+      source: D-143; research/dataset_access_and_server_route.md l.135-139
+      status: decided
+      value:
+        data/train-00000-of-00005-c80629f6027d8eb1.parquet: 00da6229396742114bdb6ce6ab7a607594342ebe130a3edd36507a9b23ac3c70
+        data/train-00001-of-00005-07e6c158a3f56170.parquet: 915f83e44198134bad2a3dde8925a2a1a4485453ca9aebfb88040b4920c031f7
+        data/train-00002-of-00005-653f05c8b15c22c6.parquet: 8bd7b8316a0a92dcfa9cbf25a6440b3ddacd51b43d90ef786a3a6a78675a23fe
+        data/train-00003-of-00005-1d66a487a8489b7f.parquet: 8e85861666ce434ae2f874e2d193aae671746d5f5e69363c487ec087408e9380
+        data/train-00004-of-00005-208b7d689f1c7b70.parquet: 86ffa191e612e3c7b250f9ce2e15e5f0d0d32d34dbef85822ad549c1606ebf7b
+  views:
+    decides: user
+    decision: D-251
+    needed_by: P0
+    proposed_by: ours
+    source: 'D-251 (research/views_choice.md v2.2); register #6; lateral view = ablation
+      A27 (D-252)'
+    status: decided
+    value: frontal_only
+  xxxx:
+    policy:
+      decides: user
+      decision: D-090
+      needed_by: P0
+      proposed_by: ours
+      source: D-090
+      status: decided
+      value: keep
+donors:
+  cap:
+    decides: user
+    decision: D-039
+    needed_by: main test donor maps
+    proposed_by: ours
+    source: D-039 (expected 2; reported if 3)
+    status: decided
+    value: ceil_recipients_over_donors
+  max_tries: 1000
+  passes:
+    decides: user
+    decision: D-039
+    needed_by: main test donor maps
+    proposed_by: ours
+    source: D-039 (dealt; derangement)
+    status: decided
+    value:
+    - opposite_label
+    - same_label
+  pool:
+    decides: user
+    decision: D-039
+    needed_by: main test donor maps
+    proposed_by: ours
+    source: D-039; test set per split.final_scheme
+    status: decided
+    value: frozen_test_set
+  soft_rules:
+    decides: user
+    decision: D-039
+    needed_by: main test donor maps
+    proposed_by: ours
+    source: D-039, D-105
+    status: decided
+    value:
+    - same_dup_group
+    - near_dup_candidate
+eval:
+  subsets:
+    decides: user
+    decision: D-117
+    needed_by: main test pass
+    proposed_by: ours
+    source: plan §5 v5 box (D-117)
+    status: decided
+    value: []
+frozen:
+  medoid:
+    decides: user
+    decision: D-185
+    needed_by: P8 (pilot medoid pass)
+    proposed_by: ours
+    source: D-185; pick run pilot-prep-all-s42-medoid-pick-20261125-063317-45ef92
+      (medoid uid 3347); sha256 of medoid-v1/SHA256SUMS
+    status: decided
+    value:
+      name: medoid
+      sha256: 94f5841d7bfeb6f722cee6ed526564b389f5513065fd9f4c5366dde4dd1d273e
+      version: 1
+  monitor_ids:
+    decides: user
+    decision: D-182
+    needed_by: P3
+    proposed_by: ours
+    source: D-113; P0b run pilot-p0b-all-s42-split-20261123-160847-7d30d9; sha256
+      of monitor_ids-v1/SHA256SUMS
+    status: decided
+    value:
+      name: monitor_ids
+      sha256: 8506888b8b4818a238397c3472c66c84340c5a2d42a86e6b96f236f73498bf3f
+      version: 1
+  split:
+    decides: user
+    decision: D-182
+    needed_by: every run after P0
+    proposed_by: ours
+    source: D-089, D-144; P0b run pilot-p0b-all-s42-split-20261123-160847-7d30d9;
+      sha256 of split-v1/SHA256SUMS
+    status: decided
+    value:
+      name: split
+      sha256: b2c7d8d26f43f53b303e2b3703ce043d7c538f47f4c37ea967b2999911459afd
+      version: 1
+generation:
+  autocast_bf16:
+    decides: user
+    decision: D-187
+    needed_by: P1
+    proposed_by: Claude
+    source: D-187; research/generation_autocast_choice.md (every generation pass and
+      F5 under bf16 autocast, as training and eval_loss)
+    status: decided
+    value: true
+  batch_size:
+    decides: user
+    decision: D-072
+    needed_by: P1
+    proposed_by: ours
+    source: D-072
+    status: decided
+    value: 1
+  max_new_tokens:
+    decides: user
+    decision: D-271
+    needed_by: P1
+    proposed_by: ours
+    source: 'D-271 (research/main_gen_max_new_tokens.md v1.1): 128 unchanged from
+      the pilot; D-093''s cap-hit rule re-read on the main run''s V passes in each
+      arm''s trained condition before any V score (raise to 256 for every arm only
+      for legitimately long Impressions); image-withheld cap hits counted as malformed
+      (D-240)'
+    status: decided
+    value: 128
+  repetition_penalty:
+    decides: user
+    decision: D-086
+    needed_by: P1
+    proposed_by: ours
+    source: 'D-086: passed as a keyword'
+    status: decided
+    value: 1.0
+lora:
+  alpha:
+    decides: user
+    decision: D-063
+    needed_by: P3
+    proposed_by: ours
+    source: D-063
+    status: decided
+    value: 32
+  bias:
+    decides: user
+    decision: D-262
+    needed_by: P3
+    proposed_by: ours
+    source: D-262 (main-run transcription, no value change); guide §3 row 19 (framework
+      default, stated); plan l.913-935 asserts it
+    status: decided
+    value: none
+  dropout:
+    decides: user
+    decision: D-033
+    needed_by: P3
+    proposed_by: ours
+    source: D-033 (0.1 is ablation A1)
+    status: decided
+    value: 0.05
+  r:
+    decides: user
+    decision: D-063
+    needed_by: P3
+    proposed_by: ours
+    source: D-063
+    status: decided
+    value: 16
+  target_regex:
+    decides: user
+    decision: D-063
+    needed_by: P3
+    proposed_by: ours
+    source: 'D-063: the 7 LM linears, LM-only pattern (S-run regex; 29,933,568 trainable)'
+    status: decided
+    value: ^model\.language_model\.layers\.\d+\.(self_attn\.[qkvo]_proj|mlp\.(gate|up|down)_proj)$
+  use_dora:
+    decides: user
+    decision: D-051
+    needed_by: P3
+    proposed_by: ours
+    source: D-035, D-051
+    status: decided
+    value: false
+lrcheck:
+  ceiling_hit_deadline:
+    decides: user
+    decision: D-115
+    needed_by: P7
+    proposed_by: ours
+    source: UNUSED since D-218 (D-111 items 4-6 retired; kept for the record). D-115
+    status: decided
+    value: '2026-12-18'
+  compare_ci_level:
+    decides: user
+    decision: D-057
+    needed_by: P7
+    proposed_by: ours
+    source: guide §4 item 5, by reference (D-057; D-163 item 1)
+    status: decided
+    value: 0.95
+  compare_resamples:
+    decides: user
+    decision: D-057
+    needed_by: P7
+    proposed_by: ours
+    source: guide §4 item 5, by reference (D-057; D-163 item 1)
+    status: decided
+    value: 2000
+  deadline_instant:
+    decides: user
+    decision: D-158
+    needed_by: P7
+    proposed_by: Claude
+    source: UNUSED since D-218 (D-111 items 4-6 retired; kept for the record). D-158
+      (amends D-115's clock note)
+    status: decided
+    value: '2026-12-18T23:59:59-05:00'
+  default_lr:
+    decides: user
+    decision: D-057
+    needed_by: P7
+    proposed_by: ours
+    source: D-057
+    status: decided
+    value: 0.0001
+  edge_propagation:
+    decides: user
+    decision: D-208
+    needed_by: P7
+    proposed_by: ours
+    source: D-208 (Ask 2 A10); vlsft.p7 --edge VALUE:LABEL, edge rule held until FINAL
+      with the seed leg
+    status: decided
+    value: r1_both_bt_schedules_frozen_verdict_wait_final_seedleg
+  edge_value_loses:
+    decides: user
+    decision: D-203
+    needed_by: P7
+    proposed_by: ours
+    source: D-203 (Ask 2 A3)
+    status: decided
+    value: keep_original_grid_choice
+  edge_values:
+    decides: user
+    decision: D-057
+    needed_by: P7
+    proposed_by: ours
+    source: guide §4 item 7, by reference (D-057; D-163 item 1)
+    status: decided
+    value:
+      above: 0.0004
+      below: 2.5e-05
+  flags:
+    clip_share:
+      decides: user
+      decision: D-067
+      needed_by: P7
+      proposed_by: ours
+      source: 'D-067: more than 50% of logged steps with pre-clip grad norm above
+        optim.max_grad_norm (Tuning Playbook); report-only'
+      status: decided
+      value: 0.5
+    ma_rise_run:
+      decides: user
+      decision: D-067
+      needed_by: P7
+      proposed_by: ours
+      source: 'D-067: rising for 20 logged steps in a row, after warm-up'
+      status: decided
+      value: 20
+    ma_rise_strict:
+      decides: user
+      decision: D-206
+      needed_by: P7
+      proposed_by: Claude
+      source: 'D-206 (Ask 2 A8): a tie is not a rise; compared exactly as loss[i]
+        > loss[i - ma_window] (tie fix)'
+      status: decided
+      value: true
+    ma_window:
+      decides: user
+      decision: D-067
+      needed_by: P7
+      proposed_by: ours
+      source: 'D-067: the 20-step moving average of the training loss'
+      status: decided
+      value: 20
+    ma_window_after_warmup:
+      decides: user
+      decision: D-206
+      needed_by: P7
+      proposed_by: Claude
+      source: 'D-206 (Ask 2 A8): the averaging window holds post-warm-up steps only'
+      status: decided
+      value: true
+    spike_max_gap:
+      decides: user
+      decision: D-207
+      needed_by: P7
+      proposed_by: Claude
+      source: 'D-207: deviations at most 9 steps apart chain into one cluster (both
+        inside a 10-step interval)'
+      status: decided
+      value: 9
+    spike_min_deviations:
+      decides: user
+      decision: D-207
+      needed_by: P7
+      proposed_by: Claude
+      source: 'D-207: a spike event needs >= 2 deviations (Wortsman et al. 2023 App.
+        D ''multiple deviations in an interval of 10''); report-only'
+      status: decided
+      value: 2
+    spike_sd:
+      decides: user
+      decision: D-067
+      needed_by: P7
+      proposed_by: ours
+      source: 'D-067; Wortsman et al. 2023 App. D (arXiv 2304.13013): loss above running
+        mean + 3.2 running SD; report-only'
+      status: decided
+      value: 3.2
+    spike_window:
+      decides: user
+      decision: D-207
+      needed_by: P7
+      proposed_by: Claude
+      source: 'D-207 (Ask 2 A9): running mean/SD over the previous 50 post-warm-up
+        losses; report-only'
+      status: decided
+      value: 50
+  grid:
+    decides: user
+    decision: D-057
+    needed_by: P7
+    proposed_by: ours
+    source: D-057; guide §4 (M2 spec §3)
+    status: decided
+    value:
+    - 5.0e-05
+    - 0.0001
+    - 0.0002
+  no_learning_epoch:
+    decides: user
+    decision: D-067
+    needed_by: P7
+    proposed_by: ours
+    source: D-067
+    status: decided
+    value: 1
+  non_gpu_allowance_days:
+    decides: user
+    decision: D-115
+    needed_by: P7
+    proposed_by: ours
+    source: UNUSED since D-218 (D-111 items 4-6 retired; kept for the record). D-115
+    status: decided
+    value: 3
+  resample_unit:
+    decides: user
+    decision: D-163
+    needed_by: P7
+    proposed_by: ours
+    source: D-163 item 3 (amends guide §4 item 5); case interval report-only
+    status: decided
+    value: duplicate_group
+  seed_gap_definition:
+    decides: user
+    decision: D-205
+    needed_by: P7
+    proposed_by: ours
+    source: D-205 (Ask 2 A7); computed by vlsft.p7 --with-seed-gap
+    status: decided
+    value: d087_best_vs_best_frozen_pairs_s8000_veto_once
+  single_survivor:
+    decides: user
+    decision: D-202
+    needed_by: P7
+    proposed_by: ours
+    source: D-202 (Ask 2 A2)
+    status: decided
+    value: take_no_extend
+  step_down_extended_grid:
+    decides: user
+    decision: D-204
+    needed_by: P7
+    proposed_by: ours
+    source: D-204 (Ask 2 A6)
+    status: decided
+    value: skip_vetoed_cap2_then_g4a
+  step_down_flag:
+    decides: user
+    decision: D-098
+    needed_by: P7
+    proposed_by: ours
+    source: 'D-098 (as written only moves a flagged default 1e-4: M2 spec §4.3)'
+    status: decided
+    value: rising_ma
+  step_down_max:
+    decides: user
+    decision: D-098
+    needed_by: P7
+    proposed_by: ours
+    source: D-098
+    status: decided
+    value: 2
+  step_down_no_unflagged_lower:
+    decides: user
+    decision: D-204
+    needed_by: P7
+    proposed_by: ours
+    source: D-204 (Ask 2 A4, rule T)
+    status: decided
+    value: original_if_rule6_choice_else_lowest_reached
+  vetoed_default:
+    decides: user
+    decision: D-201
+    needed_by: P7
+    proposed_by: ours
+    source: D-201 (Ask 2 A1; research/ask2_lr_rules_report.md)
+    status: decided
+    value: nan_next_lower_nolearn_both_sides_stop_else_argmin_tie_lower
+medoid:
+  look_file:
+    decides: user
+    decision: D-185
+    needed_by: medoid pick (before P8)
+    proposed_by: ours
+    source: 'D-185 item 5; the user''s look at rank run pilot-prep-all-s42-medoid-rank-20261123-195858-afdec5,
+      2026-11-23: ''all are frontal'' (all 20 shown)'
+    status: decided
+    value: configs/medoid_look-v1.csv
+  method:
+    decides: user
+    decision: D-185
+    needed_by: P8 (pilot medoid pass)
+    proposed_by: ours
+    source: D-185; research/m1_medoid_selection_choice.md §v3.1.5 (centre R, candidates
+      V)
+    status: decided
+    value: hybrid_ncc_v1
+merger:
+  lr:
+    decides: user
+    decision: D-055
+    needed_by: P3
+    proposed_by: ours
+    source: D-055 (1e-4 is the one pre-registered sensitivity run)
+    status: decided
+    value: 1.0e-05
+  train:
+    decides: user
+    decision: D-055
+    needed_by: P3
+    proposed_by: ours
+    source: 'D-045, D-055: merger trained in fp32, own optimizer group'
+    status: decided
+    value: true
+monitor:
+  n_cases:
+    decides: user
+    decision: D-113
+    needed_by: P3
+    proposed_by: ours
+    source: 'D-113: stratified normal/abnormal, proportional (about 42/22)'
+    status: decided
+    value: 64
+near_dup:
+  alarm_share:
+    decides: user
+    decision: D-105
+    needed_by: P0
+    proposed_by: ours
+    source: D-105 (a judgement value, not researched)
+    status: decided
+    value: 0.05
+  donor_rule_reads:
+    decides: user
+    decision: D-174
+    needed_by: main test donor maps
+    proposed_by: ours
+    source: D-174 §4.10
+    status: decided
+    value: candidate_list_whatever_verdict
+  handlook_extra_top:
+    decides: user
+    decision: D-105
+    needed_by: P0
+    proposed_by: ours
+    source: D-105 item 5
+    status: decided
+    value: 20
+  ncc_threshold:
+    decides: user
+    decision: D-105
+    needed_by: P0
+    proposed_by: ours
+    source: D-105
+    status: decided
+    value: 0.98
+  phash_max_hamming:
+    decides: user
+    decision: D-105
+    needed_by: P0
+    proposed_by: ours
+    source: D-105 (report only)
+    status: decided
+    value: 4
+  resize:
+    decides: user
+    decision: D-174
+    needed_by: P0
+    proposed_by: ours
+    source: D-174 §4.9
+    status: decided
+    value: convert_L_then_box_squash
+  size:
+    decides: user
+    decision: D-105
+    needed_by: P0
+    proposed_by: ours
+    source: D-105
+    status: decided
+    value: 64
+  verdicts_file: configs/near_duplicate_verdicts-v1.csv
+optim:
+  lr:
+    decides: P7
+    decision: D-262
+    needed_by: main run
+    proposed_by: ours
+    source: 'D-262: P7 FINAL under cosine (results/analysis/pilot-p7a1cos-20261128-162941/p7_result.json
+      chosen_lr 0.0002, final); D-057 per-arm LoRA LR'
+    status: decided
+    value: 0.0002
+  max_grad_norm:
+    decides: user
+    decision: D-213
+    needed_by: P3
+    proposed_by: ours
+    source: 'D-213 item 1: 1.0, one global norm over all trainable parameters (LoRA
+      + merger), for A1''s LR check, Bt re-checks and the main runs (register #36);
+      guide §3 row 12'
+    status: decided
+    value: 1.0
+  name:
+    decides: user
+    decision: D-262
+    needed_by: P3
+    proposed_by: Claude
+    source: D-262 (main-run transcription, no value change); D-074 says set optim
+      explicitly; this is transformers 4.57.6's default at torch >= 2.8 (D-074 consequences)
+    status: decided
+    value: adamw_torch_fused
+  weight_decay:
+    decides: user
+    decision: D-042
+    needed_by: P3
+    proposed_by: ours
+    source: D-042 D2; set in every optimizer group (AdamW group default 1e-2)
+    status: decided
+    value: 0.0
+p9_gates:
+  cap_hit_rate:
+    decides: user
+    decision: D-093
+    needed_by: P9 (read at P8)
+    proposed_by: ours
+    source: 'D-093 cap-hit row: more than 1% of outputs at max_new_tokens -> inspect
+      each hit first'
+    status: decided
+    value: 0.01
+  s4_points:
+    decides: user
+    decision: D-068
+    needed_by: P9 (read at P8)
+    proposed_by: ours
+    source: 'D-068 (our judgement); D-113: read on the 64 monitor cases and on V,
+      either > 15 points -> bug hunt'
+    status: decided
+    value: 15
+passes:
+  flip_probe:
+    decides: user
+    decision: D-109
+    needed_by: P6
+    proposed_by: ours
+    source: plan §5 v5 box (D-109)
+    status: decided
+    value: false
+  medoid:
+    decides: user
+    decision: D-149
+    needed_by: P8
+    proposed_by: ours
+    source: 'plan v6.7 box (D-149: defaults on for the image arm)'
+    status: decided
+    value: true
+  zero_shot:
+    decides: user
+    decision: D-015
+    needed_by: P8
+    proposed_by: ours
+    source: plan v6.7 box (D-015)
+    status: decided
+    value: false
+paths:
+  server_root:
+    decides: user
+    decision: D-144
+    needed_by: every run
+    proposed_by: Claude
+    source: D-144; code/CLAUDE.md
+    status: decided
+    value: /data/DLproject
+processor:
+  image_processor_class:
+    decides: user
+    decision: D-084
+    needed_by: P1
+    proposed_by: ours
+    source: D-084 (slow)
+    status: decided
+    value: Qwen2VLImageProcessor
+  max_pixels:
+    decides: user
+    decision: D-083
+    needed_by: P1
+    proposed_by: ours
+    source: D-083 (512*28*28)
+    status: decided
+    value: 401408
+  min_pixels:
+    decides: user
+    decision: D-083
+    needed_by: P1
+    proposed_by: ours
+    source: D-083
+    status: decided
+    value: 3136
+  tokenizer_class:
+    decides: user
+    decision: D-084
+    needed_by: P1
+    proposed_by: ours
+    source: D-084
+    status: decided
+    value: Qwen2TokenizerFast
+prompt:
+  image_only_user_text:
+    decides: user
+    needed_by: P2
+    proposed_by: ours
+    source: D-081 as amended by D-116; P2 plumbing only (D-168); TA Q2
+    status: candidate
+    value: 'impression:'
+  include_indication:
+    decides: user
+    decision: D-041
+    needed_by: P1
+    proposed_by: ours
+    source: D-041
+    status: decided
+    value: false
+  input_normaliser:
+    decides: user
+    decision: D-104
+    needed_by: P1
+    proposed_by: ours
+    source: D-104 item 1
+    status: decided
+    value: whitespace_only
+  system_override:
+    decides: user
+    decision: D-120
+    needed_by: N7 pass
+    proposed_by: ours
+    source: plan §5 v5 box (D-120)
+    status: decided
+    value: null
+  system_text:
+    decides: user
+    decision: D-116
+    needed_by: P1
+    proposed_by: ours
+    source: D-116 (Van Veen et al. 2024, clin-summ @16648c7)
+    status: decided
+    value: you are a knowledgeable medical professional. summarize the radiology report
+      findings into an impression with minimal text
+  target_rendered:
+    decides: user
+    decision: D-162
+    needed_by: P3
+    proposed_by: ours
+    source: D-162 (checked, not built)
+    status: decided
+    value: '<impression><|im_end|>
+
+      '
+  user_template:
+    decides: user
+    decision: D-116
+    needed_by: P1
+    proposed_by: ours
+    source: D-116
+    status: decided
+    value: 'finding: {findings}
+
+      impression:'
+run:
+  stage:
+    decides: user
+    decision: D-052
+    needed_by: every run
+    proposed_by: ours
+    source: D-052; considerations A26; set by --stage at launch
+    status: decided
+    value: pilot
+runtime:
+  hf_hub_offline:
+    decides: user
+    decision: D-143
+    needed_by: every run
+    proposed_by: ours
+    source: D-143 P-4; considerations B3
+    status: decided
+    value: true
+sched:
+  type:
+    decides: user
+    decision: D-032
+    needed_by: P3
+    proposed_by: ours
+    source: 'D-032: cosine primary; constant_with_warmup in the pre-registered schedule
+      test'
+    status: decided
+    value: cosine
+  warmup_steps:
+    decides: user
+    decision: D-064
+    needed_by: P3
+    proposed_by: ours
+    source: 'D-064: 25 absolute updates, every run and both groups'
+    status: decided
+    value: 25
+scoring:
+  cache:
+    key:
+      decides: user
+      decision: D-172
+      needed_by: P2
+      proposed_by: ours
+      source: D-172 R5 (amends D-104)
+      status: decided
+      value: scored_strings
+  device: cuda:0
+  forms:
+    decides: user
+    decision: D-091
+    needed_by: P2
+    proposed_by: ours
+    source: D-091 items 1-2
+    status: decided
+    value:
+      forms:
+      - stripped
+      - raw
+      primary: stripped
+  green:
+    batch_size:
+      decides: Claude (rule 19)
+      decision: D-172
+      needed_by: P2
+      proposed_by: Claude
+      source: M5 spec §5 C1 (Tier 1 coding, checked); D-172 consequences
+      status: decided
+      value: 1
+    fallback_trigger_hours:
+      decides: user
+      decision: D-283
+      needed_by: after P2 timing
+      proposed_by: ours
+      source: 'D-283; M5 spec §5 C1: locks 48 h to unblock Main V (~5-12 h on 1 card),
+        with binding user pause before F6 / Main T (projected 53.6-149.6 h on 1 card)
+        once Main V measures 5-seed cache-hit rate'
+      status: decided
+      value: 48
+    model_dir:
+      decides: user
+      decision: D-172
+      needed_by: P2
+      proposed_by: ours
+      source: D-172 R2; downloaded and sha-verified 2026-11-23 (planning/m5_server_commands.md)
+      status: decided
+      value: models/GREEN-RadLlama2-7b-832389d5
+    near_cap_margin:
+      decides: user
+      decision: D-283
+      needed_by: P2
+      proposed_by: ours
+      source: D-283 (Rule 19); M5 spec §3.3 descriptive guard only (P2 judge_near_cap_rate
+        = 0.0 across all 21 jobs)
+      status: decided
+      value: 8
+    none_pattern:
+      decides: user
+      decision: D-283
+      needed_by: P2
+      proposed_by: ours
+      source: D-283; M5 spec §3.3 rule 2; case-insensitive; anchors $ only on standalone
+        None.? (preserves valid v1 No...errors sentences); checked against P2 judge
+        texts
+      status: decided
+      value:
+        errors: ^\s*(?:None\.?\s*$|No\b[^\n]*\berrors?\b)
+        matched: ^\s*(?:None\.?\s*$|No\b[^\n]*\bfindings?\b)
+    num_gpus: 1
+    parse_rule:
+      decides: user
+      decision: D-283
+      needed_by: P2
+      proposed_by: ours
+      source: D-283 (amends D-172 C2 & D-279 G-26 after P2 showed 42.51% sig / 38.48%
+        insig / 9.17% matched false parse_failure on sparse/None. GREEN texts); M5
+        spec §3.3
+      status: decided
+      value: strict_template_v2
+    revision:
+      decides: user
+      decision: D-172
+      needed_by: P2
+      proposed_by: ours
+      source: D-172 R2; research/radeval_version_choice.md §4.1
+      status: decided
+      value: 832389d56bbd45a36bbd61dfa4f0be76e99f1dad
+  judge:
+    rerun_on_parse_failure:
+      decides: user
+      decision: D-080
+      needed_by: P2
+      proposed_by: ours
+      source: D-080 item 1
+      status: decided
+      value: 1
+    rerun_scope: failed_sections
+  metrics:
+    must_have:
+      decides: user
+      decision: D-172
+      needed_by: P2
+      proposed_by: ours
+      source: D-079 must-have list; D-172 R3/R4 (entity F1 = radgraph_simple; the
+        left/right diff moves to F11)
+      status: decided
+      value:
+      - rougeL_f1
+      - radgraph_partial
+      - green_sig_count
+      - green_score
+      - green_total_count
+      - green_insig_count
+      - green_categories
+      - radgraph_simple
+      - radgraph_complete
+      - radgraph_relation_f1
+      - bertscore_f1
+      - chexbert_labels_corpus_f1
+      - bleu4_corpus
+    nice_to_have:
+      decides: user
+      decision: D-079
+      needed_by: P2
+      proposed_by: ours
+      source: 'D-079; B76: a metric that fails to install is removed for every arm'
+      status: decided
+      value:
+      - ratescore
+      - radeval_bertscore
+      - srrbert
+      - radcliq
+      - radgraph_radcliq
+  models:
+    pins:
+      decides: user
+      decision: D-283
+      needed_by: scorer warm-up
+      proposed_by: ours
+      source: D-283; all 11 HF SHAs verified MATCH at P2 warm-up (tracks/archive/p2-scoring_2026-11-30_2307.md
+        l.39,59,72-73), D-249 gates 1-3 PASS, P2 exit=0
+      status: decided
+      value:
+        Angelakeke/RaTE-NER-Deberta: 66d4b8189374f9b137e1b8633951ca4b4d758673
+        FremyCompany/BioLORD-2023-C: 4bb5abd13930002136e3a5750b84474763c775c5
+        IAMJB/RadEvalModernBERT: 95c7f8b916f9082afa8b830623403cd798b496de
+        StanfordAIMI/RRG_scorers: 6646433b3ad83a10f6e141db76d0ece44312b236
+        StanfordAIMI/SRR-BERT-Leaves-with-Statuses: aaae29ea9fa94b70815411c9d72fd48078e89cef
+        bert-base-uncased: 86b5e0934494bd15c9632b12f734a8a67f723594
+        distilbert-base-uncased: 12040accade4e8a0f71eabdb258fecc2e7e948be
+        distilroberta-base: fb53ab8802853c8e4fbdbcd0529f21fc6f459b2b
+        microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext: e1354b7a3a09615f6aba48dfad4b7a613eef7062
+        microsoft/BiomedVLP-CXR-BERT-general: 6172dbfa7c061d635a4b86761b80e324e1995496
+        stanfordnlp/stanza-en: 03960e981a2e7e86151a898a8e675d2026cecc73
+    scorers_dir:
+      decides: user
+      decision: D-283
+      needed_by: scorer warm-up
+      proposed_by: ours
+      source: D-283 (Rule 19); M5 spec §2.4; hash-verified and offline T-RE-5 passed
+        in 30 s at P2
+      status: decided
+      value: models/scorers-v1
+  offline: true
+  parallel_cards:
+    decides: user
+    decision: D-285
+    needed_by: main-run scoring
+    proposed_by: ours
+    source: D-285 (amends D-283; Rule 19) + M5 §3.9 B1c parity confirmed 640/640 =
+      1.0 (cuda:0 vs cuda:1, main-score-report-s0-batchcheck-report-20261202-095542-5b90fe);
+      wave-based 2-card Stage-T scoring
+    status: decided
+    value: true
+  radeval:
+    commit:
+      decides: user
+      decision: D-172
+      needed_by: P2
+      proposed_by: ours
+      source: D-172 R1; research/radeval_version_choice.md v1.1
+      status: decided
+      value: d412dc2da7df92f72d0b7128aee57b0237ec1b9a
+  radgraph:
+    entity_f1:
+      decides: user
+      decision: D-172
+      needed_by: P2
+      proposed_by: ours
+      source: D-172 R4a
+      status: decided
+      value: alias_simple
+    relation_conditional_view:
+      decides: user
+      decision: D-172
+      needed_by: P2
+      proposed_by: ours
+      source: D-172 R4c
+      status: decided
+      value: true
+    relation_tuple:
+      decides: user
+      decision: D-172
+      needed_by: P2
+      proposed_by: ours
+      source: D-172 R4b (RadGraph paper §5.2; research/m5_radeval_source_facts.md
+        §2b)
+      status: decided
+      value: radcliq
+  references:
+    name:
+      decides: user
+      decision: D-174
+      needed_by: P2
+      proposed_by: ours
+      source: 'D-174 (M1 spec §2.7 S10): references.jsonl inside the frozen split-v<N>
+        folder'
+      status: decided
+      value: split
+    sha256:
+      decides: P0b freeze
+      decision: D-182
+      needed_by: P2
+      proposed_by: spec
+      source: 'D-182: sha256 of split-v1/SHA256SUMS; same pin as frozen.split'
+      status: decided
+      value: b2c7d8d26f43f53b303e2b3703ce043d7c538f47f4c37ea967b2999911459afd
+    version:
+      decides: P0b freeze
+      decision: D-182
+      needed_by: P2
+      proposed_by: spec
+      source: 'D-182: split-v1 frozen at P0b (run pilot-p0b-all-s42-split-20261123-160847-7d30d9);
+        same pin as frozen.split'
+      status: decided
+      value: 1
+  text:
+    normalize_refs:
+      decides: Claude (rule 19)
+      decision: D-172
+      needed_by: P2
+      proposed_by: Claude
+      source: M5 spec §5 C3 (Tier 1 coding); D-104 items 1-2
+      status: decided
+      value: true
+  too_short:
+    as_missing:
+      decides: user
+      decision: D-283
+      needed_by: after P2
+      proposed_by: ours
+      source: 'D-080 item 4, D-283 (G-17): p2empty (cecc7e9) showed GREEN refuses
+        21/21 empty hypotheses (no_header -> missing, never 0); 1-word caveat audited
+        on Main V before F6'
+      status: decided
+      value: false
+    quantile:
+      decides: user
+      decision: D-080
+      needed_by: P2
+      proposed_by: ours
+      source: D-080 item 4 (shortest ~1% of reference impressions, whitespace words)
+      status: decided
+      value: 0.01
+seeds:
+  batchcheck:
+    decides: user
+    decision: D-174
+    needed_by: P2 (M5 batchcheck)
+    proposed_by: Claude
+    source: D-174 §4.3 (b); M5 spec §3.9 (P-M5-1)
+    status: decided
+    value: 7008
+  bootstrap:
+    decides: user
+    decision: D-158
+    needed_by: P7
+    proposed_by: Claude
+    source: D-158; D-111, D-114, D-038/D-100
+    status: decided
+    value: 7003
+  donor_map:
+    decides: user
+    decision: D-158
+    needed_by: the first mismatched-image pass
+    proposed_by: Claude
+    source: D-158; D-039; spec §4.1
+    status: decided
+    value: 7001
+  ir_analysis:
+    decides: user
+    decision: D-255
+    needed_by: before V is scored at P8 (F2)
+    proposed_by: Claude
+    source: 'D-255 (research/image_reliance_readouts_choice.md v2.3 section 9; plan
+      section 7.7): a D-158-style auxiliary stream, uses placebo, probe_cv, perm_p1-perm_p3,
+      boot_main, boot_donor, boot_pw; the number 7010 chosen by track final-analysis-code
+      (rule 19), before the final models'' V outputs are scored (plan section 17.1)'
+    status: decided
+    value: 7010
+  main:
+    decides: user
+    decision: D-087
+    needed_by: M7
+    proposed_by: ours
+    source: D-087, D-088
+    status: decided
+    value:
+    - 1000
+    - 2000
+    - 3000
+    - 4000
+    - 5000
+  monitor_subset:
+    decides: user
+    decision: D-158
+    needed_by: P0
+    proposed_by: Claude
+    source: D-158; D-113
+    status: decided
+    value: 7002
+  n5_control:
+    decides: user
+    decision: D-158
+    needed_by: N5 analysis
+    proposed_by: Claude
+    source: D-158; plan v5 N5 note
+    status: decided
+    value: 7007
+  permutation:
+    decides: user
+    decision: D-158
+    needed_by: final analysis
+    proposed_by: Claude
+    source: D-158; D-126, D-127, D-134, D-119
+    status: decided
+    value: 7004
+  pilot:
+    decides: user
+    decision: D-087
+    needed_by: P3
+    proposed_by: ours
+    source: D-087
+    status: decided
+    value:
+    - 8000
+    - 9000
+  positive_control:
+    decides: user
+    decision: D-158
+    needed_by: before P2's swap check
+    proposed_by: Claude
+    source: D-158; D-147
+    status: decided
+    value: 7005
+  power_grid:
+    decides: user
+    decision: D-158
+    needed_by: P8
+    proposed_by: Claude
+    source: D-158; D-153
+    status: decided
+    value: 7006
+  reading_set:
+    decides: user
+    decision: D-165
+    needed_by: the D-165 reading-set draws
+    proposed_by: Claude
+    source: 'D-165 (R v2.1, synthesis R1-R7): R7 asks for a new auxiliary stream on
+      D-158''s one-stream-per-use pattern, its number a coding detail (research/reading_set_choice.md
+      l.424); 7009 chosen by track config-catchup (rule 19)'
+    status: decided
+    value: 7009
+  split:
+    decides: user
+    decision: D-089
+    needed_by: P0
+    proposed_by: ours
+    source: D-089
+    status: decided
+    value: 42
+shadow:
+  ci_level:
+    decides: user
+    decision: D-210
+    needed_by: P7
+    proposed_by: ours
+    source: D-210 (Ask 2 B2) (D-038)
+    status: decided
+    value: 0.95
+  loss_gap_resamples:
+    decides: user
+    decision: D-210
+    needed_by: P7
+    proposed_by: ours
+    source: D-210 (Ask 2 B2) (guide §4 item 5)
+    status: decided
+    value: 2000
+  monitor_metrics:
+    decides: user
+    decision: D-210
+    needed_by: P7
+    proposed_by: ours
+    source: D-210 (Ask 2 B2); research/early_stopping_text_arm.md §6.4
+    status: decided
+    value:
+    - rougeL_f1
+    - copy_rate
+    - template_rate
+  monitor_resample_unit:
+    decides: user
+    decision: D-210
+    needed_by: P7
+    proposed_by: ours
+    source: D-210 (Ask 2 B2) (extends D-100 to this validation check)
+    status: decided
+    value: duplicate_group
+  monitor_resamples:
+    decides: user
+    decision: D-210
+    needed_by: P7
+    proposed_by: ours
+    source: D-210 (Ask 2 B2) (D-038 count)
+    status: decided
+    value: 10000
+  patience:
+    decides: user
+    decision: D-031
+    needed_by: P7
+    proposed_by: ours
+    source: D-031
+    status: decided
+    value:
+    - 1
+    - 2
+    - 4
+  threshold:
+    decides: user
+    decision: D-031
+    needed_by: P7
+    proposed_by: ours
+    source: D-031
+    status: decided
+    value: 0.0
+split:
+  fallback:
+    decides: user
+    decision: D-089
+    needed_by: P0
+    proposed_by: ours
+    source: D-089 item 4
+    status: decided
+    value: least_max_normalised_deviation
+  final_scheme:
+    decides: user
+    decision: D-196
+    needed_by: P8 freeze
+    proposed_by: ours
+    source: 'D-196 item 2: S-1 not applied; T10 -> test; train R (1,911) / validation
+      V (320) / test T20 + T10 (962); the 70/10/20 branch is ablation A20'
+    status: decided
+    value: '60_10_30'
+  fold_map:
+    decides: user
+    decision: D-174
+    needed_by: P0
+    proposed_by: Claude
+    source: 'D-174 §4.12 ({0, 1 -> T20; 2 -> T10; 3 -> V; 4-9 -> R} after the seeded
+      permutation); register #8'
+    status: decided
+    value:
+      R:
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      T10:
+      - 2
+      T20:
+      - 0
+      - 1
+      V:
+      - 3
+  max_redraws:
+    decides: user
+    decision: D-174
+    needed_by: P0
+    proposed_by: ours
+    source: D-099 wording; D-174 §4.2 (seeds 43-52)
+    status: decided
+    value: 10
+  method:
+    decides: user
+    decision: D-099
+    needed_by: P0
+    proposed_by: ours
+    source: D-089, D-099 consequences (SGKF)
+    status: decided
+    value: sgkf_seeded_map
+  n_folds:
+    decides: user
+    decision: D-174
+    needed_by: P0
+    proposed_by: Claude
+    source: 'D-174 §4.12 (StratifiedGroupKFold(n_splits=10, ...)); register #8'
+    status: decided
+    value: 10
+  normal_share_tolerance_points:
+    decides: user
+    decision: D-099
+    needed_by: P0
+    proposed_by: ours
+    source: D-099
+    status: decided
+    value: 1.0
+  recipe:
+    decides: user
+    decision: D-174
+    needed_by: P0
+    proposed_by: ours
+    source: D-174 §4.12
+    status: decided
+    value: uid_order_int8_y_int64_groups_sgkf_shuffle_rs_s_default_rng_s_permutation
+  size_tolerance_rel:
+    decides: user
+    decision: D-099
+    needed_by: P0
+    proposed_by: ours
+    source: D-099
+    status: decided
+    value: 0.02
+  sklearn_min_version:
+    decides: user
+    decision: D-099
+    needed_by: P0
+    proposed_by: ours
+    source: D-099 (parsed version)
+    status: decided
+    value: 1.8.0
+  slices:
+    decides: user
+    decision: D-089
+    needed_by: P0
+    proposed_by: ours
+    source: D-024 procedure; research/11_validation_pilot_spread.md §5.2; D-089
+    status: decided
+    value:
+      R: 0.6
+      T10: 0.1
+      T20: 0.2
+      V: 0.1
+split_rule:
+  alpha_step:
+    decides: user
+    decision: D-153
+    needed_by: P8
+    proposed_by: ours
+    source: D-153 item 2 (Holm step 1)
+    status: decided
+    value: 0.0167
+  bootstrap_resamples:
+    decides: user
+    decision: D-114
+    needed_by: P8
+    proposed_by: ours
+    source: D-114 item 4
+    status: decided
+    value: 10000
+  d023:
+    bootstrap:
+      decides: user
+      decision: D-231
+      needed_by: the D-023 read
+      proposed_by: ours
+      source: D-231 item 3 (case bootstrap binding, 10,000 redraws, all seeds kept
+        together per case; group bootstrap reported)
+      status: decided
+      value:
+        binding: case
+        reported: duplicate_group
+        resamples: 10000
+    code_sha256:
+      decides: user
+      decision: D-231
+      needed_by: before the final models' V scores are read
+      proposed_by: ours
+      source: 'D-231 item 8: the frozen script, pinned 2026-11-27 by track m6; fingerprint
+        (d023_read.code_sha256): SHA-256 (LF-normalised) of d023_read.py, stats/reach.py,
+        stats/s1power.py, of the source of the s1rule / resample / seeds functions
+        the read uses, and of the config values it reads (FROZEN_CONFIG); the three
+        seed-use indices; the NumPy and SciPy versions (code check F1); --mode final
+        refuses on a mismatch; a re-pin needs a dated note in the m6 track file'
+      status: decided
+      value:
+        config_values: ca8af1e32fec84eebaa2d6ee4b645bfb4a627d14998c76dc9ad1f5ce1d48850e
+        numpy: 2.4.6
+        scipy: 1.17.1
+        seed_uses: '{"bootstrap/d023_case_bootstrap": 7, "power_grid/d023_label":
+          1, "power_grid/d023_seed_shift": 2}'
+        src/vlsft/d023_read.py: 1214dcd380b48c180fab060611f6ee9073da95dc5c03de99eb74dcd4c2ca9167
+        src/vlsft/stats/reach.py: 5248385862d5c66a041f990d988d4e11b18382277db92402dc5461416f7bce63
+        src/vlsft/stats/s1power.py: 4e53337da4d08e37a926164659f3bf6e343d1a7ade45347067aee74bc677a2aa
+        vlsft.seeds:_spawn_index: 6c0dbd46a00d417262f115bdce41a282d4a1ecdf2ae7d9f3fe1ff8f0309276fa
+        vlsft.seeds:seed_sequence: 6cd170ecb33ff4a7122e0e29eee82d0819635ea587f2d101cf0cfa4fc52acc3c
+        vlsft.seeds:stream: 3fbbe284794e5a8063e59b9d49daeee178661e606963652786b015b237194992
+        vlsft.stats.resample:draw_indices: cc11698675b8aab89d6f6625d5000906a35bc8aaab69bcb0f117848e9fd0d906
+        vlsft.stats.s1rule:case_weights: 1efb47c0acfc9cc1c85641ce0a5cfa909ccfd97d66f15a7eeb495efbc2317f42
+        vlsft.stats.s1rule:group_weights: 4fd33016532ab27f65c2734a0788454539a2aca3c7a28439ee760ebfc74b6469
+        vlsft.stats.s1rule:seed_pair: d30c7c5f4ac7f5b2a9de7ead283bb33af22c2846d2127afb63aa64a67974db8f
+        vlsft.stats.s1rule:weighted_sd_rho: 6df6593f16851d409ce6ba31bbdff7b7fa5c9549acc82139493db04749910e52
+    k_multipliers:
+      decides: user
+      decision: D-231
+      needed_by: the D-023 read
+      proposed_by: ours
+      source: 'D-231 item 5: K''s multipliers at 80/90/95% (2.128 + 1.282 / 1.645
+        / 1.960)'
+      status: decided
+      value:
+      - 3.41
+      - 3.77
+      - 4.09
+    n_rule:
+      decides: user
+      decision: D-231
+      needed_by: the D-023 read
+      proposed_by: ours
+      source: 'D-231 item 3: n = 962 x the share of V cases scored in all ten runs;
+        rounded half-up to whole cases for the simulation (m6 reading, rule 19; the
+        unrounded n is reported)'
+      status: decided
+      value: round_half_up_n_test_x_complete_share
+    power_levels:
+      decides: user
+      decision: D-231
+      needed_by: the D-023 read
+      proposed_by: ours
+      source: 'D-231 item 5: planned reachable margin at 80/90/95% power (report-only)'
+      status: decided
+      value:
+      - 0.8
+      - 0.9
+      - 0.95
+    read:
+      decides: user
+      decision: D-231
+      needed_by: the D-023 read
+      proposed_by: ours
+      source: 'D-231 item 2: the final models'' five seeds on V, both conditions;
+        P8''s two pilot seeds report the same quantities with D-114 item 3''s projection
+        and never decide'
+      status: decided
+      value:
+        arm: A1
+        conditions:
+        - real
+        - no_image
+        contrast: type_i
+        seeds_final: seeds.main
+        seeds_p8: seeds.pilot
+        split: V
+    rho_estimator:
+      decides: user
+      decision: D-231
+      needed_by: the D-023 read
+      proposed_by: ours
+      source: 'D-231 item 3: rho = (case x seed residual MS / 5) / SD_case^2, clipped
+        to [0, 1]; SD_case = SD over V cases of the five-seed mean Delta'
+      status: decided
+      value: two_way_residual_ms_over_seeds
+    seed_bound_level:
+      decides: user
+      decision: D-231
+      needed_by: the D-023 read
+      proposed_by: ours
+      source: 'D-231 item 3: 80% bound max(0, f x S_m^2 - resid MS / C), f = (S-1)
+        / chi2_{S-1}(0.20) = 2.43 at S = 5'
+      status: decided
+      value: 0.8
+    seed_shift_sd_points:
+      decides: Claude
+      decision: D-231
+      needed_by: the D-023 read
+      proposed_by: Claude
+      source: 'D-231 item 5 seed-effect rows: SD_case grid points over the redraws''
+        range, interpolated (m6 reading, rule 19: a seed shift is not scale-free,
+        so the exact sorted lookup does not apply)'
+      status: decided
+      value: 41
+    self_check:
+      decides: user
+      decision: D-231
+      needed_by: the D-023 read
+      proposed_by: ours
+      source: D-231 item 4 (true effect +delta and -delta, rho 0 / 0.5 / 1, pass rate
+        <= 0.0178); operating points = the metric's point SD_case, a quarter of it,
+        and a fixed x = delta / SD_case = 10 / sqrt(n) on the pass-rate plateau, so
+        the check bites even for a metric far from reachable (m6 reading, rule 19;
+        code check F2); a failure stops the job before any label
+      status: decided
+      value:
+        effects:
+        - 1.0
+        - -1.0
+        max_pass_rate: 0.0178
+        rho:
+        - 0.0
+        - 0.5
+        - 1.0
+        spread_factors:
+        - 1.0
+        - 0.25
+        x_sqrt_n:
+        - 10.0
+    true_effect_fractions:
+      decides: user
+      decision: D-231
+      needed_by: the D-023 read
+      proposed_by: ours
+      source: 'D-231 item 5: K''s and M''s power at a true image effect of delta/4
+        and delta/2 (report-only)'
+      status: decided
+      value:
+      - 0.25
+      - 0.5
+  multiplier:
+    decides: user
+    decision: D-114
+    needed_by: P8
+    proposed_by: ours
+    source: 'D-114 item 6; D-231 item 1: K (multiplier x P90 SE <= delta) is the label
+      of the narrower claim (equivalent for these 5 models) at the D-023 read'
+    status: decided
+    value: 3.41
+  power_grid:
+    resid_share:
+      decides: user
+      decision: D-231
+      needed_by: the D-023 read (final five seeds on V)
+      proposed_by: ours
+      source: 'D-231 item 4: rho columns 0-1 in steps of 0.05, linear interpolation
+        in rho'
+      status: decided
+      value:
+        start: 0.0
+        step: 0.05
+        stop: 1.0
+    sd_case:
+      decides: user
+      needed_by: ablation A20 only
+      proposed_by: ours
+      source: UNUSED by the D-023 read since D-231 (exact lookup in spread at the
+        realised n, no u grid); needed only if ablation A20 builds the D-153 u grid
+        (vlsft.s1_grid). D-153 item 5
+      status: open
+      value: ???
+  power_grid_draws:
+    decides: user
+    decision: D-231
+    needed_by: P8 (before V is scored)
+    proposed_by: ours
+    source: D-231 item 4 (100,000 draws); research/d153_power_grid_values_choice.md
+      §4
+    status: decided
+    value: 100000
+  power_grid_draws_min:
+    decides: user
+    decision: D-153
+    needed_by: P8
+    proposed_by: ours
+    source: D-153 item 2
+    status: decided
+    value: 10000
+  reachability:
+    decides: user
+    decision: D-231
+    needed_by: P8
+    proposed_by: ours
+    source: 'D-153 item 3; D-231 items 1, 4: M (P10 of two-part power >= 0.80) decides
+      the headline-claim label at the D-023 read, simulated at each metric''s realised
+      n'
+    status: decided
+    value: procedure_aware_p10_power_ge_0.80
+  se_percentile:
+    decides: user
+    decision: D-114
+    needed_by: P8
+    proposed_by: ours
+    source: D-114 item 4; labelled 'our judgement'
+    status: decided
+    value: 90
+  trigger:
+    decides: user
+    decision: D-154
+    needed_by: P8
+    proposed_by: ours
+    source: 'ablation A20 only since D-196 (S-1 not applied to the pilot or main run).
+      D-154: GREEN always counts; an unpredictable primary counts'
+    status: decided
+    value: gate_aware_g_ref
+  true_seed_sd:
+    decides: user
+    decision: D-153
+    needed_by: P8
+    proposed_by: ours
+    source: 'D-153 item 2 (stated assumption); D-231 item 4: 0 for the labels; the
+      item 5 rows use the V estimate and its 80% bound'
+    status: decided
+    value: 0.0
+stats:
+  bootstrap_resamples:
+    decides: user
+    decision: D-038
+    needed_by: final analysis
+    proposed_by: ours
+    source: D-038
+    status: decided
+    value: 10000
+  ci_level:
+    decides: user
+    decision: D-038
+    needed_by: P7
+    proposed_by: ours
+    source: D-038
+    status: decided
+    value: 0.95
+  ci_method:
+    decides: user
+    decision: D-038
+    needed_by: P7
+    proposed_by: ours
+    source: D-038
+    status: decided
+    value: percentile
+  identical_delta_verdict:
+    decides: user
+    decision: D-209
+    needed_by: final analysis
+    proposed_by: ours
+    source: 'D-209 (Ask 2 B1, (C+); confirmed 2026-11-26 with G >= 681 known): degenerate_undetermined,
+      TOST p := 1, intervals [c, c], superiority as usual'
+    status: decided
+    value: undetermined_degenerate_p1_descriptive
+  permutation_resamples:
+    decides: user
+    decision: D-163
+    needed_by: final analysis
+    proposed_by: ours
+    source: D-163 item 2
+    status: decided
+    value: 100000
+  resample_unit:
+    decides: user
+    decision: D-100
+    needed_by: final analysis
+    proposed_by: ours
+    source: D-100
+    status: decided
+    value: duplicate_group
+  tost_methods:
+    decides: user
+    decision: D-038
+    needed_by: final analysis
+    proposed_by: ours
+    source: D-038 (studentized primary)
+    status: decided
+    value:
+    - studentized
+    - percentile
+  zero_se_resamples:
+    decides: user
+    decision: D-038
+    needed_by: final analysis
+    proposed_by: ours
+    source: D-038
+    status: decided
+    value: drop_and_count
+tracking:
+  naming:
+    decides: user
+    decision: D-144
+    needed_by: P3
+    proposed_by: Claude
+    source: plan §5 W&B row; plan v6.4 box
+    status: decided
+    value:
+      group: phase
+      job_type: stage
+      run_name: run_id
+  report_to:
+    decides: user
+    decision: D-060
+    needed_by: P3
+    proposed_by: ours
+    source: D-060; considerations B1 (set explicitly)
+    status: decided
+    value:
+    - wandb
+  wandb_dir_is_job_folder:
+    decides: user
+    decision: D-144
+    needed_by: P3
+    proposed_by: Claude
+    source: 'plan v6.4 box: wandb.init(dir=<run folder>)'
+    status: decided
+    value: true
+  wandb_log_model:
+    decides: user
+    decision: D-060
+    needed_by: P3
+    proposed_by: ours
+    source: D-060; plan §5 W&B row
+    status: decided
+    value: 'false'
+  wandb_mode:
+    decides: user
+    decision: D-189
+    needed_by: P3
+    proposed_by: Claude
+    source: 'D-189: every W&B upload hangs on the container (init and sync, 2026-11-25);
+      offline works; live view via wandb leet'
+    status: decided
+    value: offline
+  wandb_project: vision-lang-sft
+train:
+  epochs:
+    decides: user
+    decision: D-033
+    needed_by: P3
+    proposed_by: ours
+    source: D-033 epoch ceiling 5 (10 is ablation A1)
+    status: decided
+    value: 5
+  eval_batch: 16
+  grad_accum:
+    decides: user
+    decision: D-262
+    needed_by: P6
+    proposed_by: ours
+    source: D-262 transcribing D-195 (no accumulation); guide §3 row 7; at 1 the Trainer's
+      GA loss scaling is moot (build note TL;DR 10)
+    status: decided
+    value: 1
+  gradient_checkpointing: true
+  num_workers: 0
+  per_device_batch:
+    decides: user
+    decision: D-262
+    needed_by: P6
+    proposed_by: ours
+    source: 'D-262 transcribing D-195 (batch 16, no accumulation); guide §3 row 7
+      (effective 16, same split every arm); S-run S4: A1 batch 16 fits one A100 (28.15
+      GiB); D-092: #38 set from the image arm''s P6 memory'
+    status: decided
+    value: 16
+  save_only_model: false

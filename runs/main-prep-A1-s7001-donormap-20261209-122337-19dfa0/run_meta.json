@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "19dfa04d841e23bf53b240de416c6ca2d0f2129b2463959f7c17f88b07b032df",
+  "checkpoint": null,
+  "determinism": "seed stream donor_map/opposite_label and /same_label (D-158)",
+  "parent_run": null,
+  "pilot": true,
+  "run_id": "main-prep-A1-s7001-donormap-20261209-122337-19dfa0",
+  "started": "2026-12-09T12:23:37+00:00",
+  "timestamp_zone": "UTC"
+}
