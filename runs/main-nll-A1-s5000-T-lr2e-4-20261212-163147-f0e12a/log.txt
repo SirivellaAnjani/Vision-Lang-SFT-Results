@@ -1,0 +1,1 @@
+2026-12-12 09:34:29,720 INFO nll: step 240: token-averaged T loss 0.913626 (156 s)

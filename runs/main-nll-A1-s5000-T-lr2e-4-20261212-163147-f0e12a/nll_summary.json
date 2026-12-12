@@ -1,0 +1,9 @@
+{
+  "slice": "T",
+  "n_cases": 962,
+  "autocast_bf16": true,
+  "condition": "real",
+  "arm_own_condition": true,
+  "merger_lr": 1e-05,
+  "loss_step240": 0.9136257417972922
+}
