@@ -1,0 +1,28 @@
+[
+  {
+    "bleu4_corpus": 0.31533840038633965,
+    "chexbert_macro_f1_all": 0.5400217891918445,
+    "chexbert_macro_f1_top5": 0.5551508029768899,
+    "chexbert_micro_f1_all": 0.8245125348189415,
+    "chexbert_micro_f1_top5": 0.6446280991735537,
+    "donor_pass": "opposite_label",
+    "form": "raw",
+    "group": "main-gen-A1-s4000-mism-opp-c240-20261210-061553-f0e12a|donor|opposite_label|raw",
+    "input_condition": "donor",
+    "n": 322,
+    "run_id": "main-gen-A1-s4000-mism-opp-c240-20261210-061553-f0e12a"
+  },
+  {
+    "bleu4_corpus": 0.32180501517838483,
+    "chexbert_macro_f1_all": 0.5410569858792151,
+    "chexbert_macro_f1_top5": 0.5580493537015276,
+    "chexbert_micro_f1_all": 0.8256624825662483,
+    "chexbert_micro_f1_top5": 0.65,
+    "donor_pass": "opposite_label",
+    "form": "stripped",
+    "group": "main-gen-A1-s4000-mism-opp-c240-20261210-061553-f0e12a|donor|opposite_label|stripped",
+    "input_condition": "donor",
+    "n": 322,
+    "run_id": "main-gen-A1-s4000-mism-opp-c240-20261210-061553-f0e12a"
+  }
+]
