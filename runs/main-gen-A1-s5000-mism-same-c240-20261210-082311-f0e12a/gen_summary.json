@@ -1,0 +1,23 @@
+{
+  "n": 322,
+  "input_check_d209": "passed on 322 inputs",
+  "image_tokens": [
+    480,
+    483,
+    484,
+    500,
+    504,
+    506
+  ],
+  "cap_hits": 0,
+  "empty": 0,
+  "autocast_bf16": true,
+  "repetition_penalty": 1.0,
+  "merger_fix": "fix1",
+  "run_kind": null,
+  "merger_lr": 1e-05,
+  "grid_file": "grid.csv",
+  "input_condition": "donor",
+  "donor_pass": "same_label",
+  "donor_map_sha256": "abd7eb8b2e9c504cb09dd5931c027813f9e93c58405f20c36f380b733181993b"
+}
