@@ -1,0 +1,28 @@
+[
+  {
+    "bleu4_corpus": 0.3230005446993997,
+    "chexbert_macro_f1_all": 0.5655989625462677,
+    "chexbert_macro_f1_top5": 0.5475918367346939,
+    "chexbert_micro_f1_all": 0.8105849582172702,
+    "chexbert_micro_f1_top5": 0.6356589147286822,
+    "donor_pass": null,
+    "form": "raw",
+    "group": "main-gen-A1-s2000-img-c600-20261210-042703-f0e12a|real|None|raw",
+    "input_condition": "real",
+    "n": 322,
+    "run_id": "main-gen-A1-s2000-img-c600-20261210-042703-f0e12a"
+  },
+  {
+    "bleu4_corpus": 0.328545129847656,
+    "chexbert_macro_f1_all": 0.5687078434612711,
+    "chexbert_macro_f1_top5": 0.5501428571428572,
+    "chexbert_micro_f1_all": 0.8145048814504882,
+    "chexbert_micro_f1_top5": 0.640625,
+    "donor_pass": null,
+    "form": "stripped",
+    "group": "main-gen-A1-s2000-img-c600-20261210-042703-f0e12a|real|None|stripped",
+    "input_condition": "real",
+    "n": 322,
+    "run_id": "main-gen-A1-s2000-img-c600-20261210-042703-f0e12a"
+  }
+]
