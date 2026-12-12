@@ -1,0 +1,25 @@
+{
+  "arm_own_condition": false,
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "b2325fe9e57787f96e39ade649ad012fef3b6d10a5819c191ebbbd666af8cdd1",
+  "checkpoint": "all",
+  "determinism": "set_seed only (D-071)",
+  "input_condition": "no_image",
+  "merger_lr": 0.0001,
+  "parent_run": "main-train-A1-s1000-lr2e-4-mlr1e-4-20261209-130156-1089d4",
+  "pilot": false,
+  "run_id": "main-nll-A1-s1000-V-noimg-lr2e-4-mlr1e-4-20261212-163052-b2325f",
+  "run_kind": "pre-registered sensitivity (D-055)",
+  "started": "2026-12-12T16:30:52+00:00",
+  "timestamp_zone": "UTC"
+}
