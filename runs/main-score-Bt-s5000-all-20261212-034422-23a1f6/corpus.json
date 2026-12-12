@@ -1,0 +1,28 @@
+[
+  {
+    "bleu4_corpus": 0.23302991562722142,
+    "chexbert_macro_f1_all": 0.527716955511218,
+    "chexbert_macro_f1_top5": 0.5370424376323298,
+    "chexbert_micro_f1_all": 0.7986062717770035,
+    "chexbert_micro_f1_top5": 0.5529953917050692,
+    "donor_pass": null,
+    "form": "raw",
+    "group": "main-gen-Bt-s5000-noimg-c240-20261210-083856-23a1f6|no_image|None|raw",
+    "input_condition": "no_image",
+    "n": 640,
+    "run_id": "main-gen-Bt-s5000-noimg-c240-20261210-083856-23a1f6"
+  },
+  {
+    "bleu4_corpus": 0.239232418063494,
+    "chexbert_macro_f1_all": 0.5282472274235155,
+    "chexbert_macro_f1_top5": 0.544705272881372,
+    "chexbert_micro_f1_all": 0.7983251919050942,
+    "chexbert_micro_f1_top5": 0.5529953917050692,
+    "donor_pass": null,
+    "form": "stripped",
+    "group": "main-gen-Bt-s5000-noimg-c240-20261210-083856-23a1f6|no_image|None|stripped",
+    "input_condition": "no_image",
+    "n": 640,
+    "run_id": "main-gen-Bt-s5000-noimg-c240-20261210-083856-23a1f6"
+  }
+]
