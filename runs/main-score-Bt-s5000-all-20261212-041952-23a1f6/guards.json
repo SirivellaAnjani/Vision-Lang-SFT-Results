@@ -1,0 +1,153 @@
+{
+  "cache_stats": {
+    "identical_only_after_strip": 0,
+    "new_keys": 120,
+    "reused_keys": 149
+  },
+  "groups": {
+    "main-gen-Bt-s5000-noimg-c600-20261210-085924-23a1f6|no_image|None|raw": {
+      "bertscore_empty_output_share": 0.0,
+      "empty_output_rate": 0.0,
+      "green_normal_pair_share": 0.6708074534161491,
+      "green_normal_pair_zero_sig_share": 0.8657407407407407,
+      "green_parse_failure_rate": {
+        "insig": 0.0,
+        "matched": 0.0,
+        "sig": 0.0
+      },
+      "green_rerun_count": 0,
+      "hit_cap_rate": 0.0,
+      "judge_near_cap_rate": 0.0,
+      "mean_matched": 1.0031055900621118,
+      "mean_output_words": 7.819875776397516,
+      "n": 322,
+      "nan_counts": {
+        "bertscore_f1": 0,
+        "chexbert_acc_all": 0,
+        "chexbert_acc_top5": 0,
+        "green_insig_a": 0,
+        "green_insig_b": 0,
+        "green_insig_c": 0,
+        "green_insig_count": 0,
+        "green_insig_d": 0,
+        "green_insig_e": 0,
+        "green_insig_f": 0,
+        "green_matched": 0,
+        "green_score": 0,
+        "green_sig_a": 0,
+        "green_sig_b": 0,
+        "green_sig_c": 0,
+        "green_sig_count": 0,
+        "green_sig_d": 0,
+        "green_sig_e": 0,
+        "green_sig_f": 0,
+        "green_total_count": 0,
+        "radeval_bertscore": 0,
+        "radgraph_complete": 0,
+        "radgraph_partial": 0,
+        "radgraph_relation_f1": 0,
+        "radgraph_simple": 0,
+        "ratescore": 0,
+        "rougeL_f1": 0,
+        "srrbert": 0
+      },
+      "prefix_rate": 0.0,
+      "radgraph": {
+        "either_zero_entities": 0.003105590062111801,
+        "neither_relations": 0.018633540372670808,
+        "ref_no_relations": 0.043478260869565216
+      },
+      "radgraph_relation_conditional": {
+        "mean_relation_f1": 0.5520475011699734,
+        "n": 308
+      },
+      "reference_empty_rate": 0.0,
+      "too_short_rate": 0.0,
+      "zero_matched_zero_sig_share": 0.006211180124223602
+    },
+    "main-gen-Bt-s5000-noimg-c600-20261210-085924-23a1f6|no_image|None|stripped": {
+      "bertscore_empty_output_share": 0.0,
+      "empty_output_rate": 0.0,
+      "green_normal_pair_share": 0.6677018633540373,
+      "green_normal_pair_zero_sig_share": 0.8744186046511628,
+      "green_parse_failure_rate": {
+        "insig": 0.0,
+        "matched": 0.0,
+        "sig": 0.0
+      },
+      "green_rerun_count": 0,
+      "hit_cap_rate": 0.0,
+      "judge_near_cap_rate": 0.0,
+      "mean_matched": 1.0031055900621118,
+      "mean_output_words": 7.667701863354037,
+      "n": 322,
+      "nan_counts": {
+        "bertscore_f1": 0,
+        "chexbert_acc_all": 0,
+        "chexbert_acc_top5": 0,
+        "green_insig_a": 0,
+        "green_insig_b": 0,
+        "green_insig_c": 0,
+        "green_insig_count": 0,
+        "green_insig_d": 0,
+        "green_insig_e": 0,
+        "green_insig_f": 0,
+        "green_matched": 0,
+        "green_score": 0,
+        "green_sig_a": 0,
+        "green_sig_b": 0,
+        "green_sig_c": 0,
+        "green_sig_count": 0,
+        "green_sig_d": 0,
+        "green_sig_e": 0,
+        "green_sig_f": 0,
+        "green_total_count": 0,
+        "radeval_bertscore": 0,
+        "radgraph_complete": 0,
+        "radgraph_partial": 0,
+        "radgraph_relation_f1": 0,
+        "radgraph_simple": 0,
+        "ratescore": 0,
+        "rougeL_f1": 0,
+        "srrbert": 0
+      },
+      "prefix_rate": 0.0,
+      "radgraph": {
+        "either_zero_entities": 0.003105590062111801,
+        "neither_relations": 0.018633540372670808,
+        "ref_no_relations": 0.043478260869565216
+      },
+      "radgraph_relation_conditional": {
+        "mean_relation_f1": 0.5505767522645045,
+        "n": 308
+      },
+      "reference_empty_rate": 0.0,
+      "too_short_rate": 0.0,
+      "zero_matched_zero_sig_share": 0.006211180124223602
+    }
+  },
+  "job": {
+    "output_changed_score_tied": {
+      "raw": {
+        "green_sig_count": null,
+        "pairs_changed": 0,
+        "radgraph_partial": null,
+        "rougeL_f1": null
+      },
+      "stripped": {
+        "green_sig_count": null,
+        "pairs_changed": 0,
+        "radgraph_partial": null,
+        "rougeL_f1": null
+      }
+    }
+  },
+  "optional_errors": {
+    "radcliq": "Exception: Cannot download the file An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your connection and try again or make sure your Internet connection is on.",
+    "radgraph_radcliq": "Exception: Cannot download the file An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your connection and try again or make sure your Internet connection is on."
+  },
+  "removed_metrics": [
+    "radcliq",
+    "radgraph_radcliq"
+  ]
+}
