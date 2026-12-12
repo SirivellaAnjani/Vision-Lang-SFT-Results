@@ -1,0 +1,23 @@
+{
+  "bootstrap": [
+    "final_intervals",
+    "mismatched",
+    "mismatched_donor",
+    "two_level",
+    "type_ii"
+  ],
+  "ir_analysis": [
+    "boot_donor",
+    "boot_main",
+    "boot_pw",
+    "perm_p1",
+    "perm_p2",
+    "perm_p3",
+    "placebo"
+  ],
+  "permutation": [
+    "helped_hurt",
+    "mismatched_family",
+    "sign_flip_confirmatory"
+  ]
+}
