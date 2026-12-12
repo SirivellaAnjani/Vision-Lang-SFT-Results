@@ -1,0 +1,135 @@
+# Main-run generation and scoring, stage T
+
+- F6 tag of the analysis plan: `a08ccbfa91e7be2ceccd4d1525946080b18ceeeb`
+- donor maps: `main-prep-A1-s7001-donormap-20261209-122337-19dfa0`
+- code: `95da45ca612eea9b46c351bf0ae43b3fbf120e21`
+- carried code: `b802d09889559e01f4010d84f0a13d3e2e8c8294`
+
+## Models (D-031 pick; D-238 final)
+| arm | seed | training run | pick | best epoch | final |
+|---|---|---|---|---|---|
+| A1 | 1000 | `main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a` | checkpoint-240 | 2 | checkpoint-600 |
+| A1 | 2000 | `main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a` | checkpoint-240 | 2 | checkpoint-600 |
+| A1 | 3000 | `main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a` | checkpoint-240 | 2 | checkpoint-600 |
+| A1 | 4000 | `main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a` | checkpoint-240 | 2 | checkpoint-600 |
+| A1 | 5000 | `main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a` | checkpoint-240 | 2 | checkpoint-600 |
+| Bt | 1000 | `main-train-Bt-s1000-lr2e-4-20261209-123846-23a1f6` | checkpoint-240 | 2 | checkpoint-600 |
+| Bt | 2000 | `main-train-Bt-s2000-lr2e-4-20261209-123914-23a1f6` | checkpoint-240 | 2 | checkpoint-600 |
+| Bt | 3000 | `main-train-Bt-s3000-lr2e-4-20261209-125052-23a1f6` | checkpoint-240 | 2 | checkpoint-600 |
+| Bt | 4000 | `main-train-Bt-s4000-lr2e-4-20261209-125052-23a1f6` | checkpoint-240 | 2 | checkpoint-600 |
+| Bt | 5000 | `main-train-Bt-s5000-lr2e-4-20261209-125438-23a1f6` | checkpoint-240 | 2 | checkpoint-600 |
+- D-055 sensitivity: A1 s1000 `main-train-A1-s1000-lr2e-4-mlr1e-4-20261209-130156-1089d4` checkpoint-240 (best epoch 2, merger_lr 0.0001)
+
+## Generation passes
+| pass | run | n | cap hits | empty | result |
+|---|---|---|---|---|---|
+| A1 s2000 T20 real pick | `main-gen-A1-s2000-img-c240-20261210-025935-f0e12a` | 640 | 1 | 0 | done |
+| A1 s1000 T20 real pick | `main-gen-A1-s1000-img-c240-20261210-025933-f0e12a` | 640 | 0 | 0 | done |
+| A1 s2000 T20 no_image pick | `main-gen-A1-s2000-noimg-c240-20261210-030830-f0e12a` | 640 | 0 | 0 | done |
+| A1 s1000 T20 no_image pick | `main-gen-A1-s1000-noimg-c240-20261210-030847-f0e12a` | 640 | 0 | 0 | done |
+| A1 s2000 T20 medoid pick | `main-gen-A1-s2000-medoid-c240-20261210-031636-f0e12a` | 640 | 0 | 0 | done |
+| A1 s1000 T20 medoid pick | `main-gen-A1-s1000-medoid-c240-20261210-031713-f0e12a` | 640 | 0 | 0 | done |
+| A1 s2000 T20 opposite_label pick | `main-gen-A1-s2000-mism-opp-c240-20261210-032539-f0e12a` | 640 | 1 | 0 | done |
+| A1 s1000 T20 opposite_label pick | `main-gen-A1-s1000-mism-opp-c240-20261210-032633-f0e12a` | 640 | 0 | 0 | done |
+| A1 s2000 T20 same_label pick | `main-gen-A1-s2000-mism-same-c240-20261210-033435-f0e12a` | 640 | 0 | 0 | done |
+| A1 s1000 T20 same_label pick | `main-gen-A1-s1000-mism-same-c240-20261210-033545-f0e12a` | 640 | 0 | 0 | done |
+| A1 s2000 T20 real e5 | `main-gen-A1-s2000-img-c600-20261210-034345-f0e12a` | 640 | 0 | 0 | done |
+| A1 s1000 T20 real e5 | `main-gen-A1-s1000-img-c600-20261210-034511-f0e12a` | 640 | 0 | 0 | done |
+| A1 s2000 T20 no_image e5 | `main-gen-A1-s2000-noimg-c600-20261210-035244-f0e12a` | 640 | 0 | 0 | done |
+| A1 s1000 T20 no_image e5 | `main-gen-A1-s1000-noimg-c600-20261210-035420-f0e12a` | 640 | 0 | 0 | done |
+| A1 s2000 T10 real pick | `main-gen-A1-s2000-img-c240-20261210-040058-f0e12a` | 322 | 0 | 0 | done |
+| A1 s1000 T10 real pick | `main-gen-A1-s1000-img-c240-20261210-040222-f0e12a` | 322 | 0 | 0 | done |
+| A1 s2000 T10 no_image pick | `main-gen-A1-s2000-noimg-c240-20261210-040610-f0e12a` | 322 | 0 | 0 | done |
+| A1 s1000 T10 no_image pick | `main-gen-A1-s1000-noimg-c240-20261210-040747-f0e12a` | 322 | 1 | 0 | done |
+| A1 s2000 T10 medoid pick | `main-gen-A1-s2000-medoid-c240-20261210-041110-f0e12a` | 322 | 0 | 0 | done |
+| A1 s1000 T10 medoid pick | `main-gen-A1-s1000-medoid-c240-20261210-041248-f0e12a` | 322 | 1 | 0 | done |
+| A1 s2000 T10 opposite_label pick | `main-gen-A1-s2000-mism-opp-c240-20261210-041624-f0e12a` | 322 | 0 | 0 | done |
+| A1 s1000 T10 opposite_label pick | `main-gen-A1-s1000-mism-opp-c240-20261210-041817-f0e12a` | 322 | 1 | 0 | done |
+| A1 s2000 T10 same_label pick | `main-gen-A1-s2000-mism-same-c240-20261210-042141-f0e12a` | 322 | 0 | 0 | done |
+| A1 s1000 T10 same_label pick | `main-gen-A1-s1000-mism-same-c240-20261210-042345-f0e12a` | 322 | 1 | 0 | done |
+| A1 s2000 T10 real e5 | `main-gen-A1-s2000-img-c600-20261210-042703-f0e12a` | 322 | 0 | 0 | done |
+| A1 s1000 T10 real e5 | `main-gen-A1-s1000-img-c600-20261210-042920-f0e12a` | 322 | 0 | 0 | done |
+| A1 s2000 T10 no_image e5 | `main-gen-A1-s2000-noimg-c600-20261210-043218-f0e12a` | 322 | 0 | 0 | done |
+| A1 s1000 T10 no_image e5 | `main-gen-A1-s1000-noimg-c600-20261210-043436-f0e12a` | 322 | 0 | 0 | done |
+| Bt s2000 T20 no_image pick | `main-gen-Bt-s2000-noimg-c240-20261210-043715-23a1f6` | 640 | 1 | 0 | done |
+| Bt s1000 T20 no_image pick | `main-gen-Bt-s1000-noimg-c240-20261210-043930-23a1f6` | 640 | 0 | 0 | done |
+| Bt s2000 T20 no_image e5 | `main-gen-Bt-s2000-noimg-c600-20261210-044459-23a1f6` | 640 | 0 | 0 | done |
+| Bt s1000 T20 no_image e5 | `main-gen-Bt-s1000-noimg-c600-20261210-044728-23a1f6` | 640 | 0 | 0 | done |
+| Bt s2000 T10 no_image pick | `main-gen-Bt-s2000-noimg-c240-20261210-045308-23a1f6` | 322 | 0 | 0 | done |
+| Bt s1000 T10 no_image pick | `main-gen-Bt-s1000-noimg-c240-20261210-045524-23a1f6` | 322 | 0 | 0 | done |
+| Bt s2000 T10 no_image e5 | `main-gen-Bt-s2000-noimg-c600-20261210-045757-23a1f6` | 322 | 0 | 0 | done |
+| Bt s1000 T10 no_image e5 | `main-gen-Bt-s1000-noimg-c600-20261210-050019-23a1f6` | 322 | 0 | 0 | done |
+| A1 s4000 T20 real pick | `main-gen-A1-s4000-img-c240-20261210-050250-f0e12a` | 640 | 0 | 0 | done |
+| A1 s3000 T20 real pick | `main-gen-A1-s3000-img-c240-20261210-050512-f0e12a` | 640 | 0 | 0 | done |
+| A1 s4000 T20 no_image pick | `main-gen-A1-s4000-noimg-c240-20261210-051100-f0e12a` | 640 | 0 | 0 | done |
+| A1 s3000 T20 no_image pick | `main-gen-A1-s3000-noimg-c240-20261210-051333-f0e12a` | 640 | 0 | 0 | done |
+| A1 s4000 T20 medoid pick | `main-gen-A1-s4000-medoid-c240-20261210-051818-f0e12a` | 640 | 0 | 0 | done |
+| A1 s3000 T20 medoid pick | `main-gen-A1-s3000-medoid-c240-20261210-052049-f0e12a` | 640 | 0 | 0 | done |
+| A1 s4000 T20 opposite_label pick | `main-gen-A1-s4000-mism-opp-c240-20261210-052638-f0e12a` | 640 | 0 | 0 | done |
+| A1 s3000 T20 opposite_label pick | `main-gen-A1-s3000-mism-opp-c240-20261210-052915-f0e12a` | 640 | 0 | 0 | done |
+| A1 s4000 T20 same_label pick | `main-gen-A1-s4000-mism-same-c240-20261210-053454-f0e12a` | 640 | 0 | 0 | done |
+| A1 s3000 T20 same_label pick | `main-gen-A1-s3000-mism-same-c240-20261210-053742-f0e12a` | 640 | 0 | 0 | done |
+| A1 s4000 T20 real e5 | `main-gen-A1-s4000-img-c600-20261210-054314-f0e12a` | 640 | 0 | 0 | done |
+| A1 s3000 T20 real e5 | `main-gen-A1-s3000-img-c600-20261210-054614-f0e12a` | 640 | 1 | 0 | done |
+| A1 s4000 T20 no_image e5 | `main-gen-A1-s4000-noimg-c600-20261210-055226-f0e12a` | 640 | 0 | 0 | done |
+| A1 s3000 T20 no_image e5 | `main-gen-A1-s3000-noimg-c600-20261210-055514-f0e12a` | 640 | 1 | 0 | done |
+| A1 s4000 T10 real pick | `main-gen-A1-s4000-img-c240-20261210-060055-f0e12a` | 322 | 0 | 0 | done |
+| A1 s3000 T10 real pick | `main-gen-A1-s3000-img-c240-20261210-060339-f0e12a` | 322 | 0 | 0 | done |
+| A1 s4000 T10 no_image pick | `main-gen-A1-s4000-noimg-c240-20261210-060603-f0e12a` | 322 | 0 | 0 | done |
+| A1 s3000 T10 no_image pick | `main-gen-A1-s3000-noimg-c240-20261210-060842-f0e12a` | 322 | 0 | 0 | done |
+| A1 s4000 T10 medoid pick | `main-gen-A1-s4000-medoid-c240-20261210-061044-f0e12a` | 322 | 0 | 0 | done |
+| A1 s3000 T10 medoid pick | `main-gen-A1-s3000-medoid-c240-20261210-061320-f0e12a` | 322 | 0 | 0 | done |
+| A1 s4000 T10 opposite_label pick | `main-gen-A1-s4000-mism-opp-c240-20261210-061553-f0e12a` | 322 | 0 | 0 | done |
+| A1 s3000 T10 opposite_label pick | `main-gen-A1-s3000-mism-opp-c240-20261210-061821-f0e12a` | 322 | 0 | 0 | done |
+| A1 s4000 T10 same_label pick | `main-gen-A1-s4000-mism-same-c240-20261210-062100-f0e12a` | 322 | 0 | 0 | done |
+| A1 s3000 T10 same_label pick | `main-gen-A1-s3000-mism-same-c240-20261210-062326-f0e12a` | 322 | 0 | 0 | done |
+| A1 s4000 T10 real e5 | `main-gen-A1-s4000-img-c600-20261210-062612-f0e12a` | 322 | 0 | 0 | done |
+| A1 s3000 T10 real e5 | `main-gen-A1-s3000-img-c600-20261210-062847-f0e12a` | 322 | 1 | 0 | done |
+| A1 s4000 T10 no_image e5 | `main-gen-A1-s4000-noimg-c600-20261210-063143-f0e12a` | 322 | 0 | 0 | done |
+| A1 s3000 T10 no_image e5 | `main-gen-A1-s3000-noimg-c600-20261210-063418-f0e12a` | 322 | 0 | 0 | done |
+| Bt s4000 T20 no_image pick | `main-gen-Bt-s4000-noimg-c240-20261210-063653-23a1f6` | 640 | 0 | 0 | done |
+| Bt s3000 T20 no_image pick | `main-gen-Bt-s3000-noimg-c240-20261210-063914-23a1f6` | 640 | 0 | 0 | done |
+| Bt s4000 T20 no_image e5 | `main-gen-Bt-s4000-noimg-c600-20261210-064417-23a1f6` | 640 | 0 | 0 | done |
+| Bt s3000 T20 no_image e5 | `main-gen-Bt-s3000-noimg-c600-20261210-064635-23a1f6` | 640 | 0 | 0 | done |
+| Bt s4000 T10 no_image pick | `main-gen-Bt-s4000-noimg-c240-20261210-065232-23a1f6` | 322 | 0 | 0 | done |
+| Bt s3000 T10 no_image pick | `main-gen-Bt-s3000-noimg-c240-20261210-065438-23a1f6` | 322 | 0 | 0 | done |
+| Bt s4000 T10 no_image e5 | `main-gen-Bt-s4000-noimg-c600-20261210-065717-23a1f6` | 322 | 0 | 0 | done |
+| Bt s3000 T10 no_image e5 | `main-gen-Bt-s3000-noimg-c600-20261210-065916-23a1f6` | 322 | 0 | 0 | done |
+| A1 s1000 T20 real pick D-055 | `main-gen-A1-s1000-img-c240-mlr1e-4-20261210-070224-b2325f` | 640 | 0 | 0 | done |
+| A1 s5000 T20 real pick | `main-gen-A1-s5000-img-c240-20261210-070415-f0e12a` | 640 | 0 | 0 | done |
+| A1 s1000 T20 no_image pick D-055 | `main-gen-A1-s1000-noimg-c240-mlr1e-4-20261210-071141-b2325f` | 640 | 0 | 0 | done |
+| A1 s5000 T20 no_image pick | `main-gen-A1-s5000-noimg-c240-20261210-071238-f0e12a` | 640 | 0 | 0 | done |
+| A1 s1000 T10 real pick D-055 | `main-gen-A1-s1000-img-c240-mlr1e-4-20261210-072011-b2325f` | 322 | 0 | 0 | done |
+| A1 s5000 T20 medoid pick | `main-gen-A1-s5000-medoid-c240-20261210-072031-f0e12a` | 640 | 0 | 0 | done |
+| A1 s1000 T10 no_image pick D-055 | `main-gen-A1-s1000-noimg-c240-mlr1e-4-20261210-072536-b2325f` | 322 | 0 | 0 | done |
+| A1 s5000 T20 opposite_label pick | `main-gen-A1-s5000-mism-opp-c240-20261210-072900-f0e12a` | 640 | 0 | 0 | done |
+| A1 s5000 T20 same_label pick | `main-gen-A1-s5000-mism-same-c240-20261210-073728-f0e12a` | 640 | 0 | 0 | done |
+| A1 s5000 T20 real e5 | `main-gen-A1-s5000-img-c600-20261210-074602-f0e12a` | 640 | 0 | 0 | done |
+| A1 s5000 T20 no_image e5 | `main-gen-A1-s5000-noimg-c600-20261210-075503-f0e12a` | 640 | 0 | 0 | done |
+| A1 s5000 T10 real pick | `main-gen-A1-s5000-img-c240-20261210-080302-f0e12a` | 322 | 0 | 0 | done |
+| A1 s5000 T10 no_image pick | `main-gen-A1-s5000-noimg-c240-20261210-080805-f0e12a` | 322 | 0 | 0 | done |
+| A1 s5000 T10 medoid pick | `main-gen-A1-s5000-medoid-c240-20261210-081254-f0e12a` | 322 | 0 | 0 | done |
+| A1 s5000 T10 opposite_label pick | `main-gen-A1-s5000-mism-opp-c240-20261210-081804-f0e12a` | 322 | 0 | 0 | done |
+| A1 s5000 T10 same_label pick | `main-gen-A1-s5000-mism-same-c240-20261210-082311-f0e12a` | 322 | 0 | 0 | done |
+| A1 s5000 T10 real e5 | `main-gen-A1-s5000-img-c600-20261210-082820-f0e12a` | 322 | 1 | 0 | done |
+| A1 s5000 T10 no_image e5 | `main-gen-A1-s5000-noimg-c600-20261210-083350-f0e12a` | 322 | 0 | 0 | done |
+| Bt s5000 T20 no_image pick | `main-gen-Bt-s5000-noimg-c240-20261210-083856-23a1f6` | 640 | 0 | 0 | done |
+| Bt s5000 T20 no_image e5 | `main-gen-Bt-s5000-noimg-c600-20261210-084632-23a1f6` | 640 | 0 | 0 | done |
+| Bt s5000 T10 no_image pick | `main-gen-Bt-s5000-noimg-c240-20261210-085451-23a1f6` | 322 | 0 | 0 | done |
+| Bt s5000 T10 no_image e5 | `main-gen-Bt-s5000-noimg-c600-20261210-085924-23a1f6` | 322 | 0 | 0 | done |
+
+**D-093 cap-hit read (> 0.01 of a V pass in its arm's trained condition at max_new_tokens -> inspect each hit before any score):** no gated pass above
+
+Above the rate, reported only (image-withheld or test passes; counted malformed, D-240; never a reason to change the cap): none
+
+## Score runs
+| gen run | score run | result |
+|---|---|---|
+| `main-gen-A1-s2000-img-c240-20261210-025935-f0e12a` | `None` | failed (see the lane log) |
+
+**D-255 probe:** `main-probe-20261210-090420`
+
+**Not run here (code not on main yet; separate jobs):** teacher-forced dlogP driver call (run vlsft.nll --condition opposite_label|same_label --slice T; D-255 §7.10); N5 flip (D-110, D-122; C-2)
+
+**STOPPED:** MainGenError: 1 step(s) failed, 0 planned pass(es) missing; the report lists them
+Finished passes are kept and pushed; a finished job is never re-run (rule 27). Unscored passes of a --no-score job: `python -m vlsft.main_gen --stage <S> --gpus 0 1 --score-from <its analysis ID>`.

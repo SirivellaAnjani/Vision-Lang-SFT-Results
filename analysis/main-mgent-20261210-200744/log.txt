@@ -1,0 +1,11 @@
+2026-12-10 13:07:47,681 INFO main_gen: run [score main-gen-A1-s2000-img-c240-20261210-025935-f0e12a]: /localscratch/anjani.9775993.0/envs/score/bin/python /project/6097773/anjani/dlproject/code-drac/score/score.py --stage main --device cuda:0 --out-file /localscratch/anjani.9775993.0/mgen-out-c7hobhpv.txt gen --runs main-gen-A1-s2000-img-c240-20261210-025935-f0e12a
+2026-12-10 13:12:47,904 INFO main_gen: [score main-gen-A1-s2000-img-c240-20261210-025935-f0e12a] still running: 5 min, CPU 302 s, no CPU progress for 0 min
+2026-12-10 13:17:48,119 INFO main_gen: [score main-gen-A1-s2000-img-c240-20261210-025935-f0e12a] still running: 10 min, CPU 601 s, no CPU progress for 0 min
+2026-12-10 13:22:48,451 INFO main_gen: [score main-gen-A1-s2000-img-c240-20261210-025935-f0e12a] still running: 15 min, CPU 899 s, no CPU progress for 0 min
+2026-12-10 13:27:48,824 INFO main_gen: [score main-gen-A1-s2000-img-c240-20261210-025935-f0e12a] still running: 20 min, CPU 1198 s, no CPU progress for 0 min
+2026-12-10 13:32:49,138 INFO main_gen: [score main-gen-A1-s2000-img-c240-20261210-025935-f0e12a] still running: 25 min, CPU 1497 s, no CPU progress for 0 min
+2026-12-10 13:37:49,358 INFO main_gen: [score main-gen-A1-s2000-img-c240-20261210-025935-f0e12a] still running: 30 min, CPU 1795 s, no CPU progress for 0 min
+2026-12-10 13:42:49,931 INFO main_gen: [score main-gen-A1-s2000-img-c240-20261210-025935-f0e12a] still running: 35 min, CPU 2092 s, no CPU progress for 0 min
+2026-12-10 13:45:16,059 INFO main_gen: score FAILED: main-gen-A1-s2000-img-c240-20261210-025935-f0e12a
+2026-12-10 13:45:16,059 INFO main_gen: parallel scoring wave had failed job(s); stopping remaining waves
+2026-12-10 13:45:16,059 INFO main_gen: main_gen STOPPED: MainGenError: 1 step(s) failed, 0 planned pass(es) missing; the report lists them
