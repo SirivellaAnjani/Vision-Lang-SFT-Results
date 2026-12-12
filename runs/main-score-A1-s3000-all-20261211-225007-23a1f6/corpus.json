@@ -1,0 +1,28 @@
+[
+  {
+    "bleu4_corpus": 0.3092371847541095,
+    "chexbert_macro_f1_all": 0.5524251856730257,
+    "chexbert_macro_f1_top5": 0.5230149404062447,
+    "chexbert_micro_f1_all": 0.8188105117565698,
+    "chexbert_micro_f1_top5": 0.5967741935483871,
+    "donor_pass": null,
+    "form": "raw",
+    "group": "main-gen-A1-s3000-medoid-c240-20261210-061320-f0e12a|medoid|None|raw",
+    "input_condition": "medoid",
+    "n": 322,
+    "run_id": "main-gen-A1-s3000-medoid-c240-20261210-061320-f0e12a"
+  },
+  {
+    "bleu4_corpus": 0.3160600240056552,
+    "chexbert_macro_f1_all": 0.5515797750450063,
+    "chexbert_macro_f1_top5": 0.5206477906477907,
+    "chexbert_micro_f1_all": 0.8188105117565698,
+    "chexbert_micro_f1_top5": 0.5967741935483871,
+    "donor_pass": null,
+    "form": "stripped",
+    "group": "main-gen-A1-s3000-medoid-c240-20261210-061320-f0e12a|medoid|None|stripped",
+    "input_condition": "medoid",
+    "n": 322,
+    "run_id": "main-gen-A1-s3000-medoid-c240-20261210-061320-f0e12a"
+  }
+]
