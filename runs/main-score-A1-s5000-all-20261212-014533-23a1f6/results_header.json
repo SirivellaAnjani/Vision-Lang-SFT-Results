@@ -1,0 +1,45 @@
+{
+  "cache_key": "scored_strings",
+  "forms": [
+    "stripped",
+    "raw"
+  ],
+  "green": {
+    "batch_size": 1,
+    "do_sample": false,
+    "dtype": "float16",
+    "make_prompt_max_words": 300,
+    "max_length": 2048,
+    "num_gpus": 1,
+    "revision": "832389d56bbd45a36bbd61dfa4f0be76e99f1dad"
+  },
+  "model_sha256_files": {
+    "GREEN-RadLlama2-7b-832389d5.sha256": "69a098ea6009eaa418a305eacb9b85dfb8be7a9c20885309a32e1d352b82385f",
+    "scorers-v1.sha256": "9bc3e476a803769097605c32858dc2a6ca30bd12730eb1f51d1f125c62143f2b"
+  },
+  "none_pattern": {
+    "errors": "^\\s*(?:None\\.?\\s*$|No\\b[^\\n]*\\berrors?\\b)",
+    "matched": "^\\s*(?:None\\.?\\s*$|No\\b[^\\n]*\\bfindings?\\b)"
+  },
+  "parse_rule": "strict_template_v2",
+  "radeval": {
+    "commit": null,
+    "url": null,
+    "version": "2.2.2"
+  },
+  "removed_metrics": [
+    "radcliq",
+    "radgraph_radcliq"
+  ],
+  "score_lock_sha256": "dac15381f698aaa6a55d70605cce67979112533085769f588c579962899c7687",
+  "scoring_code_version": 3,
+  "text_rules": "normalize_ws_v1+strip_xxxx_v1",
+  "timing": {
+    "gpu_peak_allocated_gib": 14.772051334381104,
+    "gpu_peak_reserved_gib": 14.876953125,
+    "green_pairs_judged": 150,
+    "green_seconds": 697.5291201448999,
+    "green_seconds_per_pair": 4.6501941342993325
+  },
+  "too_short_threshold": 2.0
+}
