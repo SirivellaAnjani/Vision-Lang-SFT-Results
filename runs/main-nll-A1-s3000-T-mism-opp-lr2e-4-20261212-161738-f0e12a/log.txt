@@ -1,0 +1,1 @@
+2026-12-12 09:20:09,341 INFO nll: step 240: token-averaged T opposite_label loss 0.916651 (146 s)

@@ -1,0 +1,10 @@
+{
+  "slice": "T",
+  "n_cases": 962,
+  "autocast_bf16": true,
+  "condition": "opposite_label",
+  "arm_own_condition": false,
+  "merger_lr": 1e-05,
+  "donor_map_sha256": "5a45114d40dea8f7de9cb0177d112869e9a4c368692327d9595a8e200fe3ecb0",
+  "loss_step240": 0.9166514629945633
+}
