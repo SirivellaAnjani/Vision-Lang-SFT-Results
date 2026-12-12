@@ -1,0 +1,30 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "f0e12ae3d36726efbc453910f895c35b8c903349412bd631b11facf8aae0f5b3",
+  "checkpoint": null,
+  "checkpoints": {
+    "1000": "runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a/checkpoints/checkpoint-240",
+    "2000": "runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a/checkpoints/checkpoint-240",
+    "3000": "runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a/checkpoints/checkpoint-240",
+    "4000": "runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a/checkpoints/checkpoint-240",
+    "5000": "runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a/checkpoints/checkpoint-240"
+  },
+  "determinism": "vit+merger eval + grouped 5-fold CV (ir_analysis/probe_cv, boot_main)",
+  "f6_tag": "a08ccbfa91e7be2ceccd4d1525946080b18ceeeb",
+  "parent_run": null,
+  "pilot": false,
+  "run_id": "main-probe-20261210-090420",
+  "started": "2026-12-10T09:04:20+00:00",
+  "timestamp_zone": "UTC",
+  "v_from": "main-mgenv-20261210-010525"
+}

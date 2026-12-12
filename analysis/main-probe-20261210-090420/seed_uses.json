@@ -1,0 +1,6 @@
+{
+  "ir_analysis": [
+    "boot_main",
+    "probe_cv"
+  ]
+}

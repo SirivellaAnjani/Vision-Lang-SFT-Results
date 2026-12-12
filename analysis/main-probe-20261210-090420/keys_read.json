@@ -1,0 +1,15 @@
+[
+  "analysis.final.ir_candidates",
+  "data.source.local_dir",
+  "data.source.shard_sha256",
+  "frozen.split",
+  "generation.autocast_bf16",
+  "merger.lr",
+  "merger.train",
+  "optim.lr",
+  "processor.max_pixels",
+  "processor.min_pixels",
+  "sched.type",
+  "seeds.ir_analysis",
+  "seeds.main"
+]
