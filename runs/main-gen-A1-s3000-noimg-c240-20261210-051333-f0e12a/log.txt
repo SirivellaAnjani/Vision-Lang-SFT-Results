@@ -1,0 +1,1 @@
+2026-12-09 22:13:34,638 INFO generate: no-image template check passed on 640 inputs (configs/noimg_template-v1.json)
