@@ -1,0 +1,1 @@
+2026-12-10 00:20:32,020 INFO generate: medoid pass: uid 3347, grid [1, 40, 48] (medoid-v1)
