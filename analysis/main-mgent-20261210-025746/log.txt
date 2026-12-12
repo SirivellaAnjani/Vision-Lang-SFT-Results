@@ -1,0 +1,396 @@
+2026-12-09 19:57:52,550 INFO main_gen: 94 passes on cards ['0', '1']
+2026-12-09 19:57:52,551 INFO main_gen: gen A1 s1000 T20 real pick checkpoint-240 on cuda:0
+2026-12-09 19:57:52,552 INFO main_gen: gen A1 s2000 T20 real pick checkpoint-240 on cuda:1
+2026-12-09 19:57:52,552 INFO main_gen: run [A1 s1000 T20 real pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-240 --slice T20 --condition real --out-file ...
+2026-12-09 19:57:52,553 INFO main_gen: run [A1 s2000 T20 real pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-240 --slice T20 --condition real --out-file ...
+2026-12-09 20:02:53,386 INFO main_gen: [A1 s1000 T20 real pick checkpoint-240] still running: 5 min, CPU 332 s, no CPU progress for 0 min
+2026-12-09 20:02:53,390 INFO main_gen: [A1 s2000 T20 real pick checkpoint-240] still running: 5 min, CPU 330 s, no CPU progress for 0 min
+2026-12-09 20:06:59,536 INFO main_gen: gen done: A1 s2000 T20 real pick checkpoint-240: main-gen-A1-s2000-img-c240-20261210-025935-f0e12a, n 640, cap 1
+2026-12-09 20:06:59,536 INFO main_gen: gen A1 s2000 T20 no_image pick checkpoint-240 on cuda:1
+2026-12-09 20:06:59,536 INFO main_gen: run [A1 s2000 T20 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-240 --slice T20 --condition no_image --out-file ...
+2026-12-09 20:07:18,755 INFO main_gen: gen done: A1 s1000 T20 real pick checkpoint-240: main-gen-A1-s1000-img-c240-20261210-025933-f0e12a, n 640, cap 0
+2026-12-09 20:07:18,755 INFO main_gen: gen A1 s1000 T20 no_image pick checkpoint-240 on cuda:0
+2026-12-09 20:07:18,755 INFO main_gen: run [A1 s1000 T20 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-240 --slice T20 --condition no_image --out-file ...
+2026-12-09 20:11:59,759 INFO main_gen: [A1 s2000 T20 no_image pick checkpoint-240] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-09 20:12:18,980 INFO main_gen: [A1 s1000 T20 no_image pick checkpoint-240] still running: 5 min, CPU 346 s, no CPU progress for 0 min
+2026-12-09 20:15:06,366 INFO main_gen: gen done: A1 s2000 T20 no_image pick checkpoint-240: main-gen-A1-s2000-noimg-c240-20261210-030830-f0e12a, n 640, cap 0
+2026-12-09 20:15:06,366 INFO main_gen: gen A1 s2000 T20 medoid pick checkpoint-240 on cuda:1
+2026-12-09 20:15:06,366 INFO main_gen: run [A1 s2000 T20 medoid pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-240 --slice T20 --condition medoid --out-file ...
+2026-12-09 20:15:45,415 INFO main_gen: gen done: A1 s1000 T20 no_image pick checkpoint-240: main-gen-A1-s1000-noimg-c240-20261210-030847-f0e12a, n 640, cap 0
+2026-12-09 20:15:45,415 INFO main_gen: gen A1 s1000 T20 medoid pick checkpoint-240 on cuda:0
+2026-12-09 20:15:45,415 INFO main_gen: run [A1 s1000 T20 medoid pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-240 --slice T20 --condition medoid --out-file ...
+2026-12-09 20:20:06,591 INFO main_gen: [A1 s2000 T20 medoid pick checkpoint-240] still running: 5 min, CPU 345 s, no CPU progress for 0 min
+2026-12-09 20:20:45,642 INFO main_gen: [A1 s1000 T20 medoid pick checkpoint-240] still running: 5 min, CPU 346 s, no CPU progress for 0 min
+2026-12-09 20:24:11,089 INFO main_gen: gen done: A1 s2000 T20 medoid pick checkpoint-240: main-gen-A1-s2000-medoid-c240-20261210-031636-f0e12a, n 640, cap 0
+2026-12-09 20:24:11,089 INFO main_gen: gen A1 s2000 T20 opposite_label pick checkpoint-240 on cuda:1
+2026-12-09 20:24:11,089 INFO main_gen: run [A1 s2000 T20 opposite_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-240 --slice T20 --condition opposite_label --donor-map ...
+2026-12-09 20:25:05,367 INFO main_gen: gen done: A1 s1000 T20 medoid pick checkpoint-240: main-gen-A1-s1000-medoid-c240-20261210-031713-f0e12a, n 640, cap 0
+2026-12-09 20:25:05,367 INFO main_gen: gen A1 s1000 T20 opposite_label pick checkpoint-240 on cuda:0
+2026-12-09 20:25:05,367 INFO main_gen: run [A1 s1000 T20 opposite_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-240 --slice T20 --condition opposite_label --donor-map ...
+2026-12-09 20:29:11,310 INFO main_gen: [A1 s2000 T20 opposite_label pick checkpoint-240] still running: 5 min, CPU 348 s, no CPU progress for 0 min
+2026-12-09 20:30:05,593 INFO main_gen: [A1 s1000 T20 opposite_label pick checkpoint-240] still running: 5 min, CPU 348 s, no CPU progress for 0 min
+2026-12-09 20:33:05,812 INFO main_gen: gen done: A1 s2000 T20 opposite_label pick checkpoint-240: main-gen-A1-s2000-mism-opp-c240-20261210-032539-f0e12a, n 640, cap 1
+2026-12-09 20:33:05,812 INFO main_gen: gen A1 s2000 T20 same_label pick checkpoint-240 on cuda:1
+2026-12-09 20:33:05,812 INFO main_gen: run [A1 s2000 T20 same_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-240 --slice T20 --condition same_label --donor-map ...
+2026-12-09 20:34:17,153 INFO main_gen: gen done: A1 s1000 T20 opposite_label pick checkpoint-240: main-gen-A1-s1000-mism-opp-c240-20261210-032633-f0e12a, n 640, cap 0
+2026-12-09 20:34:17,153 INFO main_gen: gen A1 s1000 T20 same_label pick checkpoint-240 on cuda:0
+2026-12-09 20:34:17,153 INFO main_gen: run [A1 s1000 T20 same_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-240 --slice T20 --condition same_label --donor-map ...
+2026-12-09 20:38:06,466 INFO main_gen: [A1 s2000 T20 same_label pick checkpoint-240] still running: 5 min, CPU 346 s, no CPU progress for 0 min
+2026-12-09 20:39:17,378 INFO main_gen: [A1 s1000 T20 same_label pick checkpoint-240] still running: 5 min, CPU 346 s, no CPU progress for 0 min
+2026-12-09 20:42:03,734 INFO main_gen: gen done: A1 s2000 T20 same_label pick checkpoint-240: main-gen-A1-s2000-mism-same-c240-20261210-033435-f0e12a, n 640, cap 0
+2026-12-09 20:42:03,734 INFO main_gen: gen A1 s2000 T20 real e5 checkpoint-600 on cuda:1
+2026-12-09 20:42:03,734 INFO main_gen: run [A1 s2000 T20 real e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-600 --slice T20 --condition real --out-file ...
+2026-12-09 20:43:34,045 INFO main_gen: gen done: A1 s1000 T20 same_label pick checkpoint-240: main-gen-A1-s1000-mism-same-c240-20261210-033545-f0e12a, n 640, cap 0
+2026-12-09 20:43:34,045 INFO main_gen: gen A1 s1000 T20 real e5 checkpoint-600 on cuda:0
+2026-12-09 20:43:34,045 INFO main_gen: run [A1 s1000 T20 real e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-600 --slice T20 --condition real --out-file ...
+2026-12-09 20:47:03,972 INFO main_gen: [A1 s2000 T20 real e5 checkpoint-600] still running: 5 min, CPU 335 s, no CPU progress for 0 min
+2026-12-09 20:48:34,268 INFO main_gen: [A1 s1000 T20 real e5 checkpoint-600] still running: 5 min, CPU 340 s, no CPU progress for 0 min
+2026-12-09 20:51:14,781 INFO main_gen: gen done: A1 s2000 T20 real e5 checkpoint-600: main-gen-A1-s2000-img-c600-20261210-034345-f0e12a, n 640, cap 0
+2026-12-09 20:51:14,781 INFO main_gen: gen A1 s2000 T20 no_image e5 checkpoint-600 on cuda:1
+2026-12-09 20:51:14,782 INFO main_gen: run [A1 s2000 T20 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-600 --slice T20 --condition no_image --out-file ...
+2026-12-09 20:52:51,042 INFO main_gen: gen done: A1 s1000 T20 real e5 checkpoint-600: main-gen-A1-s1000-img-c600-20261210-034511-f0e12a, n 640, cap 0
+2026-12-09 20:52:51,042 INFO main_gen: gen A1 s1000 T20 no_image e5 checkpoint-600 on cuda:0
+2026-12-09 20:52:51,043 INFO main_gen: run [A1 s1000 T20 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-600 --slice T20 --condition no_image --out-file ...
+2026-12-09 20:56:15,002 INFO main_gen: [A1 s2000 T20 no_image e5 checkpoint-600] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-09 20:57:51,264 INFO main_gen: [A1 s1000 T20 no_image e5 checkpoint-600] still running: 5 min, CPU 343 s, no CPU progress for 0 min
+2026-12-09 20:59:24,761 INFO main_gen: gen done: A1 s2000 T20 no_image e5 checkpoint-600: main-gen-A1-s2000-noimg-c600-20261210-035244-f0e12a, n 640, cap 0
+2026-12-09 20:59:24,761 INFO main_gen: gen A1 s2000 T10 real pick checkpoint-240 on cuda:1
+2026-12-09 20:59:24,761 INFO main_gen: run [A1 s2000 T10 real pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-240 --slice T10 --condition real --out-file ...
+2026-12-09 21:00:48,931 INFO main_gen: gen done: A1 s1000 T20 no_image e5 checkpoint-600: main-gen-A1-s1000-noimg-c600-20261210-035420-f0e12a, n 640, cap 0
+2026-12-09 21:00:48,931 INFO main_gen: gen A1 s1000 T10 real pick checkpoint-240 on cuda:0
+2026-12-09 21:00:48,931 INFO main_gen: run [A1 s1000 T10 real pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-240 --slice T10 --condition real --out-file ...
+2026-12-09 21:04:24,982 INFO main_gen: [A1 s2000 T10 real pick checkpoint-240] still running: 5 min, CPU 342 s, no CPU progress for 0 min
+2026-12-09 21:04:42,373 INFO main_gen: gen done: A1 s2000 T10 real pick checkpoint-240: main-gen-A1-s2000-img-c240-20261210-040058-f0e12a, n 322, cap 0
+2026-12-09 21:04:42,373 INFO main_gen: gen A1 s2000 T10 no_image pick checkpoint-240 on cuda:1
+2026-12-09 21:04:42,373 INFO main_gen: run [A1 s2000 T10 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-240 --slice T10 --condition no_image --out-file ...
+2026-12-09 21:05:49,155 INFO main_gen: [A1 s1000 T10 real pick checkpoint-240] still running: 5 min, CPU 346 s, no CPU progress for 0 min
+2026-12-09 21:06:18,914 INFO main_gen: gen done: A1 s1000 T10 real pick checkpoint-240: main-gen-A1-s1000-img-c240-20261210-040222-f0e12a, n 322, cap 0
+2026-12-09 21:06:18,914 INFO main_gen: gen A1 s1000 T10 no_image pick checkpoint-240 on cuda:0
+2026-12-09 21:06:18,914 INFO main_gen: run [A1 s1000 T10 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-240 --slice T10 --condition no_image --out-file ...
+2026-12-09 21:09:37,527 INFO main_gen: gen done: A1 s2000 T10 no_image pick checkpoint-240: main-gen-A1-s2000-noimg-c240-20261210-040610-f0e12a, n 322, cap 0
+2026-12-09 21:09:37,527 INFO main_gen: gen A1 s2000 T10 medoid pick checkpoint-240 on cuda:1
+2026-12-09 21:09:37,528 INFO main_gen: run [A1 s2000 T10 medoid pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-240 --slice T10 --condition medoid --out-file ...
+2026-12-09 21:11:19,137 INFO main_gen: [A1 s1000 T10 no_image pick checkpoint-240] still running: 5 min, CPU 348 s, no CPU progress for 0 min
+2026-12-09 21:11:19,602 INFO main_gen: gen done: A1 s1000 T10 no_image pick checkpoint-240: main-gen-A1-s1000-noimg-c240-20261210-040747-f0e12a, n 322, cap 1
+2026-12-09 21:11:19,603 INFO main_gen: gen A1 s1000 T10 medoid pick checkpoint-240 on cuda:0
+2026-12-09 21:11:19,603 INFO main_gen: run [A1 s1000 T10 medoid pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-240 --slice T10 --condition medoid --out-file ...
+2026-12-09 21:14:37,748 INFO main_gen: [A1 s2000 T10 medoid pick checkpoint-240] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-09 21:14:55,089 INFO main_gen: gen done: A1 s2000 T10 medoid pick checkpoint-240: main-gen-A1-s2000-medoid-c240-20261210-041110-f0e12a, n 322, cap 0
+2026-12-09 21:14:55,089 INFO main_gen: gen A1 s2000 T10 opposite_label pick checkpoint-240 on cuda:1
+2026-12-09 21:14:55,089 INFO main_gen: run [A1 s2000 T10 opposite_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-240 --slice T10 --condition opposite_label --donor-map ...
+2026-12-09 21:16:19,825 INFO main_gen: [A1 s1000 T10 medoid pick checkpoint-240] still running: 5 min, CPU 348 s, no CPU progress for 0 min
+2026-12-09 21:16:48,032 INFO main_gen: gen done: A1 s1000 T10 medoid pick checkpoint-240: main-gen-A1-s1000-medoid-c240-20261210-041248-f0e12a, n 322, cap 1
+2026-12-09 21:16:48,032 INFO main_gen: gen A1 s1000 T10 opposite_label pick checkpoint-240 on cuda:0
+2026-12-09 21:16:48,032 INFO main_gen: run [A1 s1000 T10 opposite_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-240 --slice T10 --condition opposite_label --donor-map ...
+2026-12-09 21:19:55,311 INFO main_gen: [A1 s2000 T10 opposite_label pick checkpoint-240] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-09 21:20:14,452 INFO main_gen: gen done: A1 s2000 T10 opposite_label pick checkpoint-240: main-gen-A1-s2000-mism-opp-c240-20261210-041624-f0e12a, n 322, cap 0
+2026-12-09 21:20:14,453 INFO main_gen: gen A1 s2000 T10 same_label pick checkpoint-240 on cuda:1
+2026-12-09 21:20:14,453 INFO main_gen: run [A1 s2000 T10 same_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-240 --slice T10 --condition same_label --donor-map ...
+2026-12-09 21:21:48,254 INFO main_gen: [A1 s1000 T10 opposite_label pick checkpoint-240] still running: 5 min, CPU 346 s, no CPU progress for 0 min
+2026-12-09 21:22:16,663 INFO main_gen: gen done: A1 s1000 T10 opposite_label pick checkpoint-240: main-gen-A1-s1000-mism-opp-c240-20261210-041817-f0e12a, n 322, cap 1
+2026-12-09 21:22:16,663 INFO main_gen: gen A1 s1000 T10 same_label pick checkpoint-240 on cuda:0
+2026-12-09 21:22:16,663 INFO main_gen: run [A1 s1000 T10 same_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-240 --slice T10 --condition same_label --donor-map ...
+2026-12-09 21:25:14,674 INFO main_gen: [A1 s2000 T10 same_label pick checkpoint-240] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-09 21:25:26,205 INFO main_gen: gen done: A1 s2000 T10 same_label pick checkpoint-240: main-gen-A1-s2000-mism-same-c240-20261210-042141-f0e12a, n 322, cap 0
+2026-12-09 21:25:26,206 INFO main_gen: gen A1 s2000 T10 real e5 checkpoint-600 on cuda:1
+2026-12-09 21:25:26,206 INFO main_gen: run [A1 s2000 T10 real e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-600 --slice T10 --condition real --out-file ...
+2026-12-09 21:27:16,885 INFO main_gen: [A1 s1000 T10 same_label pick checkpoint-240] still running: 5 min, CPU 348 s, no CPU progress for 0 min
+2026-12-09 21:27:45,444 INFO main_gen: gen done: A1 s1000 T10 same_label pick checkpoint-240: main-gen-A1-s1000-mism-same-c240-20261210-042345-f0e12a, n 322, cap 1
+2026-12-09 21:27:45,444 INFO main_gen: gen A1 s1000 T10 real e5 checkpoint-600 on cuda:0
+2026-12-09 21:27:45,444 INFO main_gen: run [A1 s1000 T10 real e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-600 --slice T10 --condition real --out-file ...
+2026-12-09 21:30:26,427 INFO main_gen: [A1 s2000 T10 real e5 checkpoint-600] still running: 5 min, CPU 340 s, no CPU progress for 0 min
+2026-12-09 21:30:49,276 INFO main_gen: gen done: A1 s2000 T10 real e5 checkpoint-600: main-gen-A1-s2000-img-c600-20261210-042703-f0e12a, n 322, cap 0
+2026-12-09 21:30:49,276 INFO main_gen: gen A1 s2000 T10 no_image e5 checkpoint-600 on cuda:1
+2026-12-09 21:30:49,276 INFO main_gen: run [A1 s2000 T10 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s2000-lr2e-4-20261209-122524-f0e12a --checkpoint checkpoint-600 --slice T10 --condition no_image --out-file ...
+2026-12-09 21:32:45,667 INFO main_gen: [A1 s1000 T10 real e5 checkpoint-600] still running: 5 min, CPU 342 s, no CPU progress for 0 min
+2026-12-09 21:33:07,965 INFO main_gen: gen done: A1 s1000 T10 real e5 checkpoint-600: main-gen-A1-s1000-img-c600-20261210-042920-f0e12a, n 322, cap 0
+2026-12-09 21:33:07,965 INFO main_gen: gen A1 s1000 T10 no_image e5 checkpoint-600 on cuda:0
+2026-12-09 21:33:07,966 INFO main_gen: run [A1 s1000 T10 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-20261209-122523-f0e12a --checkpoint checkpoint-600 --slice T10 --condition no_image --out-file ...
+2026-12-09 21:35:44,277 INFO main_gen: gen done: A1 s2000 T10 no_image e5 checkpoint-600: main-gen-A1-s2000-noimg-c600-20261210-043218-f0e12a, n 322, cap 0
+2026-12-09 21:35:44,277 INFO main_gen: gen Bt s2000 T20 no_image pick checkpoint-240 on cuda:1
+2026-12-09 21:35:44,278 INFO main_gen: run [Bt s2000 T20 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s2000-lr2e-4-20261209-123914-23a1f6 --checkpoint checkpoint-240 --slice T20 --condition no_image --out-file ...
+2026-12-09 21:37:55,854 INFO main_gen: gen done: A1 s1000 T10 no_image e5 checkpoint-600: main-gen-A1-s1000-noimg-c600-20261210-043436-f0e12a, n 322, cap 0
+2026-12-09 21:37:55,854 INFO main_gen: gen Bt s1000 T20 no_image pick checkpoint-240 on cuda:0
+2026-12-09 21:37:55,854 INFO main_gen: run [Bt s1000 T20 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s1000-lr2e-4-20261209-123846-23a1f6 --checkpoint checkpoint-240 --slice T20 --condition no_image --out-file ...
+2026-12-09 21:40:44,498 INFO main_gen: [Bt s2000 T20 no_image pick checkpoint-240] still running: 5 min, CPU 341 s, no CPU progress for 0 min
+2026-12-09 21:42:56,078 INFO main_gen: [Bt s1000 T20 no_image pick checkpoint-240] still running: 5 min, CPU 339 s, no CPU progress for 0 min
+2026-12-09 21:43:24,735 INFO main_gen: gen done: Bt s2000 T20 no_image pick checkpoint-240: main-gen-Bt-s2000-noimg-c240-20261210-043715-23a1f6, n 640, cap 1
+2026-12-09 21:43:24,735 INFO main_gen: gen Bt s2000 T20 no_image e5 checkpoint-600 on cuda:1
+2026-12-09 21:43:24,735 INFO main_gen: run [Bt s2000 T20 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s2000-lr2e-4-20261209-123914-23a1f6 --checkpoint checkpoint-600 --slice T20 --condition no_image --out-file ...
+2026-12-09 21:45:55,291 INFO main_gen: gen done: Bt s1000 T20 no_image pick checkpoint-240: main-gen-Bt-s1000-noimg-c240-20261210-043930-23a1f6, n 640, cap 0
+2026-12-09 21:45:55,292 INFO main_gen: gen Bt s1000 T20 no_image e5 checkpoint-600 on cuda:0
+2026-12-09 21:45:55,292 INFO main_gen: run [Bt s1000 T20 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s1000-lr2e-4-20261209-123846-23a1f6 --checkpoint checkpoint-600 --slice T20 --condition no_image --out-file ...
+2026-12-09 21:48:24,954 INFO main_gen: [Bt s2000 T20 no_image e5 checkpoint-600] still running: 5 min, CPU 341 s, no CPU progress for 0 min
+2026-12-09 21:50:55,515 INFO main_gen: [Bt s1000 T20 no_image e5 checkpoint-600] still running: 5 min, CPU 342 s, no CPU progress for 0 min
+2026-12-09 21:51:31,960 INFO main_gen: gen done: Bt s2000 T20 no_image e5 checkpoint-600: main-gen-Bt-s2000-noimg-c600-20261210-044459-23a1f6, n 640, cap 0
+2026-12-09 21:51:31,960 INFO main_gen: gen Bt s2000 T10 no_image pick checkpoint-240 on cuda:1
+2026-12-09 21:51:31,960 INFO main_gen: run [Bt s2000 T10 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s2000-lr2e-4-20261209-123914-23a1f6 --checkpoint checkpoint-240 --slice T10 --condition no_image --out-file ...
+2026-12-09 21:53:50,675 INFO main_gen: gen done: Bt s1000 T20 no_image e5 checkpoint-600: main-gen-Bt-s1000-noimg-c600-20261210-044728-23a1f6, n 640, cap 0
+2026-12-09 21:53:50,675 INFO main_gen: gen Bt s1000 T10 no_image pick checkpoint-240 on cuda:0
+2026-12-09 21:53:50,676 INFO main_gen: run [Bt s1000 T10 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s1000-lr2e-4-20261209-123846-23a1f6 --checkpoint checkpoint-240 --slice T10 --condition no_image --out-file ...
+2026-12-09 21:56:23,859 INFO main_gen: gen done: Bt s2000 T10 no_image pick checkpoint-240: main-gen-Bt-s2000-noimg-c240-20261210-045308-23a1f6, n 322, cap 0
+2026-12-09 21:56:23,859 INFO main_gen: gen Bt s2000 T10 no_image e5 checkpoint-600 on cuda:1
+2026-12-09 21:56:23,860 INFO main_gen: run [Bt s2000 T10 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s2000-lr2e-4-20261209-123914-23a1f6 --checkpoint checkpoint-600 --slice T10 --condition no_image --out-file ...
+2026-12-09 21:58:47,429 INFO main_gen: gen done: Bt s1000 T10 no_image pick checkpoint-240: main-gen-Bt-s1000-noimg-c240-20261210-045524-23a1f6, n 322, cap 0
+2026-12-09 21:58:47,430 INFO main_gen: gen Bt s1000 T10 no_image e5 checkpoint-600 on cuda:0
+2026-12-09 21:58:47,430 INFO main_gen: run [Bt s1000 T10 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s1000-lr2e-4-20261209-123846-23a1f6 --checkpoint checkpoint-600 --slice T10 --condition no_image --out-file ...
+2026-12-09 22:01:18,607 INFO main_gen: gen done: Bt s2000 T10 no_image e5 checkpoint-600: main-gen-Bt-s2000-noimg-c600-20261210-045757-23a1f6, n 322, cap 0
+2026-12-09 22:01:18,607 INFO main_gen: gen A1 s4000 T20 real pick checkpoint-240 on cuda:1
+2026-12-09 22:01:18,607 INFO main_gen: run [A1 s4000 T20 real pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-240 --slice T20 --condition real --out-file ...
+2026-12-09 22:03:42,932 INFO main_gen: gen done: Bt s1000 T10 no_image e5 checkpoint-600: main-gen-Bt-s1000-noimg-c600-20261210-050019-23a1f6, n 322, cap 0
+2026-12-09 22:03:42,932 INFO main_gen: gen A1 s3000 T20 real pick checkpoint-240 on cuda:0
+2026-12-09 22:03:42,933 INFO main_gen: run [A1 s3000 T20 real pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-240 --slice T20 --condition real --out-file ...
+2026-12-09 22:06:18,829 INFO main_gen: [A1 s4000 T20 real pick checkpoint-240] still running: 5 min, CPU 343 s, no CPU progress for 0 min
+2026-12-09 22:08:43,157 INFO main_gen: [A1 s3000 T20 real pick checkpoint-240] still running: 5 min, CPU 345 s, no CPU progress for 0 min
+2026-12-09 22:09:30,892 INFO main_gen: gen done: A1 s4000 T20 real pick checkpoint-240: main-gen-A1-s4000-img-c240-20261210-050250-f0e12a, n 640, cap 0
+2026-12-09 22:09:30,893 INFO main_gen: gen A1 s4000 T20 no_image pick checkpoint-240 on cuda:1
+2026-12-09 22:09:30,893 INFO main_gen: run [A1 s4000 T20 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-240 --slice T20 --condition no_image --out-file ...
+2026-12-09 22:12:03,233 INFO main_gen: gen done: A1 s3000 T20 real pick checkpoint-240: main-gen-A1-s3000-img-c240-20261210-050512-f0e12a, n 640, cap 0
+2026-12-09 22:12:03,233 INFO main_gen: gen A1 s3000 T20 no_image pick checkpoint-240 on cuda:0
+2026-12-09 22:12:03,234 INFO main_gen: run [A1 s3000 T20 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-240 --slice T20 --condition no_image --out-file ...
+2026-12-09 22:14:31,114 INFO main_gen: [A1 s4000 T20 no_image pick checkpoint-240] still running: 5 min, CPU 346 s, no CPU progress for 0 min
+2026-12-09 22:16:50,391 INFO main_gen: gen done: A1 s4000 T20 no_image pick checkpoint-240: main-gen-A1-s4000-noimg-c240-20261210-051100-f0e12a, n 640, cap 0
+2026-12-09 22:16:50,392 INFO main_gen: gen A1 s4000 T20 medoid pick checkpoint-240 on cuda:1
+2026-12-09 22:16:50,392 INFO main_gen: run [A1 s4000 T20 medoid pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-240 --slice T20 --condition medoid --out-file ...
+2026-12-09 22:17:03,457 INFO main_gen: [A1 s3000 T20 no_image pick checkpoint-240] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-09 22:19:21,236 INFO main_gen: gen done: A1 s3000 T20 no_image pick checkpoint-240: main-gen-A1-s3000-noimg-c240-20261210-051333-f0e12a, n 640, cap 0
+2026-12-09 22:19:21,237 INFO main_gen: gen A1 s3000 T20 medoid pick checkpoint-240 on cuda:0
+2026-12-09 22:19:21,237 INFO main_gen: run [A1 s3000 T20 medoid pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-240 --slice T20 --condition medoid --out-file ...
+2026-12-09 22:21:50,613 INFO main_gen: [A1 s4000 T20 medoid pick checkpoint-240] still running: 5 min, CPU 348 s, no CPU progress for 0 min
+2026-12-09 22:24:21,460 INFO main_gen: [A1 s3000 T20 medoid pick checkpoint-240] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-09 22:25:05,678 INFO main_gen: gen done: A1 s4000 T20 medoid pick checkpoint-240: main-gen-A1-s4000-medoid-c240-20261210-051818-f0e12a, n 640, cap 0
+2026-12-09 22:25:05,678 INFO main_gen: gen A1 s4000 T20 opposite_label pick checkpoint-240 on cuda:1
+2026-12-09 22:25:05,678 INFO main_gen: run [A1 s4000 T20 opposite_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-240 --slice T20 --condition opposite_label --donor-map ...
+2026-12-09 22:27:36,526 INFO main_gen: gen done: A1 s3000 T20 medoid pick checkpoint-240: main-gen-A1-s3000-medoid-c240-20261210-052049-f0e12a, n 640, cap 0
+2026-12-09 22:27:36,526 INFO main_gen: gen A1 s3000 T20 opposite_label pick checkpoint-240 on cuda:0
+2026-12-09 22:27:36,527 INFO main_gen: run [A1 s3000 T20 opposite_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-240 --slice T20 --condition opposite_label --donor-map ...
+2026-12-09 22:30:05,900 INFO main_gen: [A1 s4000 T20 opposite_label pick checkpoint-240] still running: 5 min, CPU 345 s, no CPU progress for 0 min
+2026-12-09 22:32:36,749 INFO main_gen: [A1 s3000 T20 opposite_label pick checkpoint-240] still running: 5 min, CPU 338 s, no CPU progress for 0 min
+2026-12-09 22:33:24,419 INFO main_gen: gen done: A1 s4000 T20 opposite_label pick checkpoint-240: main-gen-A1-s4000-mism-opp-c240-20261210-052638-f0e12a, n 640, cap 0
+2026-12-09 22:33:24,419 INFO main_gen: gen A1 s4000 T20 same_label pick checkpoint-240 on cuda:1
+2026-12-09 22:33:24,419 INFO main_gen: run [A1 s4000 T20 same_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-240 --slice T20 --condition same_label --donor-map ...
+2026-12-09 22:36:12,380 INFO main_gen: gen done: A1 s3000 T20 opposite_label pick checkpoint-240: main-gen-A1-s3000-mism-opp-c240-20261210-052915-f0e12a, n 640, cap 0
+2026-12-09 22:36:12,381 INFO main_gen: gen A1 s3000 T20 same_label pick checkpoint-240 on cuda:0
+2026-12-09 22:36:12,381 INFO main_gen: run [A1 s3000 T20 same_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-240 --slice T20 --condition same_label --donor-map ...
+2026-12-09 22:38:24,641 INFO main_gen: [A1 s4000 T20 same_label pick checkpoint-240] still running: 5 min, CPU 346 s, no CPU progress for 0 min
+2026-12-09 22:41:12,603 INFO main_gen: [A1 s3000 T20 same_label pick checkpoint-240] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-09 22:41:38,167 INFO main_gen: gen done: A1 s4000 T20 same_label pick checkpoint-240: main-gen-A1-s4000-mism-same-c240-20261210-053454-f0e12a, n 640, cap 0
+2026-12-09 22:41:38,167 INFO main_gen: gen A1 s4000 T20 real e5 checkpoint-600 on cuda:1
+2026-12-09 22:41:38,167 INFO main_gen: run [A1 s4000 T20 real e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-600 --slice T20 --condition real --out-file ...
+2026-12-09 22:44:39,336 INFO main_gen: gen done: A1 s3000 T20 same_label pick checkpoint-240: main-gen-A1-s3000-mism-same-c240-20261210-053742-f0e12a, n 640, cap 0
+2026-12-09 22:44:39,336 INFO main_gen: gen A1 s3000 T20 real e5 checkpoint-600 on cuda:0
+2026-12-09 22:44:39,336 INFO main_gen: run [A1 s3000 T20 real e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-600 --slice T20 --condition real --out-file ...
+2026-12-09 22:46:38,388 INFO main_gen: [A1 s4000 T20 real e5 checkpoint-600] still running: 5 min, CPU 337 s, no CPU progress for 0 min
+2026-12-09 22:49:39,553 INFO main_gen: [A1 s3000 T20 real e5 checkpoint-600] still running: 5 min, CPU 339 s, no CPU progress for 0 min
+2026-12-09 22:50:52,747 INFO main_gen: gen done: A1 s4000 T20 real e5 checkpoint-600: main-gen-A1-s4000-img-c600-20261210-054314-f0e12a, n 640, cap 0
+2026-12-09 22:50:52,747 INFO main_gen: gen A1 s4000 T20 no_image e5 checkpoint-600 on cuda:1
+2026-12-09 22:50:52,748 INFO main_gen: run [A1 s4000 T20 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-600 --slice T20 --condition no_image --out-file ...
+2026-12-09 22:53:45,351 INFO main_gen: gen done: A1 s3000 T20 real e5 checkpoint-600: main-gen-A1-s3000-img-c600-20261210-054614-f0e12a, n 640, cap 1
+2026-12-09 22:53:45,351 INFO main_gen: gen A1 s3000 T20 no_image e5 checkpoint-600 on cuda:0
+2026-12-09 22:53:45,351 INFO main_gen: run [A1 s3000 T20 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-600 --slice T20 --condition no_image --out-file ...
+2026-12-09 22:55:52,971 INFO main_gen: [A1 s4000 T20 no_image e5 checkpoint-600] still running: 5 min, CPU 340 s, no CPU progress for 0 min
+2026-12-09 22:58:45,574 INFO main_gen: [A1 s3000 T20 no_image e5 checkpoint-600] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-09 22:59:22,062 INFO main_gen: gen done: A1 s4000 T20 no_image e5 checkpoint-600: main-gen-A1-s4000-noimg-c600-20261210-055226-f0e12a, n 640, cap 0
+2026-12-09 22:59:22,062 INFO main_gen: gen A1 s4000 T10 real pick checkpoint-240 on cuda:1
+2026-12-09 22:59:22,062 INFO main_gen: run [A1 s4000 T10 real pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-240 --slice T10 --condition real --out-file ...
+2026-12-09 23:02:05,251 INFO main_gen: gen done: A1 s3000 T20 no_image e5 checkpoint-600: main-gen-A1-s3000-noimg-c600-20261210-055514-f0e12a, n 640, cap 1
+2026-12-09 23:02:05,251 INFO main_gen: gen A1 s3000 T10 real pick checkpoint-240 on cuda:0
+2026-12-09 23:02:05,251 INFO main_gen: run [A1 s3000 T10 real pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-240 --slice T10 --condition real --out-file ...
+2026-12-09 23:04:22,282 INFO main_gen: [A1 s4000 T10 real pick checkpoint-240] still running: 5 min, CPU 342 s, no CPU progress for 0 min
+2026-12-09 23:04:34,115 INFO main_gen: gen done: A1 s4000 T10 real pick checkpoint-240: main-gen-A1-s4000-img-c240-20261210-060055-f0e12a, n 322, cap 0
+2026-12-09 23:04:34,115 INFO main_gen: gen A1 s4000 T10 no_image pick checkpoint-240 on cuda:1
+2026-12-09 23:04:34,115 INFO main_gen: run [A1 s4000 T10 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-240 --slice T10 --condition no_image --out-file ...
+2026-12-09 23:07:05,473 INFO main_gen: [A1 s3000 T10 real pick checkpoint-240] still running: 5 min, CPU 341 s, no CPU progress for 0 min
+2026-12-09 23:07:13,750 INFO main_gen: gen done: A1 s3000 T10 real pick checkpoint-240: main-gen-A1-s3000-img-c240-20261210-060339-f0e12a, n 322, cap 0
+2026-12-09 23:07:13,750 INFO main_gen: gen A1 s3000 T10 no_image pick checkpoint-240 on cuda:0
+2026-12-09 23:07:13,750 INFO main_gen: run [A1 s3000 T10 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-240 --slice T10 --condition no_image --out-file ...
+2026-12-09 23:09:16,897 INFO main_gen: gen done: A1 s4000 T10 no_image pick checkpoint-240: main-gen-A1-s4000-noimg-c240-20261210-060603-f0e12a, n 322, cap 0
+2026-12-09 23:09:16,897 INFO main_gen: gen A1 s4000 T10 medoid pick checkpoint-240 on cuda:1
+2026-12-09 23:09:16,898 INFO main_gen: run [A1 s4000 T10 medoid pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-240 --slice T10 --condition medoid --out-file ...
+2026-12-09 23:11:51,326 INFO main_gen: gen done: A1 s3000 T10 no_image pick checkpoint-240: main-gen-A1-s3000-noimg-c240-20261210-060842-f0e12a, n 322, cap 0
+2026-12-09 23:11:51,326 INFO main_gen: gen A1 s3000 T10 medoid pick checkpoint-240 on cuda:0
+2026-12-09 23:11:51,327 INFO main_gen: run [A1 s3000 T10 medoid pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-240 --slice T10 --condition medoid --out-file ...
+2026-12-09 23:14:17,119 INFO main_gen: [A1 s4000 T10 medoid pick checkpoint-240] still running: 5 min, CPU 346 s, no CPU progress for 0 min
+2026-12-09 23:14:23,143 INFO main_gen: gen done: A1 s4000 T10 medoid pick checkpoint-240: main-gen-A1-s4000-medoid-c240-20261210-061044-f0e12a, n 322, cap 0
+2026-12-09 23:14:23,143 INFO main_gen: gen A1 s4000 T10 opposite_label pick checkpoint-240 on cuda:1
+2026-12-09 23:14:23,143 INFO main_gen: run [A1 s4000 T10 opposite_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-240 --slice T10 --condition opposite_label --donor-map ...
+2026-12-09 23:16:51,548 INFO main_gen: [A1 s3000 T10 medoid pick checkpoint-240] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-09 23:16:53,265 INFO main_gen: gen done: A1 s3000 T10 medoid pick checkpoint-240: main-gen-A1-s3000-medoid-c240-20261210-061320-f0e12a, n 322, cap 0
+2026-12-09 23:16:53,265 INFO main_gen: gen A1 s3000 T10 opposite_label pick checkpoint-240 on cuda:0
+2026-12-09 23:16:53,266 INFO main_gen: run [A1 s3000 T10 opposite_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-240 --slice T10 --condition opposite_label --donor-map ...
+2026-12-09 23:19:23,454 INFO main_gen: [A1 s4000 T10 opposite_label pick checkpoint-240] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-09 23:19:26,774 INFO main_gen: gen done: A1 s4000 T10 opposite_label pick checkpoint-240: main-gen-A1-s4000-mism-opp-c240-20261210-061553-f0e12a, n 322, cap 0
+2026-12-09 23:19:26,774 INFO main_gen: gen A1 s4000 T10 same_label pick checkpoint-240 on cuda:1
+2026-12-09 23:19:26,774 INFO main_gen: run [A1 s4000 T10 same_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-240 --slice T10 --condition same_label --donor-map ...
+2026-12-09 23:21:53,582 INFO main_gen: [A1 s3000 T10 opposite_label pick checkpoint-240] still running: 5 min, CPU 343 s, no CPU progress for 0 min
+2026-12-09 23:21:55,349 INFO main_gen: gen done: A1 s3000 T10 opposite_label pick checkpoint-240: main-gen-A1-s3000-mism-opp-c240-20261210-061821-f0e12a, n 322, cap 0
+2026-12-09 23:21:55,349 INFO main_gen: gen A1 s3000 T10 same_label pick checkpoint-240 on cuda:0
+2026-12-09 23:21:55,350 INFO main_gen: run [A1 s3000 T10 same_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-240 --slice T10 --condition same_label --donor-map ...
+2026-12-09 23:24:27,028 INFO main_gen: [A1 s4000 T10 same_label pick checkpoint-240] still running: 5 min, CPU 342 s, no CPU progress for 0 min
+2026-12-09 23:24:38,413 INFO main_gen: gen done: A1 s4000 T10 same_label pick checkpoint-240: main-gen-A1-s4000-mism-same-c240-20261210-062100-f0e12a, n 322, cap 0
+2026-12-09 23:24:38,413 INFO main_gen: gen A1 s4000 T10 real e5 checkpoint-600 on cuda:1
+2026-12-09 23:24:38,413 INFO main_gen: run [A1 s4000 T10 real e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-600 --slice T10 --condition real --out-file ...
+2026-12-09 23:26:55,572 INFO main_gen: [A1 s3000 T10 same_label pick checkpoint-240] still running: 5 min, CPU 345 s, no CPU progress for 0 min
+2026-12-09 23:27:01,851 INFO main_gen: gen done: A1 s3000 T10 same_label pick checkpoint-240: main-gen-A1-s3000-mism-same-c240-20261210-062326-f0e12a, n 322, cap 0
+2026-12-09 23:27:01,851 INFO main_gen: gen A1 s3000 T10 real e5 checkpoint-600 on cuda:0
+2026-12-09 23:27:01,852 INFO main_gen: run [A1 s3000 T10 real e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-600 --slice T10 --condition real --out-file ...
+2026-12-09 23:29:38,634 INFO main_gen: [A1 s4000 T10 real e5 checkpoint-600] still running: 5 min, CPU 343 s, no CPU progress for 0 min
+2026-12-09 23:30:03,113 INFO main_gen: gen done: A1 s4000 T10 real e5 checkpoint-600: main-gen-A1-s4000-img-c600-20261210-062612-f0e12a, n 322, cap 0
+2026-12-09 23:30:03,114 INFO main_gen: gen A1 s4000 T10 no_image e5 checkpoint-600 on cuda:1
+2026-12-09 23:30:03,114 INFO main_gen: run [A1 s4000 T10 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s4000-lr2e-4-20261209-123646-f0e12a --checkpoint checkpoint-600 --slice T10 --condition no_image --out-file ...
+2026-12-09 23:32:02,075 INFO main_gen: [A1 s3000 T10 real e5 checkpoint-600] still running: 5 min, CPU 327 s, no CPU progress for 0 min
+2026-12-09 23:32:43,777 INFO main_gen: gen done: A1 s3000 T10 real e5 checkpoint-600: main-gen-A1-s3000-img-c600-20261210-062847-f0e12a, n 322, cap 1
+2026-12-09 23:32:43,777 INFO main_gen: gen A1 s3000 T10 no_image e5 checkpoint-600 on cuda:0
+2026-12-09 23:32:43,778 INFO main_gen: run [A1 s3000 T10 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s3000-lr2e-4-20261209-123605-f0e12a --checkpoint checkpoint-600 --slice T10 --condition no_image --out-file ...
+2026-12-09 23:35:03,336 INFO main_gen: [A1 s4000 T10 no_image e5 checkpoint-600] still running: 5 min, CPU 336 s, no CPU progress for 0 min
+2026-12-09 23:35:20,774 INFO main_gen: gen done: A1 s4000 T10 no_image e5 checkpoint-600: main-gen-A1-s4000-noimg-c600-20261210-063143-f0e12a, n 322, cap 0
+2026-12-09 23:35:20,774 INFO main_gen: gen Bt s4000 T20 no_image pick checkpoint-240 on cuda:1
+2026-12-09 23:35:20,774 INFO main_gen: run [Bt s4000 T20 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s4000-lr2e-4-20261209-125052-23a1f6 --checkpoint checkpoint-240 --slice T20 --condition no_image --out-file ...
+2026-12-09 23:37:39,577 INFO main_gen: gen done: A1 s3000 T10 no_image e5 checkpoint-600: main-gen-A1-s3000-noimg-c600-20261210-063418-f0e12a, n 322, cap 0
+2026-12-09 23:37:39,577 INFO main_gen: gen Bt s3000 T20 no_image pick checkpoint-240 on cuda:0
+2026-12-09 23:37:39,577 INFO main_gen: run [Bt s3000 T20 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s3000-lr2e-4-20261209-125052-23a1f6 --checkpoint checkpoint-240 --slice T20 --condition no_image --out-file ...
+2026-12-09 23:40:20,996 INFO main_gen: [Bt s4000 T20 no_image pick checkpoint-240] still running: 5 min, CPU 341 s, no CPU progress for 0 min
+2026-12-09 23:42:38,325 INFO main_gen: gen done: Bt s4000 T20 no_image pick checkpoint-240: main-gen-Bt-s4000-noimg-c240-20261210-063653-23a1f6, n 640, cap 0
+2026-12-09 23:42:38,326 INFO main_gen: gen Bt s4000 T20 no_image e5 checkpoint-600 on cuda:1
+2026-12-09 23:42:38,326 INFO main_gen: run [Bt s4000 T20 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s4000-lr2e-4-20261209-125052-23a1f6 --checkpoint checkpoint-600 --slice T20 --condition no_image --out-file ...
+2026-12-09 23:42:39,795 INFO main_gen: [Bt s3000 T20 no_image pick checkpoint-240] still running: 5 min, CPU 338 s, no CPU progress for 0 min
+2026-12-09 23:44:54,417 INFO main_gen: gen done: Bt s3000 T20 no_image pick checkpoint-240: main-gen-Bt-s3000-noimg-c240-20261210-063914-23a1f6, n 640, cap 0
+2026-12-09 23:44:54,418 INFO main_gen: gen Bt s3000 T20 no_image e5 checkpoint-600 on cuda:0
+2026-12-09 23:44:54,418 INFO main_gen: run [Bt s3000 T20 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s3000-lr2e-4-20261209-125052-23a1f6 --checkpoint checkpoint-600 --slice T20 --condition no_image --out-file ...
+2026-12-09 23:47:38,547 INFO main_gen: [Bt s4000 T20 no_image e5 checkpoint-600] still running: 5 min, CPU 333 s, no CPU progress for 0 min
+2026-12-09 23:49:54,640 INFO main_gen: [Bt s3000 T20 no_image e5 checkpoint-600] still running: 5 min, CPU 336 s, no CPU progress for 0 min
+2026-12-09 23:50:51,812 INFO main_gen: gen done: Bt s4000 T20 no_image e5 checkpoint-600: main-gen-Bt-s4000-noimg-c600-20261210-064417-23a1f6, n 640, cap 0
+2026-12-09 23:50:51,813 INFO main_gen: gen Bt s4000 T10 no_image pick checkpoint-240 on cuda:1
+2026-12-09 23:50:51,813 INFO main_gen: run [Bt s4000 T10 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s4000-lr2e-4-20261209-125052-23a1f6 --checkpoint checkpoint-240 --slice T10 --condition no_image --out-file ...
+2026-12-09 23:53:02,102 INFO main_gen: gen done: Bt s3000 T20 no_image e5 checkpoint-600: main-gen-Bt-s3000-noimg-c600-20261210-064635-23a1f6, n 640, cap 0
+2026-12-09 23:53:02,103 INFO main_gen: gen Bt s3000 T10 no_image pick checkpoint-240 on cuda:0
+2026-12-09 23:53:02,103 INFO main_gen: run [Bt s3000 T10 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s3000-lr2e-4-20261209-125052-23a1f6 --checkpoint checkpoint-240 --slice T10 --condition no_image --out-file ...
+2026-12-09 23:55:35,397 INFO main_gen: gen done: Bt s4000 T10 no_image pick checkpoint-240: main-gen-Bt-s4000-noimg-c240-20261210-065232-23a1f6, n 322, cap 0
+2026-12-09 23:55:35,397 INFO main_gen: gen Bt s4000 T10 no_image e5 checkpoint-600 on cuda:1
+2026-12-09 23:55:35,397 INFO main_gen: run [Bt s4000 T10 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s4000-lr2e-4-20261209-125052-23a1f6 --checkpoint checkpoint-600 --slice T10 --condition no_image --out-file ...
+2026-12-09 23:57:40,784 INFO main_gen: gen done: Bt s3000 T10 no_image pick checkpoint-240: main-gen-Bt-s3000-noimg-c240-20261210-065438-23a1f6, n 322, cap 0
+2026-12-09 23:57:40,785 INFO main_gen: gen Bt s3000 T10 no_image e5 checkpoint-600 on cuda:0
+2026-12-09 23:57:40,785 INFO main_gen: run [Bt s3000 T10 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s3000-lr2e-4-20261209-125052-23a1f6 --checkpoint checkpoint-600 --slice T10 --condition no_image --out-file ...
+2026-12-10 00:00:35,619 INFO main_gen: [Bt s4000 T10 no_image e5 checkpoint-600] still running: 5 min, CPU 330 s, no CPU progress for 0 min
+2026-12-10 00:00:37,687 INFO main_gen: gen done: Bt s4000 T10 no_image e5 checkpoint-600: main-gen-Bt-s4000-noimg-c600-20261210-065717-23a1f6, n 322, cap 0
+2026-12-10 00:00:37,687 INFO main_gen: gen A1 s1000 T20 real pick D-055 checkpoint-240 on cuda:1
+2026-12-10 00:00:37,687 INFO main_gen: run [A1 s1000 T20 real pick D-055 checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-mlr1e-4-20261209-130156-1089d4 --checkpoint checkpoint-240 --slice T20 --condition real --out-file ...
+2026-12-10 00:02:39,137 INFO main_gen: gen done: Bt s3000 T10 no_image e5 checkpoint-600: main-gen-Bt-s3000-noimg-c600-20261210-065916-23a1f6, n 322, cap 0
+2026-12-10 00:02:39,137 INFO main_gen: gen A1 s5000 T20 real pick checkpoint-240 on cuda:0
+2026-12-10 00:02:39,137 INFO main_gen: run [A1 s5000 T20 real pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-240 --slice T20 --condition real --out-file ...
+2026-12-10 00:05:37,908 INFO main_gen: [A1 s1000 T20 real pick D-055 checkpoint-240] still running: 5 min, CPU 322 s, no CPU progress for 0 min
+2026-12-10 00:07:39,360 INFO main_gen: [A1 s5000 T20 real pick checkpoint-240] still running: 5 min, CPU 338 s, no CPU progress for 0 min
+2026-12-10 00:10:08,323 INFO main_gen: gen done: A1 s1000 T20 real pick D-055 checkpoint-240: main-gen-A1-s1000-img-c240-mlr1e-4-20261210-070224-b2325f, n 640, cap 0
+2026-12-10 00:10:08,323 INFO main_gen: gen A1 s1000 T20 no_image pick D-055 checkpoint-240 on cuda:1
+2026-12-10 00:10:08,323 INFO main_gen: run [A1 s1000 T20 no_image pick D-055 checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-mlr1e-4-20261209-130156-1089d4 --checkpoint checkpoint-240 --slice T20 --condition no_image --out-file ...
+2026-12-10 00:11:09,353 INFO main_gen: gen done: A1 s5000 T20 real pick checkpoint-240: main-gen-A1-s5000-img-c240-20261210-070415-f0e12a, n 640, cap 0
+2026-12-10 00:11:09,354 INFO main_gen: gen A1 s5000 T20 no_image pick checkpoint-240 on cuda:0
+2026-12-10 00:11:09,354 INFO main_gen: run [A1 s5000 T20 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-240 --slice T20 --condition no_image --out-file ...
+2026-12-10 00:15:08,545 INFO main_gen: [A1 s1000 T20 no_image pick D-055 checkpoint-240] still running: 5 min, CPU 339 s, no CPU progress for 0 min
+2026-12-10 00:16:09,584 INFO main_gen: [A1 s5000 T20 no_image pick checkpoint-240] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-10 00:18:33,320 INFO main_gen: gen done: A1 s1000 T20 no_image pick D-055 checkpoint-240: main-gen-A1-s1000-noimg-c240-mlr1e-4-20261210-071141-b2325f, n 640, cap 0
+2026-12-10 00:18:33,321 INFO main_gen: gen A1 s1000 T10 real pick D-055 checkpoint-240 on cuda:1
+2026-12-10 00:18:33,321 INFO main_gen: run [A1 s1000 T10 real pick D-055 checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-mlr1e-4-20261209-130156-1089d4 --checkpoint checkpoint-240 --slice T10 --condition real --out-file ...
+2026-12-10 00:19:02,740 INFO main_gen: gen done: A1 s5000 T20 no_image pick checkpoint-240: main-gen-A1-s5000-noimg-c240-20261210-071238-f0e12a, n 640, cap 0
+2026-12-10 00:19:02,740 INFO main_gen: gen A1 s5000 T20 medoid pick checkpoint-240 on cuda:0
+2026-12-10 00:19:02,740 INFO main_gen: run [A1 s5000 T20 medoid pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-240 --slice T20 --condition medoid --out-file ...
+2026-12-10 00:23:33,543 INFO main_gen: [A1 s1000 T10 real pick D-055 checkpoint-240] still running: 5 min, CPU 339 s, no CPU progress for 0 min
+2026-12-10 00:24:02,964 INFO main_gen: [A1 s5000 T20 medoid pick checkpoint-240] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-10 00:24:07,386 INFO main_gen: gen done: A1 s1000 T10 real pick D-055 checkpoint-240: main-gen-A1-s1000-img-c240-mlr1e-4-20261210-072011-b2325f, n 322, cap 0
+2026-12-10 00:24:07,386 INFO main_gen: gen A1 s1000 T10 no_image pick D-055 checkpoint-240 on cuda:1
+2026-12-10 00:24:07,386 INFO main_gen: run [A1 s1000 T10 no_image pick D-055 checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s1000-lr2e-4-mlr1e-4-20261209-130156-1089d4 --checkpoint checkpoint-240 --slice T10 --condition no_image --out-file ...
+2026-12-10 00:27:31,751 INFO main_gen: gen done: A1 s5000 T20 medoid pick checkpoint-240: main-gen-A1-s5000-medoid-c240-20261210-072031-f0e12a, n 640, cap 0
+2026-12-10 00:27:31,751 INFO main_gen: gen A1 s5000 T20 opposite_label pick checkpoint-240 on cuda:0
+2026-12-10 00:27:31,752 INFO main_gen: run [A1 s5000 T20 opposite_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-240 --slice T20 --condition opposite_label --donor-map ...
+2026-12-10 00:29:07,609 INFO main_gen: [A1 s1000 T10 no_image pick D-055 checkpoint-240] still running: 5 min, CPU 347 s, no CPU progress for 0 min
+2026-12-10 00:29:09,678 INFO main_gen: gen done: A1 s1000 T10 no_image pick D-055 checkpoint-240: main-gen-A1-s1000-noimg-c240-mlr1e-4-20261210-072536-b2325f, n 322, cap 0
+2026-12-10 00:32:31,973 INFO main_gen: [A1 s5000 T20 opposite_label pick checkpoint-240] still running: 5 min, CPU 348 s, no CPU progress for 0 min
+2026-12-10 00:36:01,812 INFO main_gen: gen done: A1 s5000 T20 opposite_label pick checkpoint-240: main-gen-A1-s5000-mism-opp-c240-20261210-072900-f0e12a, n 640, cap 0
+2026-12-10 00:36:01,812 INFO main_gen: gen A1 s5000 T20 same_label pick checkpoint-240 on cuda:0
+2026-12-10 00:36:01,813 INFO main_gen: run [A1 s5000 T20 same_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-240 --slice T20 --condition same_label --donor-map ...
+2026-12-10 00:41:02,035 INFO main_gen: [A1 s5000 T20 same_label pick checkpoint-240] still running: 5 min, CPU 312 s, no CPU progress for 0 min
+2026-12-10 00:44:29,521 INFO main_gen: gen done: A1 s5000 T20 same_label pick checkpoint-240: main-gen-A1-s5000-mism-same-c240-20261210-073728-f0e12a, n 640, cap 0
+2026-12-10 00:44:29,521 INFO main_gen: gen A1 s5000 T20 real e5 checkpoint-600 on cuda:0
+2026-12-10 00:44:29,521 INFO main_gen: run [A1 s5000 T20 real e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-600 --slice T20 --condition real --out-file ...
+2026-12-10 00:49:29,744 INFO main_gen: [A1 s5000 T20 real e5 checkpoint-600] still running: 5 min, CPU 307 s, no CPU progress for 0 min
+2026-12-10 00:53:36,145 INFO main_gen: gen done: A1 s5000 T20 real e5 checkpoint-600: main-gen-A1-s5000-img-c600-20261210-074602-f0e12a, n 640, cap 0
+2026-12-10 00:53:36,145 INFO main_gen: gen A1 s5000 T20 no_image e5 checkpoint-600 on cuda:0
+2026-12-10 00:53:36,146 INFO main_gen: run [A1 s5000 T20 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-600 --slice T20 --condition no_image --out-file ...
+2026-12-10 00:58:36,367 INFO main_gen: [A1 s5000 T20 no_image e5 checkpoint-600] still running: 5 min, CPU 312 s, no CPU progress for 0 min
+2026-12-10 01:01:32,179 INFO main_gen: gen done: A1 s5000 T20 no_image e5 checkpoint-600: main-gen-A1-s5000-noimg-c600-20261210-075503-f0e12a, n 640, cap 0
+2026-12-10 01:01:32,179 INFO main_gen: gen A1 s5000 T10 real pick checkpoint-240 on cuda:0
+2026-12-10 01:01:32,179 INFO main_gen: run [A1 s5000 T10 real pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-240 --slice T10 --condition real --out-file ...
+2026-12-10 01:06:32,400 INFO main_gen: [A1 s5000 T10 real pick checkpoint-240] still running: 5 min, CPU 308 s, no CPU progress for 0 min
+2026-12-10 01:06:37,374 INFO main_gen: gen done: A1 s5000 T10 real pick checkpoint-240: main-gen-A1-s5000-img-c240-20261210-080302-f0e12a, n 322, cap 0
+2026-12-10 01:06:37,374 INFO main_gen: gen A1 s5000 T10 no_image pick checkpoint-240 on cuda:0
+2026-12-10 01:06:37,374 INFO main_gen: run [A1 s5000 T10 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-240 --slice T10 --condition no_image --out-file ...
+2026-12-10 01:11:27,319 INFO main_gen: gen done: A1 s5000 T10 no_image pick checkpoint-240: main-gen-A1-s5000-noimg-c240-20261210-080805-f0e12a, n 322, cap 0
+2026-12-10 01:11:27,319 INFO main_gen: gen A1 s5000 T10 medoid pick checkpoint-240 on cuda:0
+2026-12-10 01:11:27,319 INFO main_gen: run [A1 s5000 T10 medoid pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-240 --slice T10 --condition medoid --out-file ...
+2026-12-10 01:16:27,541 INFO main_gen: [A1 s5000 T10 medoid pick checkpoint-240] still running: 5 min, CPU 317 s, no CPU progress for 0 min
+2026-12-10 01:16:35,968 INFO main_gen: gen done: A1 s5000 T10 medoid pick checkpoint-240: main-gen-A1-s5000-medoid-c240-20261210-081254-f0e12a, n 322, cap 0
+2026-12-10 01:16:35,968 INFO main_gen: gen A1 s5000 T10 opposite_label pick checkpoint-240 on cuda:0
+2026-12-10 01:16:35,969 INFO main_gen: run [A1 s5000 T10 opposite_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-240 --slice T10 --condition opposite_label --donor-map ...
+2026-12-10 01:21:36,194 INFO main_gen: [A1 s5000 T10 opposite_label pick checkpoint-240] still running: 5 min, CPU 314 s, no CPU progress for 0 min
+2026-12-10 01:21:44,772 INFO main_gen: gen done: A1 s5000 T10 opposite_label pick checkpoint-240: main-gen-A1-s5000-mism-opp-c240-20261210-081804-f0e12a, n 322, cap 0
+2026-12-10 01:21:44,772 INFO main_gen: gen A1 s5000 T10 same_label pick checkpoint-240 on cuda:0
+2026-12-10 01:21:44,772 INFO main_gen: run [A1 s5000 T10 same_label pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-240 --slice T10 --condition same_label --donor-map ...
+2026-12-10 01:26:44,991 INFO main_gen: [A1 s5000 T10 same_label pick checkpoint-240] still running: 5 min, CPU 313 s, no CPU progress for 0 min
+2026-12-10 01:26:49,363 INFO main_gen: gen done: A1 s5000 T10 same_label pick checkpoint-240: main-gen-A1-s5000-mism-same-c240-20261210-082311-f0e12a, n 322, cap 0
+2026-12-10 01:26:49,363 INFO main_gen: gen A1 s5000 T10 real e5 checkpoint-600 on cuda:0
+2026-12-10 01:26:49,363 INFO main_gen: run [A1 s5000 T10 real e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-600 --slice T10 --condition real --out-file ...
+2026-12-10 01:31:49,583 INFO main_gen: [A1 s5000 T10 real e5 checkpoint-600] still running: 5 min, CPU 309 s, no CPU progress for 0 min
+2026-12-10 01:32:20,871 INFO main_gen: gen done: A1 s5000 T10 real e5 checkpoint-600: main-gen-A1-s5000-img-c600-20261210-082820-f0e12a, n 322, cap 1
+2026-12-10 01:32:20,871 INFO main_gen: gen A1 s5000 T10 no_image e5 checkpoint-600 on cuda:0
+2026-12-10 01:32:20,872 INFO main_gen: run [A1 s5000 T10 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-A1-s5000-lr2e-4-20261209-123717-f0e12a --checkpoint checkpoint-600 --slice T10 --condition no_image --out-file ...
+2026-12-10 01:37:21,090 INFO main_gen: [A1 s5000 T10 no_image e5 checkpoint-600] still running: 5 min, CPU 314 s, no CPU progress for 0 min
+2026-12-10 01:37:25,661 INFO main_gen: gen done: A1 s5000 T10 no_image e5 checkpoint-600: main-gen-A1-s5000-noimg-c600-20261210-083350-f0e12a, n 322, cap 0
+2026-12-10 01:37:25,661 INFO main_gen: gen Bt s5000 T20 no_image pick checkpoint-240 on cuda:0
+2026-12-10 01:37:25,662 INFO main_gen: run [Bt s5000 T20 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s5000-lr2e-4-20261209-125438-23a1f6 --checkpoint checkpoint-240 --slice T20 --condition no_image --out-file ...
+2026-12-10 01:42:26,123 INFO main_gen: [Bt s5000 T20 no_image pick checkpoint-240] still running: 5 min, CPU 307 s, no CPU progress for 0 min
+2026-12-10 01:44:45,837 INFO main_gen: gen done: Bt s5000 T20 no_image pick checkpoint-240: main-gen-Bt-s5000-noimg-c240-20261210-083856-23a1f6, n 640, cap 0
+2026-12-10 01:44:45,838 INFO main_gen: gen Bt s5000 T20 no_image e5 checkpoint-600 on cuda:0
+2026-12-10 01:44:45,838 INFO main_gen: run [Bt s5000 T20 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s5000-lr2e-4-20261209-125438-23a1f6 --checkpoint checkpoint-600 --slice T20 --condition no_image --out-file ...
+2026-12-10 01:49:46,080 INFO main_gen: [Bt s5000 T20 no_image e5 checkpoint-600] still running: 5 min, CPU 289 s, no CPU progress for 0 min
+2026-12-10 01:53:17,798 INFO main_gen: gen done: Bt s5000 T20 no_image e5 checkpoint-600: main-gen-Bt-s5000-noimg-c600-20261210-084632-23a1f6, n 640, cap 0
+2026-12-10 01:53:17,799 INFO main_gen: gen Bt s5000 T10 no_image pick checkpoint-240 on cuda:0
+2026-12-10 01:53:17,799 INFO main_gen: run [Bt s5000 T10 no_image pick checkpoint-240]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s5000-lr2e-4-20261209-125438-23a1f6 --checkpoint checkpoint-240 --slice T10 --condition no_image --out-file ...
+2026-12-10 01:57:44,325 INFO main_gen: gen done: Bt s5000 T10 no_image pick checkpoint-240: main-gen-Bt-s5000-noimg-c240-20261210-085451-23a1f6, n 322, cap 0
+2026-12-10 01:57:44,381 INFO main_gen: gen Bt s5000 T10 no_image e5 checkpoint-600 on cuda:0
+2026-12-10 01:57:44,382 INFO main_gen: run [Bt s5000 T10 no_image e5 checkpoint-600]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.generate --train-run /localscratch/anjani.9619552.0/job_root/runs/main-train-Bt-s5000-lr2e-4-20261209-125438-23a1f6 --checkpoint checkpoint-600 --slice T10 --condition no_image --out-file ...
+2026-12-10 02:02:44,608 INFO main_gen: [Bt s5000 T10 no_image e5 checkpoint-600] still running: 5 min, CPU 295 s, no CPU progress for 0 min
+2026-12-10 02:02:56,992 INFO main_gen: gen done: Bt s5000 T10 no_image e5 checkpoint-600: main-gen-Bt-s5000-noimg-c600-20261210-085924-23a1f6, n 322, cap 0
+2026-12-10 02:02:56,993 INFO main_gen: run [D-255 probe]: /localscratch/anjani.9619552.0/envs/train/bin/python -m vlsft.probe --v-from main-mgenv-20261210-010525 --f6-tag a08ccbfa91e7be2ceccd4d1525946080b18ceeeb --server-root /localscratch/anjani.9619552.0/job_root --out-file /localscratch/anjani.9619552.0/mgen-out-21doma4x.txt
+2026-12-10 02:07:57,239 INFO main_gen: [D-255 probe] still running: 5 min, CPU 272 s, no CPU progress for 0 min
+2026-12-10 02:12:57,564 INFO main_gen: [D-255 probe] still running: 10 min, CPU 4107 s, no CPU progress for 0 min
+2026-12-10 02:17:58,401 INFO main_gen: [D-255 probe] still running: 15 min, CPU 11252 s, no CPU progress for 0 min
+2026-12-10 02:22:58,900 INFO main_gen: [D-255 probe] still running: 20 min, CPU 18428 s, no CPU progress for 0 min
+2026-12-10 02:27:59,606 INFO main_gen: [D-255 probe] still running: 25 min, CPU 25577 s, no CPU progress for 0 min
+2026-12-10 02:33:00,187 INFO main_gen: [D-255 probe] still running: 30 min, CPU 32717 s, no CPU progress for 0 min
+2026-12-10 02:38:00,639 INFO main_gen: [D-255 probe] still running: 35 min, CPU 39886 s, no CPU progress for 0 min
+2026-12-10 02:43:01,336 INFO main_gen: [D-255 probe] still running: 40 min, CPU 47029 s, no CPU progress for 0 min
+2026-12-10 02:48:01,831 INFO main_gen: [D-255 probe] still running: 45 min, CPU 54192 s, no CPU progress for 0 min
+2026-12-10 02:53:02,224 INFO main_gen: [D-255 probe] still running: 50 min, CPU 61364 s, no CPU progress for 0 min
+2026-12-10 02:58:03,120 INFO main_gen: [D-255 probe] still running: 55 min, CPU 68523 s, no CPU progress for 0 min
+2026-12-10 03:03:03,538 INFO main_gen: [D-255 probe] still running: 60 min, CPU 75692 s, no CPU progress for 0 min
+2026-12-10 03:08:03,920 INFO main_gen: [D-255 probe] still running: 65 min, CPU 82839 s, no CPU progress for 0 min
+2026-12-10 03:13:04,553 INFO main_gen: [D-255 probe] still running: 70 min, CPU 89966 s, no CPU progress for 0 min
+2026-12-10 03:18:05,329 INFO main_gen: [D-255 probe] still running: 75 min, CPU 97097 s, no CPU progress for 0 min
+2026-12-10 03:23:05,960 INFO main_gen: [D-255 probe] still running: 80 min, CPU 104245 s, no CPU progress for 0 min
+2026-12-10 03:28:06,359 INFO main_gen: [D-255 probe] still running: 85 min, CPU 111397 s, no CPU progress for 0 min
+2026-12-10 03:33:06,938 INFO main_gen: [D-255 probe] still running: 90 min, CPU 118511 s, no CPU progress for 0 min
+2026-12-10 03:38:07,323 INFO main_gen: [D-255 probe] still running: 95 min, CPU 125675 s, no CPU progress for 0 min
+2026-12-10 03:43:07,672 INFO main_gen: [D-255 probe] still running: 100 min, CPU 132829 s, no CPU progress for 0 min
+2026-12-10 03:48:08,039 INFO main_gen: [D-255 probe] still running: 105 min, CPU 139988 s, no CPU progress for 0 min
+2026-12-10 03:53:08,595 INFO main_gen: [D-255 probe] still running: 110 min, CPU 147109 s, no CPU progress for 0 min
+2026-12-10 03:58:09,049 INFO main_gen: [D-255 probe] still running: 115 min, CPU 154277 s, no CPU progress for 0 min
+2026-12-10 04:03:09,457 INFO main_gen: [D-255 probe] still running: 120 min, CPU 161425 s, no CPU progress for 0 min
+2026-12-10 04:08:10,144 INFO main_gen: [D-255 probe] still running: 125 min, CPU 168512 s, no CPU progress for 0 min
+2026-12-10 04:13:10,710 INFO main_gen: [D-255 probe] still running: 130 min, CPU 175660 s, no CPU progress for 0 min
+2026-12-10 04:18:11,077 INFO main_gen: [D-255 probe] still running: 135 min, CPU 182815 s, no CPU progress for 0 min
+2026-12-10 04:23:11,660 INFO main_gen: [D-255 probe] still running: 140 min, CPU 189935 s, no CPU progress for 0 min
+2026-12-10 04:28:12,065 INFO main_gen: [D-255 probe] still running: 145 min, CPU 197090 s, no CPU progress for 0 min
+2026-12-10 04:33:12,420 INFO main_gen: [D-255 probe] still running: 150 min, CPU 204236 s, no CPU progress for 0 min
+2026-12-10 04:38:13,109 INFO main_gen: [D-255 probe] still running: 155 min, CPU 211331 s, no CPU progress for 0 min
+2026-12-10 04:43:13,738 INFO main_gen: [D-255 probe] still running: 160 min, CPU 218487 s, no CPU progress for 0 min
+2026-12-10 04:48:14,186 INFO main_gen: [D-255 probe] still running: 165 min, CPU 225620 s, no CPU progress for 0 min
