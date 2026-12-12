@@ -1,0 +1,3 @@
+commit: 95da45ca612eea9b46c351bf0ae43b3fbf120e21
+--- git status --porcelain ---
+--- git diff ---
