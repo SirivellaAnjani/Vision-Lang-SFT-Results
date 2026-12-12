@@ -1,0 +1,10 @@
+# Main-run generation and scoring, stage T
+
+- F6 tag of the analysis plan: `a08ccbfa91e7be2ceccd4d1525946080b18ceeeb`
+- code: `334ec25255224b06ebcdb74566aea0269cd134b8`
+- D-055 sensitivity: none found
+
+**Not run here (code not on main yet; separate jobs):** teacher-forced dlogP driver call (run vlsft.nll --condition opposite_label|same_label --slice T; D-255 §7.10); N5 flip (D-110, D-122; C-2)
+
+**STOPPED:** MainGenError: --score-from main-mgent-20261210-025746: main-mgent-20261210-200744 already scores from it; use --score-from main-mgent-20261210-200744
+Finished passes are kept and pushed; a finished job is never re-run (rule 27). Unscored passes of a --no-score job: `python -m vlsft.main_gen --stage <S> --gpus 0 1 --score-from <its analysis ID>`.
