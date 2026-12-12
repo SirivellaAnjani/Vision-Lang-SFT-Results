@@ -1,0 +1,15 @@
+{
+  "n": 640,
+  "input_check_d209": "passed on 640 inputs",
+  "image_tokens": [
+    0
+  ],
+  "cap_hits": 0,
+  "empty": 0,
+  "autocast_bf16": true,
+  "repetition_penalty": 1.0,
+  "merger_fix": null,
+  "run_kind": null,
+  "merger_lr": null,
+  "grid_file": "grid.csv"
+}
