@@ -1,0 +1,41 @@
+{
+  "check": "d147_perturb",
+  "run_id": "main-pc-Bt-s2000-d147-e5-20261213-005033-23a1f6",
+  "arm": "Bt",
+  "seed": 2000,
+  "input_condition": "no_image",
+  "donor_pass": null,
+  "checkpoint": "checkpoint-600",
+  "n": 962,
+  "n_inj": 97,
+  "quota": {
+    "fp1": 33,
+    "fn": 32,
+    "lat": 32
+  },
+  "pools": {
+    "fp1": 2,
+    "fn": 5,
+    "lat": 3,
+    "fp2": 546
+  },
+  "achieved": {
+    "fp1": 2,
+    "fn": 5,
+    "lat": 2,
+    "fp2": 88
+  },
+  "edits": 97,
+  "dose_shortfall": false,
+  "achieved_by_tier": {
+    "specific": 9,
+    "generic": 88
+  },
+  "assignment_sha256": "c20e8a08c05c2279d12f73e83ef411de79d99877e4d62642c8e4b85f48cc9301",
+  "lexicon": {
+    "path": "configs/pc_lexicon-v1.yaml",
+    "sha256": "24a86edfda2331fa4a426ff3bba68426d9d3bd613249f1a809694480fecce035"
+  },
+  "numpy": "2.4.6",
+  "read_sheet": false
+}
