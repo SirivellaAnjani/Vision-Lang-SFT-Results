@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "f0e12ae3d36726efbc453910f895c35b8c903349412bd631b11facf8aae0f5b3",
+  "checkpoint": null,
+  "determinism": "seed streams positive_control/injection and /read_sample (D-158, D-212); numpy 2.4.6",
+  "parent_run": "main-gen-A1-s3000-noimg-c240-20261210-051333-f0e12a",
+  "pilot": false,
+  "run_id": "main-pc-A1-s3000-d147-20261213-005030-f0e12a",
+  "started": "2026-12-13T00:50:30+00:00",
+  "timestamp_zone": "UTC"
+}
