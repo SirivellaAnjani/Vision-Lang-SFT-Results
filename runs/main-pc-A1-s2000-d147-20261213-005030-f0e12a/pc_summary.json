@@ -1,0 +1,41 @@
+{
+  "check": "d147_perturb",
+  "run_id": "main-pc-A1-s2000-d147-20261213-005030-f0e12a",
+  "arm": "A1",
+  "seed": 2000,
+  "input_condition": "no_image",
+  "donor_pass": null,
+  "checkpoint": "checkpoint-240",
+  "n": 962,
+  "n_inj": 97,
+  "quota": {
+    "fp1": 33,
+    "fn": 32,
+    "lat": 32
+  },
+  "pools": {
+    "fp1": 2,
+    "fn": 15,
+    "lat": 7,
+    "fp2": 557
+  },
+  "achieved": {
+    "fp1": 2,
+    "fn": 15,
+    "lat": 4,
+    "fp2": 76
+  },
+  "edits": 97,
+  "dose_shortfall": false,
+  "achieved_by_tier": {
+    "specific": 21,
+    "generic": 76
+  },
+  "assignment_sha256": "737625ee445b736bc35cd35f90f3e6a94bb1dbd73832a2abbf145e65c73e6445",
+  "lexicon": {
+    "path": "configs/pc_lexicon-v1.yaml",
+    "sha256": "24a86edfda2331fa4a426ff3bba68426d9d3bd613249f1a809694480fecce035"
+  },
+  "numpy": "2.4.6",
+  "read_sheet": false
+}
