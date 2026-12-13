@@ -1,0 +1,28 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "f0e12ae3d36726efbc453910f895c35b8c903349412bd631b11facf8aae0f5b3",
+  "checkpoint": null,
+  "d147_score_run": "main-score-pairs-s0-pairs-d147-20261213-005730-23a1f6",
+  "determinism": "SeedSequence streams (D-158, D-212)",
+  "final_from": "main-final-20261212-213449",
+  "n_boot": 10000,
+  "n_perm": 100000,
+  "parent_run": null,
+  "pilot": false,
+  "prep_from": "main-step2prep-20261213-005030",
+  "run_id": "main-step2-20261213-013320",
+  "started": "2026-12-13T01:33:24+00:00",
+  "t_from": "main-mgent-20261211-115922",
+  "timestamp_zone": "UTC",
+  "v_from": "main-mgenv-20261210-010525"
+}
