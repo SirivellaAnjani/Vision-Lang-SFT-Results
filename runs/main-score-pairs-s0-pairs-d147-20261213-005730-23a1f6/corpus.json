@@ -1,0 +1,28 @@
+[
+  {
+    "bleu4_corpus": 0.14371893532765917,
+    "chexbert_macro_f1_all": 0.3902084876649958,
+    "chexbert_macro_f1_top5": 0.3611605415860735,
+    "chexbert_micro_f1_all": 0.8837790552361909,
+    "chexbert_micro_f1_top5": 0.5477707006369427,
+    "donor_pass": null,
+    "form": "raw",
+    "group": "None|None|None|raw",
+    "input_condition": null,
+    "n": 1940,
+    "run_id": null
+  },
+  {
+    "bleu4_corpus": 0.14519193112334616,
+    "chexbert_macro_f1_all": 0.38703796539839846,
+    "chexbert_macro_f1_top5": 0.35913419913419914,
+    "chexbert_micro_f1_all": 0.8852130325814537,
+    "chexbert_micro_f1_top5": 0.5431309904153354,
+    "donor_pass": null,
+    "form": "stripped",
+    "group": "None|None|None|stripped",
+    "input_condition": null,
+    "n": 1940,
+    "run_id": null
+  }
+]
