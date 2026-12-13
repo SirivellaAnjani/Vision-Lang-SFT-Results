@@ -1,0 +1,21 @@
+{
+  "b75": {
+    "adapter_family": null,
+    "chosen_epoch": null,
+    "chosen_lr": null,
+    "gpu_hours": null,
+    "green_revision": null,
+    "lrs": null,
+    "off_settings": null,
+    "processor_fingerprint": null,
+    "trainable_count": null
+  },
+  "cfg_sha256": "23a1f67a51b6a3417b20ce823cc1274f4066f83b96f54496c296caca9c918393",
+  "checkpoint": null,
+  "determinism": "seed streams positive_control/injection and /read_sample (D-158, D-212); numpy 2.4.6",
+  "parent_run": "main-gen-Bt-s4000-noimg-c240-20261210-063653-23a1f6",
+  "pilot": false,
+  "run_id": "main-pc-Bt-s4000-d147-20261213-005032-23a1f6",
+  "started": "2026-12-13T00:50:32+00:00",
+  "timestamp_zone": "UTC"
+}
