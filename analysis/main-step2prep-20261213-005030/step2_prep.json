@@ -1,0 +1,557 @@
+{
+  "analysis_id": "main-step2prep-20261213-005030",
+  "t_from": "main-mgent-20261211-115922",
+  "n_test_cases": 962,
+  "seeds": [
+    1000,
+    2000,
+    3000,
+    4000,
+    5000
+  ],
+  "comparators": {
+    "type_i_pick": {
+      "arm": "A1",
+      "checkpoint": "checkpoint-240",
+      "condition": "no_image",
+      "runs_by_seed": {
+        "1000": "main-pc-A1-s1000-d147-20261213-005030-f0e12a",
+        "2000": "main-pc-A1-s2000-d147-20261213-005030-f0e12a",
+        "3000": "main-pc-A1-s3000-d147-20261213-005030-f0e12a",
+        "4000": "main-pc-A1-s4000-d147-20261213-005031-f0e12a",
+        "5000": "main-pc-A1-s5000-d147-20261213-005031-f0e12a"
+      },
+      "summaries_by_seed": {
+        "1000": {
+          "run_id": "main-pc-A1-s1000-d147-20261213-005030-f0e12a",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 2,
+            "fn": 4,
+            "lat": 6,
+            "fp2": 85
+          },
+          "achieved_by_tier": {
+            "specific": 12,
+            "generic": 85
+          },
+          "pools": {
+            "fp1": 2,
+            "fn": 4,
+            "lat": 8,
+            "fp2": 569
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "08cca586a0a2d2ce462b0d304cef431c494b37a03a0543c1642469cc6132db62"
+        },
+        "2000": {
+          "run_id": "main-pc-A1-s2000-d147-20261213-005030-f0e12a",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 2,
+            "fn": 15,
+            "lat": 4,
+            "fp2": 76
+          },
+          "achieved_by_tier": {
+            "specific": 21,
+            "generic": 76
+          },
+          "pools": {
+            "fp1": 2,
+            "fn": 15,
+            "lat": 7,
+            "fp2": 557
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "737625ee445b736bc35cd35f90f3e6a94bb1dbd73832a2abbf145e65c73e6445"
+        },
+        "3000": {
+          "run_id": "main-pc-A1-s3000-d147-20261213-005030-f0e12a",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 2,
+            "fn": 9,
+            "lat": 6,
+            "fp2": 80
+          },
+          "achieved_by_tier": {
+            "specific": 17,
+            "generic": 80
+          },
+          "pools": {
+            "fp1": 2,
+            "fn": 9,
+            "lat": 7,
+            "fp2": 579
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "74bd77b8487f53232a670e96b644d09997a6734951cbacd6c93e6dcf97617095"
+        },
+        "4000": {
+          "run_id": "main-pc-A1-s4000-d147-20261213-005031-f0e12a",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 2,
+            "fn": 8,
+            "lat": 4,
+            "fp2": 83
+          },
+          "achieved_by_tier": {
+            "specific": 14,
+            "generic": 83
+          },
+          "pools": {
+            "fp1": 2,
+            "fn": 8,
+            "lat": 6,
+            "fp2": 584
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "b4f61aabfc55f7db40cf04b93f0e059041801f4490c6caf87b27c67e4be9c63d"
+        },
+        "5000": {
+          "run_id": "main-pc-A1-s5000-d147-20261213-005031-f0e12a",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 1,
+            "fn": 10,
+            "lat": 3,
+            "fp2": 83
+          },
+          "achieved_by_tier": {
+            "specific": 14,
+            "generic": 83
+          },
+          "pools": {
+            "fp1": 1,
+            "fn": 10,
+            "lat": 6,
+            "fp2": 568
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "df8b4e8bb702ab9576fcc6e353913deb7756d8823f02d0932582faca44555b24"
+        }
+      },
+      "unique_scored_pairs": 204
+    },
+    "type_ii_pick": {
+      "arm": "Bt",
+      "checkpoint": "checkpoint-240",
+      "condition": "no_image",
+      "runs_by_seed": {
+        "1000": "main-pc-Bt-s1000-d147-20261213-005031-23a1f6",
+        "2000": "main-pc-Bt-s2000-d147-20261213-005031-23a1f6",
+        "3000": "main-pc-Bt-s3000-d147-20261213-005031-23a1f6",
+        "4000": "main-pc-Bt-s4000-d147-20261213-005032-23a1f6",
+        "5000": "main-pc-Bt-s5000-d147-20261213-005032-23a1f6"
+      },
+      "summaries_by_seed": {
+        "1000": {
+          "run_id": "main-pc-Bt-s1000-d147-20261213-005031-23a1f6",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 2,
+            "fn": 6,
+            "lat": 6,
+            "fp2": 83
+          },
+          "achieved_by_tier": {
+            "specific": 14,
+            "generic": 83
+          },
+          "pools": {
+            "fp1": 2,
+            "fn": 6,
+            "lat": 7,
+            "fp2": 579
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "52f91f9d99bfdba128134979171c8e023942f3207bd22195a01288282c33eef5"
+        },
+        "2000": {
+          "run_id": "main-pc-Bt-s2000-d147-20261213-005031-23a1f6",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 0,
+            "fn": 12,
+            "lat": 5,
+            "fp2": 80
+          },
+          "achieved_by_tier": {
+            "specific": 17,
+            "generic": 80
+          },
+          "pools": {
+            "fp1": 0,
+            "fn": 12,
+            "lat": 10,
+            "fp2": 552
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "c5fc6ceef205cccc9871d65cf63054c40d8767a7fc364d3cad4075f8ba464519"
+        },
+        "3000": {
+          "run_id": "main-pc-Bt-s3000-d147-20261213-005031-23a1f6",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 2,
+            "fn": 5,
+            "lat": 6,
+            "fp2": 84
+          },
+          "achieved_by_tier": {
+            "specific": 13,
+            "generic": 84
+          },
+          "pools": {
+            "fp1": 2,
+            "fn": 5,
+            "lat": 7,
+            "fp2": 564
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "7923a1de9e5588f9a88b51070fcdec11f98655842196b1e65b021d5cc078eddb"
+        },
+        "4000": {
+          "run_id": "main-pc-Bt-s4000-d147-20261213-005032-23a1f6",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 3,
+            "fn": 13,
+            "lat": 4,
+            "fp2": 77
+          },
+          "achieved_by_tier": {
+            "specific": 20,
+            "generic": 77
+          },
+          "pools": {
+            "fp1": 3,
+            "fn": 13,
+            "lat": 6,
+            "fp2": 577
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "da6223bcbb5ae0118edb3c2f6343032966e5d10adc9170b7e671e1dd0184b2d8"
+        },
+        "5000": {
+          "run_id": "main-pc-Bt-s5000-d147-20261213-005032-23a1f6",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 1,
+            "fn": 9,
+            "lat": 4,
+            "fp2": 83
+          },
+          "achieved_by_tier": {
+            "specific": 14,
+            "generic": 83
+          },
+          "pools": {
+            "fp1": 1,
+            "fn": 9,
+            "lat": 8,
+            "fp2": 549
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "eab3302c64cec8adc36d4fc24b876f3105f38525517f6b08e7a82ee67c88451d"
+        }
+      },
+      "unique_scored_pairs": 208
+    },
+    "mismatched_pick": {
+      "arm": "A1",
+      "checkpoint": "checkpoint-240",
+      "condition": "opposite_label",
+      "runs_by_seed": {
+        "1000": "main-pc-A1-s1000-d147-mismopp-20261213-005032-f0e12a",
+        "2000": "main-pc-A1-s2000-d147-mismopp-20261213-005032-f0e12a",
+        "3000": "main-pc-A1-s3000-d147-mismopp-20261213-005032-f0e12a",
+        "4000": "main-pc-A1-s4000-d147-mismopp-20261213-005032-f0e12a",
+        "5000": "main-pc-A1-s5000-d147-mismopp-20261213-005033-f0e12a"
+      },
+      "summaries_by_seed": {
+        "1000": {
+          "run_id": "main-pc-A1-s1000-d147-mismopp-20261213-005032-f0e12a",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 2,
+            "fn": 5,
+            "lat": 7,
+            "fp2": 83
+          },
+          "achieved_by_tier": {
+            "specific": 14,
+            "generic": 83
+          },
+          "pools": {
+            "fp1": 2,
+            "fn": 5,
+            "lat": 8,
+            "fp2": 566
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "0787af225d8a02f1c28afd33a7879a90bcd8ce1621253cce4fb792084ad98904"
+        },
+        "2000": {
+          "run_id": "main-pc-A1-s2000-d147-mismopp-20261213-005032-f0e12a",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 2,
+            "fn": 7,
+            "lat": 7,
+            "fp2": 81
+          },
+          "achieved_by_tier": {
+            "specific": 16,
+            "generic": 81
+          },
+          "pools": {
+            "fp1": 2,
+            "fn": 7,
+            "lat": 8,
+            "fp2": 554
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "e85a5afbca863b8318bbb24f4e8c47638f32676327b97b27ebd5a514d9b23cef"
+        },
+        "3000": {
+          "run_id": "main-pc-A1-s3000-d147-mismopp-20261213-005032-f0e12a",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 2,
+            "fn": 6,
+            "lat": 7,
+            "fp2": 82
+          },
+          "achieved_by_tier": {
+            "specific": 15,
+            "generic": 82
+          },
+          "pools": {
+            "fp1": 2,
+            "fn": 6,
+            "lat": 8,
+            "fp2": 562
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "c4a231587e4bc450bc7f290a2ca263bd74813216c690aee16f26947846d176c0"
+        },
+        "4000": {
+          "run_id": "main-pc-A1-s4000-d147-mismopp-20261213-005032-f0e12a",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 2,
+            "fn": 9,
+            "lat": 6,
+            "fp2": 80
+          },
+          "achieved_by_tier": {
+            "specific": 17,
+            "generic": 80
+          },
+          "pools": {
+            "fp1": 2,
+            "fn": 9,
+            "lat": 7,
+            "fp2": 578
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "a2ae2241ead9933c83ef05bcf8c4bd689d4b9797622f35333128f65d596798eb"
+        },
+        "5000": {
+          "run_id": "main-pc-A1-s5000-d147-mismopp-20261213-005033-f0e12a",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 1,
+            "fn": 11,
+            "lat": 5,
+            "fp2": 80
+          },
+          "achieved_by_tier": {
+            "specific": 17,
+            "generic": 80
+          },
+          "pools": {
+            "fp1": 1,
+            "fn": 11,
+            "lat": 10,
+            "fp2": 566
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "e2fc842fecbe936291b595579399c1bd18fe6e95342d3490e865ff93a7bf17a3"
+        }
+      },
+      "unique_scored_pairs": 207
+    },
+    "type_ii_e5": {
+      "arm": "Bt",
+      "checkpoint": "checkpoint-600",
+      "condition": "no_image",
+      "runs_by_seed": {
+        "1000": "main-pc-Bt-s1000-d147-e5-20261213-005033-23a1f6",
+        "2000": "main-pc-Bt-s2000-d147-e5-20261213-005033-23a1f6",
+        "3000": "main-pc-Bt-s3000-d147-e5-20261213-005033-23a1f6",
+        "4000": "main-pc-Bt-s4000-d147-e5-20261213-005033-23a1f6",
+        "5000": "main-pc-Bt-s5000-d147-e5-20261213-005034-23a1f6"
+      },
+      "summaries_by_seed": {
+        "1000": {
+          "run_id": "main-pc-Bt-s1000-d147-e5-20261213-005033-23a1f6",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 1,
+            "fn": 4,
+            "lat": 3,
+            "fp2": 89
+          },
+          "achieved_by_tier": {
+            "specific": 8,
+            "generic": 89
+          },
+          "pools": {
+            "fp1": 1,
+            "fn": 4,
+            "lat": 3,
+            "fp2": 546
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "b88041994f567e2034954bbd34c82d5735a52516c5e3ae3f792e43385d0197fa"
+        },
+        "2000": {
+          "run_id": "main-pc-Bt-s2000-d147-e5-20261213-005033-23a1f6",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 2,
+            "fn": 5,
+            "lat": 2,
+            "fp2": 88
+          },
+          "achieved_by_tier": {
+            "specific": 9,
+            "generic": 88
+          },
+          "pools": {
+            "fp1": 2,
+            "fn": 5,
+            "lat": 3,
+            "fp2": 546
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "c20e8a08c05c2279d12f73e83ef411de79d99877e4d62642c8e4b85f48cc9301"
+        },
+        "3000": {
+          "run_id": "main-pc-Bt-s3000-d147-e5-20261213-005033-23a1f6",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 0,
+            "fn": 3,
+            "lat": 3,
+            "fp2": 91
+          },
+          "achieved_by_tier": {
+            "specific": 6,
+            "generic": 91
+          },
+          "pools": {
+            "fp1": 0,
+            "fn": 3,
+            "lat": 4,
+            "fp2": 539
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "ea6f2eccb8382741bd55c1e8bbf809bb29b28186247994b10ba0eae498170d97"
+        },
+        "4000": {
+          "run_id": "main-pc-Bt-s4000-d147-e5-20261213-005033-23a1f6",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 1,
+            "fn": 6,
+            "lat": 3,
+            "fp2": 87
+          },
+          "achieved_by_tier": {
+            "specific": 10,
+            "generic": 87
+          },
+          "pools": {
+            "fp1": 1,
+            "fn": 6,
+            "lat": 4,
+            "fp2": 549
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "5378349c8bfb26a8b749e40c217cfce407ec988ef67f8116c4608452b49cd8b9"
+        },
+        "5000": {
+          "run_id": "main-pc-Bt-s5000-d147-e5-20261213-005034-23a1f6",
+          "edits": 97,
+          "n_inj": 97,
+          "achieved": {
+            "fp1": 1,
+            "fn": 8,
+            "lat": 3,
+            "fp2": 85
+          },
+          "achieved_by_tier": {
+            "specific": 12,
+            "generic": 85
+          },
+          "pools": {
+            "fp1": 1,
+            "fn": 8,
+            "lat": 5,
+            "fp2": 557
+          },
+          "dose_shortfall": false,
+          "assignment_sha256": "ac84a86e062a44ccad73618f987426148ba0c08d251164a584bcfce2474459f5"
+        }
+      },
+      "unique_scored_pairs": 148
+    }
+  },
+  "combined_pairs_rows": 1940,
+  "combined_pairs_sha256": "e1276517e3a6b25db2bd9c3d6bf032e17ae8cfbeece856e069e9fc4e1c7c4a41",
+  "unique_scored_pairs_per_comparator": {
+    "type_i_pick": 204,
+    "type_ii_pick": 208,
+    "mismatched_pick": 207,
+    "type_ii_e5": 148
+  },
+  "unique_scored_pairs_combined": 457,
+  "est_green_minutes_h100_upper_bound": 32.0,
+  "d200": {
+    "pc_run_id": "main-pc-A1-s1000-d147-20261213-005030-f0e12a",
+    "read_sheet_rel": "runs/main-pc-A1-s1000-d147-20261213-005030-f0e12a/read_sheet.md",
+    "sheet_sha256": "35723e8db388502e2e7d65b6a75ad948affd569f33109f712d7ef87e67e64bc8",
+    "blank_answers_rel": "analysis/main-step2prep-20261213-005030/d200_answers_blank.csv",
+    "n_rows": 22,
+    "read_sheet_n": {
+      "fp1": 2,
+      "fp2": 10,
+      "fn": 4,
+      "lat": 6
+    }
+  }
+}
